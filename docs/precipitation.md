@@ -40,4 +40,6 @@ SEEPS 是各有效格点代价的面积加权平均，完美预报为 0。例如
 
 对三个案例给相同权重，直接、松弛、持续性在第一天的平均分依次为 **0.964、0.966、0.531**，第十天为 **0.971、0.952、0.813**。三个案例各十个时效中，持续性的 SEEPS 均低于两种模式起报。逐日分数、日雨量 RMSE 和干/小雨/大雨列联表可从归档复算和检查。[冬季记录](experiments/precipitation-winter2020.json) · [夏季记录](experiments/precipitation-summer2020.json) · [九月记录](experiments/precipitation-typhoon2020.json)
 
+合并 30 个时效的 50,190 个有效格点样本，直接起报把 48.3% 判为干、20.6% 判为小雨；实况相应比例为 25.7% 和 51.5%。其中 12,468 个格点出现实况小雨、直接预报为干。这里逐格计数，表中的 SEEPS 仍按面积和当地气候代价加权。
+
 PlaSiC 作者在其 T85/L25 三案例汇总中给出的第十天直接和松弛起报分数为 **0.92 和 0.93**。其表中的气候态基线与这里取起报前一天实况的持续性预报采用不同输入；两套模式也在各自网格上评分。[上游 §6.6，24 h precipitation — SEEPS 表](https://sunmoumou1.github.io/PlaSiC/tutorial/6-experiments/6.6-era5-initialized-10day-forecasts/)
