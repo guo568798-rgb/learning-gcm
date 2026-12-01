@@ -68,6 +68,22 @@ class PrimitiveTests(unittest.TestCase):
         divergence = core._synthesize(rate[core.d])
         np.testing.assert_allclose(divergence[0], 2*mountain/core.grid.radius**2, atol=1e-19)
 
+    def test_scale_selective_damping_and_time_filter(self):
+        core = PrimitiveCore(levels=1, rotation=0, dissipation_days=2)
+        water = np.zeros(core.grid.shape, complex)
+        water[0, 0], water[1, 1], water[3, 5] = np.sqrt(2)*0.005, 0.0003j, 0.0002
+        state = core.from_fields(0, 0, 270, core._synthesize(water), 1e5)
+        older = None
+        for _ in range(48):
+            advanced, filtered = core.step(state, older, 1800)
+            if older is not None:
+                expected = state + 0.5*core.filter_strength*(older - 2*state + advanced)
+                np.testing.assert_allclose(filtered, expected, atol=1e-15)
+            state, older = advanced, filtered
+        q = state[core.w][0]
+        self.assertAlmostEqual(abs(q[1, 1]/water[1, 1]), 1)
+        self.assertAlmostEqual(abs(q[3, 5]/water[3, 5]), np.exp(-0.5), delta=5e-5)
+
     def test_physics_increments_apply_once_and_preserve_surface_pressure(self):
         core = PrimitiveCore()
         state = core.initial_state()
