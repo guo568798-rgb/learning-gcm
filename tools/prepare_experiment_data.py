@@ -79,7 +79,7 @@ def sst_analysis(cache, start):
             "sea_surface_temperature": chunk("sea_surface_temperature", f"{i}.0.0")[0]}
 
 
-def get_era5(target, spinup=False):
+def get_era5(target, spinup=False, cases=None):
     from numcodecs import get_codec
 
     cache = target / "cache/wb2"
@@ -100,7 +100,8 @@ def get_era5(target, spinup=False):
     surface_vars = ["surface_pressure", "2m_temperature"]
     fixed = {k: chunk(k, (0, 0)).T.copy() for k in ["land_sea_mask", "geopotential_at_surface"]}
 
-    for case, iso in CASES.items():
+    for case in cases or CASES:
+        iso = CASES[case]
         start = np.datetime64(iso, "h")
         hours = int((start - epoch).astype(int))
         if hours % 6:

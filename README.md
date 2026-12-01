@@ -31,7 +31,7 @@ uv run --locked python -m learning_gcm.experiments run --restart runs/two-days/r
 ### 实验记录
 
 - [历史与理想化 CO₂](docs/long-runs.md) 记录真实积分的分辨率、初态、时间范围和相对于配对对照的变化。
-- [ERA5 与 T42](docs/experiment-data.md) 列出下载命令、来源和单位，保存逐日模式误差、持续性预报误差与有效面积。
+- [ERA5 与 T42](docs/experiment-data.md) 列出下载命令、来源和单位，保存逐日模式误差、持续性预报误差与有效面积。[一键复算天气个例](docs/chapter-06.md#66-由-era5-初始化的十天预报)
 - [第一章对照](docs/reference.md) 记录独立运行的上游 PlaSiC T21、10 层、一个模式日。
 - [与 PlaSiC 的逐项对照](docs/plasic-comparison.md) 区分上游教程公布的结果、本机独立运行与本项目的计算。
 

@@ -85,7 +85,7 @@ def nudged_state(model, direct, history, remap, native_sst, start):
     return replace(state, previous=None, steps=0)
 
 
-def forecast(data, truncation, levels, dt, co2, history=None, samples=None):
+def forecast(data, truncation, levels, dt, co2, history=None, samples=None, daily_rain=None, on_daily=None):
     if dt <= 0 or 86400 % dt or levels < 2:
         raise ValueError("Use at least two levels and a positive integer time step dividing one day")
     leads = data["lead_hours"]
@@ -147,9 +147,17 @@ def forecast(data, truncation, levels, dt, co2, history=None, samples=None):
     rows = []
     for i, lead in enumerate(leads):
         if i:
+            if daily_rain is not None:
+                rain = np.zeros(model.core.grid_shape)
             for _ in range(86400 // dt):
-                state, _ = model.advance(state)
+                state, diagnostics = model.advance(state, grid_precipitation=daily_rain is not None)
+                if daily_rain is not None:
+                    rain += diagnostics["precipitation_kg_m2_s"] * dt
+            if daily_rain is not None:
+                daily_rain.append(rain)
         f = model.core.fields(state.atmosphere)
+        if on_daily is not None:
+            on_daily(int(lead), model, state, f)
         mps = f["surface_pressure"]
         predicted = {name: sigma_to_pressure(f[field], sigma, mps, p)
                      for name, field, p in (("T500_K", "temperature", 50000),
@@ -190,6 +198,17 @@ def common_scores(direct, nudged, direct_samples, nudged_samples, weights):
         result["verification_mask"] = "intersection_of_direct_nudged_and_analyses"
 
 
+def save_forecast(result, source, spinup, out):
+    result["input_npz_sha256"] = hashlib.sha256(source.read_bytes()).hexdigest()
+    prefix = "forecast"
+    if result["initialization"] == "12h_nudging":
+        result["spinup_npz_sha256"] = hashlib.sha256(spinup.read_bytes()).hexdigest()
+        prefix = "forecast-nudged"
+    destination = out / f"{prefix}-{result['case']}.json"
+    destination.write_text(json.dumps(result, indent=2, allow_nan=False) + "\n", encoding="utf-8")
+    return destination
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--data", required=True, type=Path, help="directory from prepare_experiment_data.py era5")
@@ -220,13 +239,7 @@ def main():
             else:
                 results = [forecast(*params, history=history)]
         for result in results:
-            result["input_npz_sha256"] = hashlib.sha256(source.read_bytes()).hexdigest()
-            prefix = "forecast"
-            if result["initialization"] == "12h_nudging":
-                result["spinup_npz_sha256"] = hashlib.sha256(spinup.read_bytes()).hexdigest()
-                prefix = "forecast-nudged"
-            destination = args.out / f"{prefix}-{case}.json"
-            destination.write_text(json.dumps(result, indent=2, allow_nan=False) + "\n", encoding="utf-8")
+            destination = save_forecast(result, source, spinup, args.out)
             print(f"{case} +240 h: {destination}", flush=True)
 
 

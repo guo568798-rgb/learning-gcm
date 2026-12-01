@@ -67,8 +67,8 @@ class ClimateModel:
         return column_physics(f["temperature"], f["humidity"], f["u"], f["v"],
                               f["surface_pressure"], self.core.interfaces, surface, solar, ppm, self.dt)
 
-    def advance(self, state, *, co2=None):
-        """March one model step. Atmospheric and surface fluxes use one consistent column evaluation."""
+    def advance(self, state, *, co2=None, grid_precipitation=False):
+        """Advance one step; optionally expose the interval's surface rain flux on the grid."""
         ppm = self.co2 if co2 is None else float(co2)
         mid = self.clock.date((state.steps + 0.5) * self.dt)
         solar = insolation(self.grid.latitude, self.grid.longitude, mid, daily_mean=self.daily_mean)
@@ -85,12 +85,15 @@ class ClimateModel:
         new = ClimateState(atmosphere, previous, surface, state.steps + 1, state.experiment)
         if not np.isfinite(atmosphere).all() or not np.isfinite(surface_temperature(surface)).all():
             raise FloatingPointError(f"non-finite state after step {new.steps}")
-        return new, {
+        diagnostics = {
             "co2_ppm": ppm, "surface_temperature_K": self.grid.area_mean(surface_temperature(surface)),
             "toa_net_W_m2": self.grid.area_mean(column.fluxes.toa_net),
             "precipitation_mm_day": 86400 * self.grid.area_mean(column.fluxes.precipitation),
             "evaporation_mm_day": 86400 * self.grid.area_mean(column.fluxes.evaporation),
         }
+        if grid_precipitation:
+            diagnostics["precipitation_kg_m2_s"] = column.fluxes.precipitation
+        return new, diagnostics
 
     @staticmethod
     def _increments(column):

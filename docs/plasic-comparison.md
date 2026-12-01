@@ -36,4 +36,6 @@ PlaSiC 回归截距为 8.09 W/m²，斜率为 −0.806 W/(m²·K)，$-\text{截�
 | 7 月 15 日 | 5.49 / 5.39 / 4.02 | 135.84 / 133.83 / 101.05 | 8.38 / 8.40 / 9.77 |
 | 9 月 1 日 | 6.17 / 6.18 / 4.38 | 152.14 / 150.87 / 112.16 | 8.60 / 8.54 / 9.88 |
 
+同三个个例的降水另按 SEEPS 评分。教程 T85 直接、松弛两种配置公布的第十天平均值为 0.92、0.93；本项目 T21 对应为 0.971、0.952。水平网格和降水参数化不同。本项目持续性基线固定起报前 24 小时的降水，教程另列的气候平均降水基线有独立定义。[本项目降水记录与基线](precipitation.md) · [2 米空气温度对照](near-surface.md)
+
 本项目三个个例中，松弛均降低了第十天的位势高度误差，但持续性在高度和气温两项中仍有更小的 RMSE。矢量风则在三次直接起报和松弛起报中都优于持续性。[冬季直接起报](experiments/forecast-winter2020.json) · [冬季松弛](experiments/forecast-nudged-winter2020.json) · [夏季直接起报](experiments/forecast-summer2020.json) · [夏季松弛](experiments/forecast-nudged-summer2020.json) · [九月直接起报](experiments/forecast-typhoon2020.json) · [九月松弛](experiments/forecast-nudged-typhoon2020.json)

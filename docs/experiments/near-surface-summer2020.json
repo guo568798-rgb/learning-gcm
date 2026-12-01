@@ -1,0 +1,138 @@
+{
+  "case": "summer2020",
+  "variable": "air_temperature_at_2m",
+  "units": "K",
+  "source": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2022-6h-64x32_equiangular_conservative.zarr",
+  "start_utc": "2020-07-15T00",
+  "parameters": {
+    "truncation": 21,
+    "levels": 8,
+    "dt": 1200.0,
+    "start": "2020-07-15T00",
+    "calendar": "gregorian",
+    "daily_mean": false,
+    "scheme": "split",
+    "co2": 414.0
+  },
+  "grid": [
+    32,
+    64
+  ],
+  "verification_mask": "intersection_of_direct_nudged_verifying_analysis_and_initial_analysis",
+  "method": "neutral_log_height_surface_referenced_potential_temperature",
+  "thermal_roughness_m": {
+    "land": 0.01,
+    "open_water": 0.0001,
+    "consolidated_ice": 0.001
+  },
+  "source_chunk_sha256": {
+    ".zmetadata": "123bb279f6aa9c6375d5d2c2b95591aeddc797ec7400272a7b38f43f475b35e2",
+    "2m_temperature/899.0.0": "38e0125a814454399bbc3e66d090a4a1aacc8ed113f033d30a06878dfecf0f7f",
+    "latitude/0": "886ed4a4c20c1cbd44df758c399e73e893a977ce3c30a1f9776899eae738cc43",
+    "longitude/0": "e1924d9c72175fe942ae9aa0caea8c8f48962c8c855b056400c0f32391a54a94",
+    "time/3": "cc060e3c740c6d6983465fc7035ff6e238f29f31b8e68500a4c253fed6e26938"
+  },
+  "forecast_input_sha256": "3c0a77876865fe86c0757d3ee63de18479e50e00955e9a5832a8f5e628c7b730",
+  "spinup_input_sha256": "9de2e5bfd8d6df51142216a0071a8770f79ec37a0fb07f41b0ec21ddacfbd10a",
+  "daily_verification": [
+    {
+      "lead_hours": 0,
+      "valid_utc": "2020-07-15T00",
+      "direct_rmse_K": 2.6011361495392835,
+      "nudged_rmse_K": 2.9830119601613747,
+      "persistence_rmse_K": 0.0,
+      "fraction_of_globe": 1.0,
+      "grid_cells": 2048
+    },
+    {
+      "lead_hours": 24,
+      "valid_utc": "2020-07-16T00",
+      "direct_rmse_K": 3.6929526486232134,
+      "nudged_rmse_K": 3.761665719072779,
+      "persistence_rmse_K": 1.373738754705257,
+      "fraction_of_globe": 1.0,
+      "grid_cells": 2048
+    },
+    {
+      "lead_hours": 48,
+      "valid_utc": "2020-07-17T00",
+      "direct_rmse_K": 4.666078208343593,
+      "nudged_rmse_K": 4.6387347852618355,
+      "persistence_rmse_K": 1.8789851102816586,
+      "fraction_of_globe": 1.0,
+      "grid_cells": 2048
+    },
+    {
+      "lead_hours": 72,
+      "valid_utc": "2020-07-18T00",
+      "direct_rmse_K": 5.265051705165455,
+      "nudged_rmse_K": 5.222516055773352,
+      "persistence_rmse_K": 2.222096098620582,
+      "fraction_of_globe": 1.0,
+      "grid_cells": 2048
+    },
+    {
+      "lead_hours": 96,
+      "valid_utc": "2020-07-19T00",
+      "direct_rmse_K": 5.597844708840587,
+      "nudged_rmse_K": 5.51784558623002,
+      "persistence_rmse_K": 2.311743050309619,
+      "fraction_of_globe": 1.0,
+      "grid_cells": 2048
+    },
+    {
+      "lead_hours": 120,
+      "valid_utc": "2020-07-20T00",
+      "direct_rmse_K": 5.668704209982831,
+      "nudged_rmse_K": 5.579550619446163,
+      "persistence_rmse_K": 2.418065744319095,
+      "fraction_of_globe": 1.0,
+      "grid_cells": 2048
+    },
+    {
+      "lead_hours": 144,
+      "valid_utc": "2020-07-21T00",
+      "direct_rmse_K": 5.677946318122803,
+      "nudged_rmse_K": 5.596590101200236,
+      "persistence_rmse_K": 2.4745753508651105,
+      "fraction_of_globe": 1.0,
+      "grid_cells": 2048
+    },
+    {
+      "lead_hours": 168,
+      "valid_utc": "2020-07-22T00",
+      "direct_rmse_K": 5.575298562782296,
+      "nudged_rmse_K": 5.516758593108039,
+      "persistence_rmse_K": 2.5767859921017235,
+      "fraction_of_globe": 1.0,
+      "grid_cells": 2048
+    },
+    {
+      "lead_hours": 192,
+      "valid_utc": "2020-07-23T00",
+      "direct_rmse_K": 5.420030949228259,
+      "nudged_rmse_K": 5.369262195383536,
+      "persistence_rmse_K": 2.7065157142242344,
+      "fraction_of_globe": 1.0,
+      "grid_cells": 2048
+    },
+    {
+      "lead_hours": 216,
+      "valid_utc": "2020-07-24T00",
+      "direct_rmse_K": 5.312680404359402,
+      "nudged_rmse_K": 5.255956492086953,
+      "persistence_rmse_K": 2.5288726652772677,
+      "fraction_of_globe": 1.0,
+      "grid_cells": 2048
+    },
+    {
+      "lead_hours": 240,
+      "valid_utc": "2020-07-25T00",
+      "direct_rmse_K": 5.2518028365705085,
+      "nudged_rmse_K": 5.177265212243678,
+      "persistence_rmse_K": 2.4301219238350256,
+      "fraction_of_globe": 1.0,
+      "grid_cells": 2048
+    }
+  ]
+}
