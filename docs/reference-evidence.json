@@ -1,0 +1,136 @@
+{
+  "purpose": "One-day smoke test of the unmodified external reference executable. These figures do not validate climate statistics or a second implementation.",
+  "upstream": {
+    "url": "https://github.com/sunmoumou1/PlaSiC",
+    "commit": "6f37122ee3039939483eca08f72f070d206efac2",
+    "source_modifications": []
+  },
+  "environment": {
+    "system": "WSL Ubuntu 24.04 x86-64",
+    "shtns": "3.7.5 (OpenMP disabled)",
+    "fftw": "3.3.10",
+    "netcdf_c": "4.9.2",
+    "lapack": "3.12.0"
+  },
+  "build": {
+    "target": "make -C src -j4 all",
+    "options": [
+      "MPI=0",
+      "NPRO=1",
+      "NLAT=32",
+      "NLEV=10",
+      "BUILD_DIR=../build/T21_serial"
+    ],
+    "deep_ocean_levels": 16,
+    "extra_flags": "Include and library search paths for the locally extracted dependencies."
+  },
+  "run": {
+    "working_directory": "src",
+    "executable": "../build/T21_serial/plasic.x",
+    "arguments": [
+      "--steps",
+      "48",
+      "--co2-ppm",
+      "280",
+      "--start-year",
+      "2000",
+      "--frame-interval",
+      "12",
+      "--progress-interval",
+      "12",
+      "--frames",
+      "../ref-frames/fields.dat",
+      "--progress",
+      "../ref-frames/progress.jsonl",
+      "--output",
+      "../ref-frames/final.restart"
+    ],
+    "initial_condition": "Cold start from eight bundled T21 NetCDF surface files, no restart supplied.",
+    "exit_code": 0,
+    "model_start": "2000-01-01T00:00",
+    "model_end": "2000-01-02T00:00",
+    "step_minutes": 30,
+    "completed_steps": 48
+  },
+  "frame_checks": {
+    "grid": {
+      "longitudes": 64,
+      "latitudes": 32,
+      "atmosphere_levels": 10,
+      "ocean_levels": 16
+    },
+    "model_times": [
+      "2000-01-01T06:00",
+      "2000-01-01T12:00",
+      "2000-01-01T18:00",
+      "2000-01-02T00:00"
+    ],
+    "variables_per_time": 37,
+    "variable_records": 148,
+    "float32_values_checked": 1433600,
+    "all_values_finite": true,
+    "all_payload_checksums_and_min_max_match_headers": true,
+    "dimension_order": [
+      "layer",
+      "latitude",
+      "longitude"
+    ],
+    "selected_fields_at_end": {
+      "surface_air_temperature": {
+        "units": "K",
+        "shape": [
+          1,
+          32,
+          64
+        ],
+        "min": 247.33334350585938,
+        "max": 279.44677734375
+      },
+      "surface_pressure": {
+        "units": "Pa",
+        "shape": [
+          1,
+          32,
+          64
+        ],
+        "min": 56172.36328125,
+        "max": 108267.421875
+      },
+      "precipitation": {
+        "units": "mm/hr",
+        "shape": [
+          1,
+          32,
+          64
+        ],
+        "min": 0.0,
+        "max": 1.0436512231826782
+      },
+      "zonal_wind": {
+        "units": "m s-1",
+        "shape": [
+          10,
+          32,
+          64
+        ],
+        "min": -7.887676239013672,
+        "max": 9.42000675201416
+      },
+      "sea_surface_temperature": {
+        "units": "K",
+        "shape": [
+          1,
+          32,
+          64
+        ],
+        "min": 271.25,
+        "max": 303.3269958496094
+      }
+    }
+  },
+  "output_sha256": {
+    "fields.dat": "a5e2222f754e428dc7f4f7589017a9883b50e059dc9891069818bcb3162332ac",
+    "final.restart": "bee3ae46caf1aa961379c5c07255f334b8b182676ed72f26935c3e71136fc5d0"
+  },
+  "hash_scope": "These hashes identify this build and machine. Other toolchains or math libraries can produce different floating-point results."
+}
