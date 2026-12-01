@@ -175,7 +175,11 @@ class PrimitiveCore:
 
     def apply_physics(self, state, increments):
         """Apply finite increments: m/s, K and kg/kg; surface pressure is unchanged."""
-        updated = state + self._forcing(state, increments)
+        return self.add_resolved_increment(state, self._forcing(state, increments))
+
+    def add_resolved_increment(self, state, increment):
+        """Add a spectral increment, preserving nonnegative layer water on the grid."""
+        updated = state + increment
         self._positive_water(updated[self.w])
         return updated
 
