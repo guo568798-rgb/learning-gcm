@@ -1,44 +1,49 @@
 # learning-gcm
 
-按 [PlaSiC Online Tutorial](https://sunmoumou1.github.io/PlaSiC/tutorial/) 的章节顺序学习怎样编写大气环流模式。本仓库用 Python 和 NumPy 独立实现动力学；上游 PlaSiC 作为单独的对照程序，有自己的源码和许可证。
+跟着 [PlaSiC Online Tutorial](https://sunmoumou1.github.io/PlaSiC/tutorial/) 从一层旋转大气写到大气、陆地、冰与海洋的耦合模式。动力、物理过程、实验程序和桌面界面在本仓库独立实现。PlaSiC 单独运行，用于核对设计和结果。[上游对照记录](docs/reference.md)
 
-**第一章的问题是：如果让一个波在旋转的地球上走一天，我们能否算对它往哪边走、走多远？** 当前实现是一层、无辐散、无摩擦的正压大气，用球谐函数表示全球相对涡度。它已经可以积分、诊断和续跑。三维温度、垂直运动、水汽与降水留给后续章节。
+## 在 Windows 跑出第一个结果
 
-![同一色标下的初始相对涡度与 24 小时后的结果。波峰向西移动 36.1 度。](docs/rossby-wave.png)
+用有仓库访问权的 GitHub 账号克隆，或下载 ZIP 并解压。在仓库目录打开 PowerShell。安装了 uv 后运行下面三行即可；uv 会按锁文件准备 Python 环境。模式的基本运行只依赖 NumPy。
 
-## 运行第一个实验
+~~~powershell
+uv run --locked python -m learning_gcm --case rossby --steps 96 --dt 900 --out runs/wave
+uv run --locked python -m learning_gcm.experiments run --case control --days 2 --out runs/two-days
+uv run --locked python -m learning_gcm.experiments run --restart runs/two-days/restart.npz --days 2 --out runs/continued
+~~~
 
-在仓库根目录运行。需要 Python 3.11 或更新版本。使用 uv 时会从锁文件安装 NumPy。
+第一条命令算一个 Rossby 波向西移多远。第二条启动有温度、水汽、海洋和冰的耦合模式。第三条读回存档，再积分两天。每次选择新的输出目录。耦合结果含逐时段全球诊断 diagnostics.csv、末时刻格点场 fields.npz、可复制到另一台电脑的 restart.npz，以及记录参数和日期的 summary.json。已有 Python 3.11 或更高版本也可在虚拟环境运行 `python -m pip install .`，随后省略 `uv run --locked`。
 
-```sh
-uv run --locked python -m learning_gcm --case rossby --steps 96 --dt 900 --out runs/day1
+## 按教程逐章阅读
+
+| 章 | 在这里能做什么 |
+| --- | --- |
+| [1 使用指南](docs/chapter-01.md) | 跟踪一层波动的一个时间步；用解析解验算 Rossby 波相速 |
+| [2 动力核心](docs/chapter-02.md) | 从静力原始方程推到球谐变换、σ 层、半隐式重力波、蛙跳与滤波 |
+| [3 大气物理](docs/chapter-03.md) | 计算辐射、湍流、凝结与雨；检查热量和水汽收支 |
+| [4 地表耦合](docs/chapter-04.md) | 让土壤、地表水、冰和三层海洋交换能量与淡水 |
+| [5 时钟与太阳](docs/chapter-05.md) | 使用两种历法，求解轨道与日照，用全球平均短波验算 |
+| [6 实验](docs/chapter-06.md) | 检查性能、历史与理想化 CO₂ 实验、存档、T42 冷启动和三次十天预报 |
+| [7 MPI 并行](docs/chapter-07.md) | 多进程分摊纬圈，比较完整时间步与串行解的差异 |
+| [8 桌面应用](docs/chapter-08.md) | 运行或停止积分，回放温度、湿度、风场，切换高度并旋转地球 |
+| [9 数学和编程附录](docs/chapter-09.md) | 核对矩阵、向量球谐与高斯权重；编译 C 算例，查物理常数 |
+
+### 实验记录
+
+- [历史与理想化 CO₂](docs/long-runs.md) 记录真实积分的分辨率、初态、时间范围和相对于配对对照的变化。
+- [ERA5 与 T42](docs/experiment-data.md) 列出下载命令、来源和单位，保存逐日模式误差、持续性预报误差与有效面积。
+- [第一章对照](docs/reference.md) 记录独立运行的上游 PlaSiC T21、10 层、一个模式日。
+- [与 PlaSiC 的逐项对照](docs/plasic-comparison.md) 区分上游教程公布的结果、本机独立运行与本项目的计算。
+
+![单层 Rossby 波初态和 24 小时后的相对涡度场](docs/rossby-wave.png)
+
+## 在本机验证和打开界面
+
+~~~powershell
 uv run --locked python -m unittest discover -s tests -v
-```
+uv run --locked --extra studio python -m learning_gcm.studio
+~~~
 
-已有 Python 和 NumPy 的环境也可以把命令开头的 `uv run --locked` 去掉。默认网格为 T21，32 个高斯纬度、64 个经度，时间步长为 900 秒。每次运行请选一个新的输出目录。
+可选组件按用途安装。studio 用于 Qt 窗口，longrun 用于编译加速的长积分，inputs 用于准备外部数据，mpi 需要另装兼容的 MPI 运行时，plots 用于重画诊断图。核心数组的时间单位为秒，温度为 K，气压为 Pa，比湿为 kg/kg。参数化与分辨率的选择会影响模拟气候和预报误差，第六章列出了每个案例的设置。
 
-| 输出 | 可以检查什么 |
-| --- | --- |
-| `summary.json` | 积分时长、波峰位移、涡度相对均方根误差、守恒量的相对变化 |
-| `fields.npz` | 经纬度、初末涡度场、最终的东西风与南北风；包含单位的数组名可以用 NumPy 查看 |
-| `diagnostics.csv` | 初始时刻及每一步的全球平均动能、绝对涡度平方的一半的全球平均值、全球平均相对涡度、最大风速 |
-| `restart.npz` | 当前谱系数、模式时间、初值类型、截断阶数和行星参数，用于精确续跑 |
-
-双波实验可以检验非线性相互作用。第三条命令使用可选的 Matplotlib 重画上图。
-
-```sh
-uv run --locked python -m learning_gcm --case interacting --out runs/two-waves
-uv run --locked python -m learning_gcm --restart runs/day1/restart.npz --steps 96 --out runs/day2
-uv run --with matplotlib python tools/plot_run.py runs/day1 --out runs/day1/vorticity.png
-```
-
-## 按教程阅读
-
-| 教程顺序 | 仓库里的对应工作 |
-| --- | --- |
-| §1.1 先运行 | 自写单层模式和上游三维 PlaSiC 各跑一个模式日，分别保存结果。[上游对照记录](docs/reference.md) |
-| §1.2 一个时间步 | 追踪相对涡度如何变成风、风如何输送绝对涡度，以及时间积分如何更新状态。[数值说明](docs/chapter-01.md) |
-| §1.3 状态变量 | 区分需续存的预报量和可以重算的诊断量，核对变量的单位与数组形状。[状态表](docs/chapter-01.md#状态和单位) |
-| §2 动力核心 | 下一步从控制方程开始，将当前无辐散的一层推广到含辐散、温度和气压的多层干大气；随后验证垂直离散、重力波和时间积分。 |
-
-源码入口为 [dynamics.py](learning_gcm/dynamics.py)，运行与续跑由 [命令行入口](learning_gcm/__main__.py) 处理。球面正压方程与谱方法的推导可参阅 [NOAA/GFDL 的正压涡度方程讲义](https://www.gfdl.noaa.gov/wp-content/uploads/files/user_files/pjp/barotropic.pdf)。
+仓库 Actions 页面的 **Verify tutorial** 可以手动触发 Windows 回归、Linux MPI 和 C 算例。全套长气候试验与 ERA5 数据下载由第六章的本地命令执行。

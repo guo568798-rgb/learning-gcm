@@ -1,0 +1,69 @@
+{
+  "description": "Cold-start annual means after every coupled time step. Both calendar years are nonleap. The forcing is fixed at the 1850 annual CO2 concentration and modern orbital geometry repeats each year.",
+  "cases": {
+    "t1": {
+      "reference_year": 1850,
+      "spinup_year": 1341,
+      "steps": 4380,
+      "numpy_reference": {
+        "co2_ppm": 284.3095157500169,
+        "surface_temperature_K": 292.8513724574784,
+        "toa_net_W_m2": 19.68177046854987,
+        "precipitation_mm_day": 1.2972052508800311,
+        "evaporation_mm_day": 1.3608602791806423,
+        "lowest_air_temperature_K": 281.2050160744425,
+        "ocean_temperature_K": 279.52619583453475
+      },
+      "compiled": {
+        "co2_ppm": 284.3095157500169,
+        "surface_temperature_K": 292.85137245747853,
+        "toa_net_W_m2": 19.68177046855261,
+        "precipitation_mm_day": 1.2972052508799616,
+        "evaporation_mm_day": 1.3608602791805746,
+        "lowest_air_temperature_K": 281.2050160744426,
+        "ocean_temperature_K": 279.52619583453475
+      },
+      "compiled_minus_reference": {
+        "co2_ppm": 0.0,
+        "surface_temperature_K": 1.1368683772161603e-13,
+        "toa_net_W_m2": 2.7391422463551862e-12,
+        "precipitation_mm_day": -6.94999613415348e-14,
+        "evaporation_mm_day": -6.772360450213455e-14,
+        "lowest_air_temperature_K": 1.1368683772161603e-13,
+        "ocean_temperature_K": 0.0
+      }
+    },
+    "t2": {
+      "reference_year": 1850,
+      "spinup_year": 1341,
+      "steps": 8760,
+      "numpy_reference": {
+        "co2_ppm": 284.3095157500262,
+        "surface_temperature_K": 292.8774903472167,
+        "toa_net_W_m2": 22.533282105387904,
+        "precipitation_mm_day": 1.3338728482195046,
+        "evaporation_mm_day": 1.393758364851035,
+        "lowest_air_temperature_K": 281.2537590384156,
+        "ocean_temperature_K": 279.5103178463542
+      },
+      "compiled": {
+        "co2_ppm": 284.3095157500262,
+        "surface_temperature_K": 292.8774903472168,
+        "toa_net_W_m2": 22.533282105393003,
+        "precipitation_mm_day": 1.3338728482194424,
+        "evaporation_mm_day": 1.3937583648509644,
+        "lowest_air_temperature_K": 281.25375903841615,
+        "ocean_temperature_K": 279.5103178463542
+      },
+      "compiled_minus_reference": {
+        "co2_ppm": 0.0,
+        "surface_temperature_K": 1.1368683772161603e-13,
+        "toa_net_W_m2": 5.098144129078719e-12,
+        "precipitation_mm_day": -6.217248937900877e-14,
+        "evaporation_mm_day": -7.061018436615996e-14,
+        "lowest_air_temperature_K": 5.684341886080801e-13,
+        "ocean_temperature_K": 0.0
+      }
+    }
+  }
+}

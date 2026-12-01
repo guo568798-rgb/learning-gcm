@@ -1,0 +1,31 @@
+name: Verify tutorial
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install ".[studio,longrun]"
+      - run: python -m unittest discover -s tests -v
+        env:
+          QT_QPA_PLATFORM: offscreen
+      - run: python -m learning_gcm.experiments run --case historical --days 1 --out runs/historical
+  mpi-and-c:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install ".[mpi]" mpich
+      - run: mpiexec -n 2 python -m learning_gcm.parallel --steps 24
+        env:
+          OPENBLAS_NUM_THREADS: "1"
+      - run: cc -std=c11 -Wall -Wextra -Werror -pedantic examples/gaussian_mean.c -lm -o /tmp/gaussian-mean && /tmp/gaussian-mean
