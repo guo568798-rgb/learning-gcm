@@ -84,4 +84,3 @@ class CoupledTests(unittest.TestCase):
                 net += model.dt/86400*(diag["evaporation_mm_day"]-diag["precipitation_mm_day"])
             q1 = model.core.diagnostics(state.atmosphere)["mean_water_column_kg_m2"]
             self.assertAlmostEqual(q1-q0,net,places=10)
-

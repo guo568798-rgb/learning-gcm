@@ -1,0 +1,83 @@
+{
+  "grid": [
+    64,
+    128
+  ],
+  "parameters": {
+    "truncation": 42,
+    "levels": 3,
+    "dt": 120.0,
+    "start": "2000-01-01",
+    "calendar": "gregorian",
+    "daily_mean": false,
+    "scheme": "split",
+    "co2": 280.0
+  },
+  "surface_fields": {
+    "orography": {
+      "records": 1,
+      "selected_slot": 0,
+      "minimum": 0.0,
+      "maximum": 50628.824,
+      "selected_area_mean": 2272.038900797763
+    },
+    "land_sea_mask": {
+      "records": 1,
+      "selected_slot": 0,
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "selected_area_mean": 0.2890344522611056
+    },
+    "surface_temperature": {
+      "records": 14,
+      "selected_slot": 1,
+      "minimum": 269.925,
+      "maximum": 306.835,
+      "selected_area_mean": 290.19304893434173
+    },
+    "sea_ice_cover": {
+      "records": 14,
+      "selected_slot": 1,
+      "minimum": -83.45,
+      "maximum": 108.29,
+      "selected_area_mean": 9.35872467407443
+    },
+    "roughness_length": {
+      "records": 1,
+      "selected_slot": 0,
+      "minimum": 0.0001,
+      "maximum": 36.6793,
+      "selected_area_mean": 1.0839717598656446
+    },
+    "background_albedo": {
+      "records": 14,
+      "selected_slot": 1,
+      "minimum": 0.07,
+      "maximum": 0.7,
+      "selected_area_mean": 0.19843812011379278
+    },
+    "glacier_fraction": {
+      "records": 1,
+      "selected_slot": 0,
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "selected_area_mean": 0.043847836686379135
+    },
+    "soil_water_capacity": {
+      "records": 1,
+      "selected_slot": 0,
+      "minimum": 0.001,
+      "maximum": 2.06344,
+      "selected_area_mean": 0.5231865163704644
+    }
+  },
+  "steps": 4,
+  "elapsed_seconds": 480,
+  "last_step": {
+    "co2_ppm": 280.0,
+    "surface_temperature_K": 290.30665133500725,
+    "toa_net_W_m2": 18.730544965106255,
+    "precipitation_mm_day": 0.21390964654782443,
+    "evaporation_mm_day": 1.403965604057094
+  }
+}

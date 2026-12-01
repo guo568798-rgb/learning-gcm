@@ -1,0 +1,596 @@
+{
+  "case": "winter2020",
+  "initialization": "direct",
+  "weatherbench2_store": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2022-6h-64x32_equiangular_conservative.zarr",
+  "sst_store": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3",
+  "parameters": {
+    "truncation": 21,
+    "levels": 8,
+    "dt": 1200.0,
+    "start": "2020-01-15T00",
+    "calendar": "gregorian",
+    "daily_mean": false,
+    "scheme": "split",
+    "co2": 414.0
+  },
+  "grid": [
+    32,
+    64
+  ],
+  "daily_verification": [
+    {
+      "lead_hours": 0,
+      "valid_utc": "2020-01-15T00",
+      "T500_K": {
+        "model_rmse": 0.785396554328785,
+        "persistence_rmse": 0.0,
+        "fraction_of_globe": 1.0,
+        "grid_cells": 2048
+      },
+      "T850_K": {
+        "model_rmse": 1.0089483713889686,
+        "persistence_rmse": 0.0,
+        "fraction_of_globe": 0.9240576660089977,
+        "grid_cells": 1771
+      },
+      "U850_m_s": {
+        "model_rmse": 1.4725833644680617,
+        "persistence_rmse": 0.0,
+        "fraction_of_globe": 0.9240576660089977,
+        "grid_cells": 1771
+      },
+      "V850_m_s": {
+        "model_rmse": 1.6835238767944862,
+        "persistence_rmse": 0.0,
+        "fraction_of_globe": 0.9240576660089977,
+        "grid_cells": 1771
+      },
+      "Q700_g_kg": {
+        "model_rmse": 0.586443074119643,
+        "persistence_rmse": 0.0,
+        "fraction_of_globe": 0.9845416081887234,
+        "grid_cells": 1960
+      },
+      "surface_pressure_Pa": {
+        "model_rmse": 1625.8898870581836,
+        "persistence_rmse": 0.0,
+        "fraction_of_globe": 1.0,
+        "grid_cells": 2048
+      },
+      "Z500_m": {
+        "model_rmse": 28.171880713950504,
+        "persistence_rmse": 0.0,
+        "fraction_of_globe": 1.0,
+        "grid_cells": 2048
+      },
+      "wind850_m_s": {
+        "model_rmse": 2.236683797286781,
+        "persistence_rmse": 0.0,
+        "fraction_of_globe": 0.9240576660089977,
+        "grid_cells": 1771
+      }
+    },
+    {
+      "lead_hours": 24,
+      "valid_utc": "2020-01-16T00",
+      "T500_K": {
+        "model_rmse": 2.2492021863476266,
+        "persistence_rmse": 2.629571907950323,
+        "fraction_of_globe": 1.0,
+        "grid_cells": 2048
+      },
+      "T850_K": {
+        "model_rmse": 2.5520776275582677,
+        "persistence_rmse": 2.7125231326555586,
+        "fraction_of_globe": 0.9211600028081548,
+        "grid_cells": 1764
+      },
+      "U850_m_s": {
+        "model_rmse": 3.6317799888231224,
+        "persistence_rmse": 4.381952557260269,
+        "fraction_of_globe": 0.9211600028081548,
+        "grid_cells": 1764
+      },
+      "V850_m_s": {
+        "model_rmse": 3.8183580187349793,
+        "persistence_rmse": 5.8089845796649735,
+        "fraction_of_globe": 0.9211600028081548,
+        "grid_cells": 1764
+      },
+      "Q700_g_kg": {
+        "model_rmse": 1.2350578093208362,
+        "persistence_rmse": 1.109125636814334,
+        "fraction_of_globe": 0.9845416081887234,
+        "grid_cells": 1960
+      },
+      "surface_pressure_Pa": {
+        "model_rmse": 1679.8531775630793,
+        "persistence_rmse": 570.3929292680394,
+        "fraction_of_globe": 1.0,
+        "grid_cells": 2048
+      },
+      "Z500_m": {
+        "model_rmse": 50.581567440357915,
+        "persistence_rmse": 58.97477862313265,
+        "fraction_of_globe": 1.0,
+        "grid_cells": 2048
+      },
+      "wind850_m_s": {
+        "model_rmse": 5.269694853257994,
+        "persistence_rmse": 7.276387157158782,
+        "fraction_of_globe": 0.9211600028081548,
+        "grid_cells": 1764
+      }
+    },
+    {
+      "lead_hours": 48,
+      "valid_utc": "2020-01-17T00",
+      "T500_K": {
+        "model_rmse": 3.1931475172451913,
+        "persistence_rmse": 3.3751824325049475,
+        "fraction_of_globe": 1.0,
+        "grid_cells": 2048
+      },
+      "T850_K": {
+        "model_rmse": 3.687184875045258,
+        "persistence_rmse": 3.7034010921427902,
+        "fraction_of_globe": 0.9227676599834317,
+        "grid_cells": 1766
+      },
+      "U850_m_s": {
+        "model_rmse": 4.698919959920106,
+        "persistence_rmse": 5.358815361872907,
+        "fraction_of_globe": 0.9227676599834317,
+        "grid_cells": 1766
+      },
+      "V850_m_s": {
+        "model_rmse": 5.224619167135975,
+        "persistence_rmse": 7.071927954068112,
+        "fraction_of_globe": 0.9227676599834317,
+        "grid_cells": 1766
+      },
+      "Q700_g_kg": {
+        "model_rmse": 1.7717055160682695,
+        "persistence_rmse": 1.4527877746769962,
+        "fraction_of_globe": 0.9845416081887234,
+        "grid_cells": 1960
+      },
+      "surface_pressure_Pa": {
+        "model_rmse": 1730.853761697076,
+        "persistence_rmse": 810.013269169138,
+        "fraction_of_globe": 1.0,
+        "grid_cells": 2048
+      },
+      "Z500_m": {
+        "model_rmse": 75.61572900364713,
+        "persistence_rmse": 86.03688815435162,
+        "fraction_of_globe": 1.0,
+        "grid_cells": 2048
+      },
+      "wind850_m_s": {
+        "model_rmse": 7.026840985203818,
+        "persistence_rmse": 8.872940159280635,
+        "fraction_of_globe": 0.9227676599834317,
+        "grid_cells": 1766
+      }
+    },
+    {
+      "lead_hours": 72,
+      "valid_utc": "2020-01-18T00",
+      "T500_K": {
+        "model_rmse": 3.8903784354662214,
+        "persistence_rmse": 3.6991795206905467,
+        "fraction_of_globe": 1.0,
+        "grid_cells": 2048
+      },
+      "T850_K": {
+        "model_rmse": 4.407403769508675,
+        "persistence_rmse": 4.0147927430921175,
+        "fraction_of_globe": 0.9211944971920277,
+        "grid_cells": 1762
+      },
+      "U850_m_s": {
+        "model_rmse": 5.42691794130505,
+        "persistence_rmse": 6.031239274411188,
+        "fraction_of_globe": 0.9211944971920277,
+        "grid_cells": 1762
+      },
+      "V850_m_s": {
+        "model_rmse": 6.216464740242858,
+        "persistence_rmse": 7.46007152556671,
+        "fraction_of_globe": 0.9211944971920277,
+        "grid_cells": 1762
+      },
+      "Q700_g_kg": {
+        "model_rmse": 2.076500710337964,
+        "persistence_rmse": 1.5627744275740398,
+        "fraction_of_globe": 0.9845416081887234,
+        "grid_cells": 1960
+      },
+      "surface_pressure_Pa": {
+        "model_rmse": 1794.6815679134918,
+        "persistence_rmse": 912.8672768593017,
+        "fraction_of_globe": 1.0,
+        "grid_cells": 2048
+      },
+      "Z500_m": {
+        "model_rmse": 95.97479095397546,
+        "persistence_rmse": 98.27264824924131,
+        "fraction_of_globe": 1.0,
+        "grid_cells": 2048
+      },
+      "wind850_m_s": {
+        "model_rmse": 8.252022310218347,
+        "persistence_rmse": 9.593149344807014,
+        "fraction_of_globe": 0.9211944971920277,
+        "grid_cells": 1762
+      }
+    },
+    {
+      "lead_hours": 96,
+      "valid_utc": "2020-01-19T00",
+      "T500_K": {
+        "model_rmse": 4.322817183626102,
+        "persistence_rmse": 4.17303647815199,
+        "fraction_of_globe": 1.0,
+        "grid_cells": 2048
+      },
+      "T850_K": {
+        "model_rmse": 4.8522048807053055,
+        "persistence_rmse": 4.414571363790791,
+        "fraction_of_globe": 0.9222752818580223,
+        "grid_cells": 1767
+      },
+      "U850_m_s": {
+        "model_rmse": 5.938548409187697,
+        "persistence_rmse": 6.650395431676887,
+        "fraction_of_globe": 0.9222752818580223,
+        "grid_cells": 1767
+      },
+      "V850_m_s": {
+        "model_rmse": 6.295205953521394,
+        "persistence_rmse": 7.525704051845537,
+        "fraction_of_globe": 0.9222752818580223,
+        "grid_cells": 1767
+      },
+      "Q700_g_kg": {
+        "model_rmse": 2.2853108893430587,
+        "persistence_rmse": 1.6404463896240002,
+        "fraction_of_globe": 0.9845964410794225,
+        "grid_cells": 1961
+      },
+      "surface_pressure_Pa": {
+        "model_rmse": 1799.2596023014128,
+        "persistence_rmse": 941.4489248479633,
+        "fraction_of_globe": 1.0,
+        "grid_cells": 2048
+      },
+      "Z500_m": {
+        "model_rmse": 109.82648964568544,
+        "persistence_rmse": 110.42491786022401,
+        "fraction_of_globe": 1.0,
+        "grid_cells": 2048
+      },
+      "wind850_m_s": {
+        "model_rmse": 8.654246079556376,
+        "persistence_rmse": 10.043106136730465,
+        "fraction_of_globe": 0.9222752818580223,
+        "grid_cells": 1767
+      }
+    },
+    {
+      "lead_hours": 120,
+      "valid_utc": "2020-01-20T00",
+      "T500_K": {
+        "model_rmse": 4.693412512613938,
+        "persistence_rmse": 4.121645109478466,
+        "fraction_of_globe": 1.0,
+        "grid_cells": 2048
+      },
+      "T850_K": {
+        "model_rmse": 5.369038595528011,
+        "persistence_rmse": 4.75498972576194,
+        "fraction_of_globe": 0.9227984786814994,
+        "grid_cells": 1770
+      },
+      "U850_m_s": {
+        "model_rmse": 6.527301360242349,
+        "persistence_rmse": 7.441951439636138,
+        "fraction_of_globe": 0.9227984786814994,
+        "grid_cells": 1770
+      },
+      "V850_m_s": {
+        "model_rmse": 6.171783101375537,
+        "persistence_rmse": 7.56718810903921,
+        "fraction_of_globe": 0.9227984786814994,
+        "grid_cells": 1770
+      },
+      "Q700_g_kg": {
+        "model_rmse": 2.3669475453919815,
+        "persistence_rmse": 1.6999551280638139,
+        "fraction_of_globe": 0.9845416081887235,
+        "grid_cells": 1960
+      },
+      "surface_pressure_Pa": {
+        "model_rmse": 1829.5486050167883,
+        "persistence_rmse": 1015.3017208072462,
+        "fraction_of_globe": 1.0,
+        "grid_cells": 2048
+      },
+      "Z500_m": {
+        "model_rmse": 120.36353875885942,
+        "persistence_rmse": 118.78708935184812,
+        "fraction_of_globe": 1.0,
+        "grid_cells": 2048
+      },
+      "wind850_m_s": {
+        "model_rmse": 8.983126944324358,
+        "persistence_rmse": 10.613433803792569,
+        "fraction_of_globe": 0.9227984786814994,
+        "grid_cells": 1770
+      }
+    },
+    {
+      "lead_hours": 144,
+      "valid_utc": "2020-01-21T00",
+      "T500_K": {
+        "model_rmse": 5.029313817318874,
+        "persistence_rmse": 4.317003391514312,
+        "fraction_of_globe": 1.0,
+        "grid_cells": 2048
+      },
+      "T850_K": {
+        "model_rmse": 5.697853021637128,
+        "persistence_rmse": 5.133097643966181,
+        "fraction_of_globe": 0.9233046430189221,
+        "grid_cells": 1774
+      },
+      "U850_m_s": {
+        "model_rmse": 6.655440689282835,
+        "persistence_rmse": 7.646754968840481,
+        "fraction_of_globe": 0.9233046430189221,
+        "grid_cells": 1774
+      },
+      "V850_m_s": {
+        "model_rmse": 6.150242357959207,
+        "persistence_rmse": 7.778938238616771,
+        "fraction_of_globe": 0.9233046430189221,
+        "grid_cells": 1774
+      },
+      "Q700_g_kg": {
+        "model_rmse": 2.4444390951129296,
+        "persistence_rmse": 1.8595933224083492,
+        "fraction_of_globe": 0.9841839267788145,
+        "grid_cells": 1961
+      },
+      "surface_pressure_Pa": {
+        "model_rmse": 1846.5268162524771,
+        "persistence_rmse": 1081.6574987497024,
+        "fraction_of_globe": 1.0,
+        "grid_cells": 2048
+      },
+      "Z500_m": {
+        "model_rmse": 126.11945587592143,
+        "persistence_rmse": 123.55373863822648,
+        "fraction_of_globe": 1.0,
+        "grid_cells": 2048
+      },
+      "wind850_m_s": {
+        "model_rmse": 9.062029123226056,
+        "persistence_rmse": 10.908012727976658,
+        "fraction_of_globe": 0.9233046430189221,
+        "grid_cells": 1774
+      }
+    },
+    {
+      "lead_hours": 168,
+      "valid_utc": "2020-01-22T00",
+      "T500_K": {
+        "model_rmse": 5.368830065702019,
+        "persistence_rmse": 4.580196139846006,
+        "fraction_of_globe": 1.0,
+        "grid_cells": 2048
+      },
+      "T850_K": {
+        "model_rmse": 5.941116936715261,
+        "persistence_rmse": 5.061633186848361,
+        "fraction_of_globe": 0.9214307657110624,
+        "grid_cells": 1772
+      },
+      "U850_m_s": {
+        "model_rmse": 6.511190746837236,
+        "persistence_rmse": 7.668770402272091,
+        "fraction_of_globe": 0.9214307657110624,
+        "grid_cells": 1772
+      },
+      "V850_m_s": {
+        "model_rmse": 6.498275312161268,
+        "persistence_rmse": 8.047088750391124,
+        "fraction_of_globe": 0.9214307657110624,
+        "grid_cells": 1772
+      },
+      "Q700_g_kg": {
+        "model_rmse": 2.4731888906206985,
+        "persistence_rmse": 2.0172203878599193,
+        "fraction_of_globe": 0.984794816589651,
+        "grid_cells": 1962
+      },
+      "surface_pressure_Pa": {
+        "model_rmse": 1857.3461956177293,
+        "persistence_rmse": 1098.2202348861865,
+        "fraction_of_globe": 1.0,
+        "grid_cells": 2048
+      },
+      "Z500_m": {
+        "model_rmse": 131.8259148693024,
+        "persistence_rmse": 126.20188024618474,
+        "fraction_of_globe": 1.0,
+        "grid_cells": 2048
+      },
+      "wind850_m_s": {
+        "model_rmse": 9.199086203223855,
+        "persistence_rmse": 11.116009933399475,
+        "fraction_of_globe": 0.9214307657110624,
+        "grid_cells": 1772
+      }
+    },
+    {
+      "lead_hours": 192,
+      "valid_utc": "2020-01-23T00",
+      "T500_K": {
+        "model_rmse": 5.578903702179177,
+        "persistence_rmse": 4.448057075797549,
+        "fraction_of_globe": 1.0,
+        "grid_cells": 2048
+      },
+      "T850_K": {
+        "model_rmse": 5.780300747939228,
+        "persistence_rmse": 4.954054412355942,
+        "fraction_of_globe": 0.9204935316644298,
+        "grid_cells": 1771
+      },
+      "U850_m_s": {
+        "model_rmse": 6.775823422194904,
+        "persistence_rmse": 7.527847789133178,
+        "fraction_of_globe": 0.9204935316644298,
+        "grid_cells": 1771
+      },
+      "V850_m_s": {
+        "model_rmse": 6.060621882889317,
+        "persistence_rmse": 6.810966363015649,
+        "fraction_of_globe": 0.9204935316644298,
+        "grid_cells": 1771
+      },
+      "Q700_g_kg": {
+        "model_rmse": 2.5252397341033896,
+        "persistence_rmse": 1.986064973069405,
+        "fraction_of_globe": 0.984794816589651,
+        "grid_cells": 1962
+      },
+      "surface_pressure_Pa": {
+        "model_rmse": 1863.5257320602332,
+        "persistence_rmse": 985.7769473319048,
+        "fraction_of_globe": 1.0,
+        "grid_cells": 2048
+      },
+      "Z500_m": {
+        "model_rmse": 133.44997977455077,
+        "persistence_rmse": 118.19058939624107,
+        "fraction_of_globe": 1.0,
+        "grid_cells": 2048
+      },
+      "wind850_m_s": {
+        "model_rmse": 9.0908151810562,
+        "persistence_rmse": 10.151736557579097,
+        "fraction_of_globe": 0.9204935316644298,
+        "grid_cells": 1771
+      }
+    },
+    {
+      "lead_hours": 216,
+      "valid_utc": "2020-01-24T00",
+      "T500_K": {
+        "model_rmse": 5.531214968918271,
+        "persistence_rmse": 4.258009734128215,
+        "fraction_of_globe": 1.0,
+        "grid_cells": 2048
+      },
+      "T850_K": {
+        "model_rmse": 5.624511911156414,
+        "persistence_rmse": 4.685087006730979,
+        "fraction_of_globe": 0.9225554220833587,
+        "grid_cells": 1775
+      },
+      "U850_m_s": {
+        "model_rmse": 6.700400236021877,
+        "persistence_rmse": 7.1730769802145184,
+        "fraction_of_globe": 0.9225554220833587,
+        "grid_cells": 1775
+      },
+      "V850_m_s": {
+        "model_rmse": 5.211423283720846,
+        "persistence_rmse": 5.98795037741647,
+        "fraction_of_globe": 0.9225554220833587,
+        "grid_cells": 1775
+      },
+      "Q700_g_kg": {
+        "model_rmse": 2.588711171589016,
+        "persistence_rmse": 2.002064985058989,
+        "fraction_of_globe": 0.984794816589651,
+        "grid_cells": 1962
+      },
+      "surface_pressure_Pa": {
+        "model_rmse": 1849.9940475394055,
+        "persistence_rmse": 889.6503793792648,
+        "fraction_of_globe": 1.0,
+        "grid_cells": 2048
+      },
+      "Z500_m": {
+        "model_rmse": 131.0570124252075,
+        "persistence_rmse": 104.38603552868408,
+        "fraction_of_globe": 1.0,
+        "grid_cells": 2048
+      },
+      "wind850_m_s": {
+        "model_rmse": 8.488480191706275,
+        "persistence_rmse": 9.343906200646789,
+        "fraction_of_globe": 0.9225554220833587,
+        "grid_cells": 1775
+      }
+    },
+    {
+      "lead_hours": 240,
+      "valid_utc": "2020-01-25T00",
+      "T500_K": {
+        "model_rmse": 5.545539418419201,
+        "persistence_rmse": 4.234430202816389,
+        "fraction_of_globe": 1.0,
+        "grid_cells": 2048
+      },
+      "T850_K": {
+        "model_rmse": 5.732293794239416,
+        "persistence_rmse": 4.470451862428079,
+        "fraction_of_globe": 0.9220439479991568,
+        "grid_cells": 1772
+      },
+      "U850_m_s": {
+        "model_rmse": 6.353500094897748,
+        "persistence_rmse": 6.718801754310244,
+        "fraction_of_globe": 0.9220439479991568,
+        "grid_cells": 1772
+      },
+      "V850_m_s": {
+        "model_rmse": 5.402566712226981,
+        "persistence_rmse": 6.3346996587590905,
+        "fraction_of_globe": 0.9220439479991568,
+        "grid_cells": 1772
+      },
+      "Q700_g_kg": {
+        "model_rmse": 2.571569285476941,
+        "persistence_rmse": 1.9930947359025184,
+        "fraction_of_globe": 0.9841839267788145,
+        "grid_cells": 1961
+      },
+      "surface_pressure_Pa": {
+        "model_rmse": 1843.1921422346823,
+        "persistence_rmse": 844.6722505289829,
+        "fraction_of_globe": 1.0,
+        "grid_cells": 2048
+      },
+      "Z500_m": {
+        "model_rmse": 133.1071583694055,
+        "persistence_rmse": 100.15167487900423,
+        "fraction_of_globe": 1.0,
+        "grid_cells": 2048
+      },
+      "wind850_m_s": {
+        "model_rmse": 8.339945475596872,
+        "persistence_rmse": 9.23421446471788,
+        "fraction_of_globe": 0.9220439479991568,
+        "grid_cells": 1772
+      }
+    }
+  ],
+  "verification_mask": "intersection_of_direct_nudged_and_analyses",
+  "input_npz_sha256": "52c1475d65e423f74d98b77fd60193baa68a93859f729f0d26b4698285ca7c78"
+}

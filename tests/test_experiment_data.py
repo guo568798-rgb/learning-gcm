@@ -79,4 +79,22 @@ class ExperimentDataTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "Incomplete"):
                 annual_co2(source, dest, 1999, 2000)
 
-    def test_three_way_score_excl
+    def test_three_way_score_excludes_both_forecasts_missing_columns(self):
+        target = np.zeros((1, 4))
+        baseline = np.array([[2., 5., 80., 500.]])
+        a = {"daily_verification": [{}]}
+        b = {"daily_verification": [{}]}
+        direct = [(np.array([[3., 3., np.nan, 3.]]), np.array([[True, True, True, True]]))]
+        nudged = [(np.array([[4., 4., 4., 4.]]), np.array([[True, False, True, False]]))]
+        def samples(rows):
+            return [{"T850_K": (f, target, baseline, mask)} for f, mask in rows]
+        common_scores(a, b, samples(direct), samples(nudged), [1])
+        da, nb = [v["daily_verification"][0]["T850_K"] for v in (a, b)]
+        self.assertEqual((da["model_rmse"], nb["model_rmse"]), (3., 4.))
+        self.assertEqual((da["persistence_rmse"], nb["persistence_rmse"]), (2., 2.))
+        self.assertEqual(da["grid_cells"], nb["grid_cells"])
+        self.assertEqual(da["grid_cells"], 1)
+
+
+if __name__ == "__main__":
+    unittest.main()

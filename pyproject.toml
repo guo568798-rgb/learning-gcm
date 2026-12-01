@@ -4,10 +4,20 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "learning-gcm"
-version = "0.1.0"
-description = "A rotating-sphere atmospheric dynamics learning project"
+version = "0.2.0"
+description = "An educational coupled atmospheric circulation model with reproducible experiments"
 requires-python = ">=3.11"
 dependencies = ["numpy>=1.26,<3"]
 
+[project.optional-dependencies]
+longrun = ["numba>=0.60"]
+studio = ["PySide6-Essentials>=6.8"]
+mpi = ["mpi4py>=4"]
+inputs = ["h5py>=3.10", "numcodecs>=0.14"]
+plots = ["matplotlib>=3.8"]
+
 [tool.setuptools]
 packages = ["learning_gcm"]
+
+[tool.setuptools.data-files]
+"share/learning-gcm" = ["data/historical-co2.csv", "data/README.md"]
