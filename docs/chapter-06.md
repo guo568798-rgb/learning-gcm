@@ -60,3 +60,9 @@ $$\mathrm{RMSE}(f,y)=\sqrt{\frac{\sum_i w_i(f_i-y_i)^2}{\sum_i w_i}}.$$
 每个起报日期各跑两次。第一种从起报分析直接出发，第二种利用起报前 12 小时的分析松弛调整初态。起报后的十天都自由积分。对两种模式和持续性预报取共同有效面积比较。冬季 T850 第十天的 RMSE 分别为 5.73、5.55、4.47 K；三例的 850 hPa 矢量风则都由模式获得更低误差。完整八项指标另存于逐日记录。图中实线是直接初值，虚线是松弛初值，点线是持续性预报。
 
 ![三种起报日期下，850 hPa 温度和 500 hPa 位势高度误差的十天演变](experiments/forecast-rmse.png)
+
+仓库附带的小体积年序列和预报评分足以重画首页的四幅图。以下命令不需要重新下载 ERA5 或再次执行长积分。
+
+~~~powershell
+uv run --locked --extra plots python tools/plot_experiments.py --out runs/overview.png
+~~~

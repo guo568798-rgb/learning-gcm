@@ -1,0 +1,319 @@
+{
+  "historical_members": {
+    "warm": {
+      "lowest_air_temperature_K": {
+        "1855_1859_control_mean": 288.2209705988042,
+        "2005_2014_experiment_minus_1855_1859_control": 0.5327046912856304,
+        "2005_2014_experiment_minus_same_year_control": 0.4330993733912578
+      },
+      "surface_temperature_K": {
+        "1855_1859_control_mean": 299.9088545728361,
+        "2005_2014_experiment_minus_1855_1859_control": 0.5577018946848398,
+        "2005_2014_experiment_minus_same_year_control": 0.43876811181900166
+      },
+      "toa_net_W_m2": {
+        "1855_1859_control_mean": 0.9638052180972305,
+        "2005_2014_experiment_minus_1855_1859_control": -0.09355290728112509,
+        "2005_2014_experiment_minus_same_year_control": 0.2764892347575457
+      },
+      "ocean_temperature_K": {
+        "1855_1859_control_mean": 297.81539817269464,
+        "2005_2014_experiment_minus_1855_1859_control": 1.1352360021272148,
+        "2005_2014_experiment_minus_same_year_control": 0.23644194815807396
+      }
+    },
+    "cold": {
+      "lowest_air_temperature_K": {
+        "1855_1859_control_mean": 288.22586670191606,
+        "2005_2014_experiment_minus_1855_1859_control": 0.5277077750529315,
+        "2005_2014_experiment_minus_same_year_control": 0.43158643837500676
+      },
+      "surface_temperature_K": {
+        "1855_1859_control_mean": 299.9274388100583,
+        "2005_2014_experiment_minus_1855_1859_control": 0.5467739392925068,
+        "2005_2014_experiment_minus_same_year_control": 0.45785340808043884
+      },
+      "toa_net_W_m2": {
+        "1855_1859_control_mean": 0.9401900901098991,
+        "2005_2014_experiment_minus_1855_1859_control": -0.0697592359398197,
+        "2005_2014_experiment_minus_same_year_control": 0.27991364367000837
+      },
+      "ocean_temperature_K": {
+        "1855_1859_control_mean": 297.8350982240924,
+        "2005_2014_experiment_minus_1855_1859_control": 1.1257806868258626,
+        "2005_2014_experiment_minus_same_year_control": 0.24047399830828908
+      }
+    }
+  },
+  "idealized_warm_member": {
+    "lowest_air_temperature_K": {
+      "tcr_years_61_to_80_K": 1.0009655977483647,
+      "year_140_gradual_anomaly_K": 2.1551760670367344,
+      "year_150_abrupt_anomaly_K": 2.3131757811584066,
+      "gregory_years": 149,
+      "gregory_intercept_W_m2": 8.721608189596667,
+      "gregory_slope_W_m2_K": -3.7186667737517287,
+      "gregory_r_squared": 0.9994934850353213,
+      "effective_ecs_K": 1.1726794467251387
+    },
+    "surface_temperature_K": {
+      "tcr_years_61_to_80_K": 1.0492982750802782,
+      "year_140_gradual_anomaly_K": 2.2417545971187565,
+      "year_150_abrupt_anomaly_K": 2.3880516503144804,
+      "gregory_years": 149,
+      "gregory_intercept_W_m2": 8.942492513064602,
+      "gregory_slope_W_m2_K": -3.690723357646342,
+      "gregory_r_squared": 0.9760426982581254,
+      "effective_ecs_K": 1.2114823635504657
+    }
+  },
+  "control_drift": {
+    "lowest_air_temperature_K": {
+      "spinup_first_decade_mean": 285.9697088401187,
+      "spinup_last_decade_mean": 288.2235351396324,
+      "control_change_last_minus_first_decade": 0.09942403750136464,
+      "control_trend_per_century": 0.06388347026717829
+    },
+    "surface_temperature_K": {
+      "spinup_first_decade_mean": 297.74792682925,
+      "spinup_last_decade_mean": 299.9183022702082,
+      "control_change_last_minus_first_decade": 0.11612437495182348,
+      "control_trend_per_century": 0.06322252834617995
+    },
+    "ocean_temperature_K": {
+      "spinup_first_decade_mean": 280.19496919976154,
+      "spinup_last_decade_mean": 297.7727874355059,
+      "control_change_last_minus_first_decade": 0.9225094366846633,
+      "control_trend_per_century": 0.6180293441692378
+    },
+    "toa_net_W_m2": {
+      "spinup_first_decade_mean": 8.545406097285372,
+      "spinup_last_decade_mean": 0.9537386000820127,
+      "control_change_last_minus_first_decade": -0.3705192328236817,
+      "control_trend_per_century": -0.2335925825820221
+    }
+  },
+  "configurations": {
+    "spinup": {
+      "case": "spinup",
+      "member": null,
+      "start": 1341,
+      "years": 509,
+      "parameters": {
+        "truncation": 2,
+        "levels": 3,
+        "dt": 3600.0,
+        "start": "1341-01-01",
+        "calendar": "gregorian",
+        "daily_mean": true,
+        "scheme": "split",
+        "co2": 284.30951575
+      },
+      "grid_shape": [
+        4,
+        8
+      ],
+      "end_year": 1849,
+      "steps": 4461792,
+      "extrema": {
+        "warm": {
+          "year": 1841,
+          "model_year": 501,
+          "temperature_K": 288.2370136686175
+        },
+        "cold": {
+          "year": 1843,
+          "model_year": 503,
+          "temperature_K": 288.1952324465973
+        }
+      },
+      "duration_seconds": 777.9050578000024
+    },
+    "control": {
+      "case": "control",
+      "member": "warm",
+      "start": 1850,
+      "years": 165,
+      "parameters": {
+        "truncation": 2,
+        "levels": 3,
+        "dt": 3600.0,
+        "start": "1850-01-01",
+        "calendar": "gregorian",
+        "daily_mean": true,
+        "scheme": "split",
+        "co2": 284.30951575
+      },
+      "grid_shape": [
+        4,
+        8
+      ],
+      "python": "3.11.15",
+      "numpy": "2.4.6",
+      "numba": "0.68.1",
+      "forcing_sha256": "d8973b1cf1e5e199e0772232e4bba8ec8f87635c9c8289797e06898cc475fee3",
+      "initial_checkpoint_sha256": "880b6e833d255b2b41cdbd985c29ba2bc76c16d5c7c276806346a0071d8e1aef",
+      "end_year": 2014,
+      "steps": 1446360,
+      "extrema": {},
+      "duration_seconds": 234.12809840007685
+    },
+    "historical": {
+      "case": "historical",
+      "member": "warm",
+      "start": 1850,
+      "years": 165,
+      "parameters": {
+        "truncation": 2,
+        "levels": 3,
+        "dt": 3600.0,
+        "start": "1850-01-01",
+        "calendar": "gregorian",
+        "daily_mean": true,
+        "scheme": "split",
+        "co2": 284.30951575
+      },
+      "grid_shape": [
+        4,
+        8
+      ],
+      "python": "3.11.15",
+      "numpy": "2.4.6",
+      "numba": "0.68.1",
+      "forcing_sha256": "d8973b1cf1e5e199e0772232e4bba8ec8f87635c9c8289797e06898cc475fee3",
+      "initial_checkpoint_sha256": "880b6e833d255b2b41cdbd985c29ba2bc76c16d5c7c276806346a0071d8e1aef",
+      "end_year": 2014,
+      "steps": 1446360,
+      "extrema": {},
+      "duration_seconds": 233.92255220003426
+    },
+    "one-percent": {
+      "case": "one-percent",
+      "member": "warm",
+      "start": 1850,
+      "years": 140,
+      "parameters": {
+        "truncation": 2,
+        "levels": 3,
+        "dt": 3600.0,
+        "start": "1850-01-01",
+        "calendar": "gregorian",
+        "daily_mean": true,
+        "scheme": "split",
+        "co2": 284.30951575
+      },
+      "grid_shape": [
+        4,
+        8
+      ],
+      "python": "3.11.15",
+      "numpy": "2.4.6",
+      "numba": "0.68.1",
+      "forcing_sha256": "d8973b1cf1e5e199e0772232e4bba8ec8f87635c9c8289797e06898cc475fee3",
+      "initial_checkpoint_sha256": "880b6e833d255b2b41cdbd985c29ba2bc76c16d5c7c276806346a0071d8e1aef",
+      "end_year": 1989,
+      "steps": 1227216,
+      "extrema": {},
+      "duration_seconds": 203.5113013999071
+    },
+    "abrupt4x": {
+      "case": "abrupt4x",
+      "member": "warm",
+      "start": 1850,
+      "years": 150,
+      "parameters": {
+        "truncation": 2,
+        "levels": 3,
+        "dt": 3600.0,
+        "start": "1850-01-01",
+        "calendar": "gregorian",
+        "daily_mean": true,
+        "scheme": "split",
+        "co2": 284.30951575
+      },
+      "grid_shape": [
+        4,
+        8
+      ],
+      "python": "3.11.15",
+      "numpy": "2.4.6",
+      "numba": "0.68.1",
+      "forcing_sha256": "d8973b1cf1e5e199e0772232e4bba8ec8f87635c9c8289797e06898cc475fee3",
+      "initial_checkpoint_sha256": "880b6e833d255b2b41cdbd985c29ba2bc76c16d5c7c276806346a0071d8e1aef",
+      "end_year": 1999,
+      "steps": 1314864,
+      "extrema": {},
+      "duration_seconds": 188.7315346999094
+    },
+    "control-cold": {
+      "case": "control",
+      "member": "cold",
+      "start": 1850,
+      "years": 165,
+      "parameters": {
+        "truncation": 2,
+        "levels": 3,
+        "dt": 3600.0,
+        "start": "1850-01-01",
+        "calendar": "gregorian",
+        "daily_mean": true,
+        "scheme": "split",
+        "co2": 284.30951575
+      },
+      "grid_shape": [
+        4,
+        8
+      ],
+      "python": "3.11.15",
+      "numpy": "2.4.6",
+      "numba": "0.68.1",
+      "forcing_sha256": "d8973b1cf1e5e199e0772232e4bba8ec8f87635c9c8289797e06898cc475fee3",
+      "initial_checkpoint_sha256": "cf07fc6d85d6afeab5d56d6a79f5266374913eb149970a1b8001789267fceb9c",
+      "end_year": 2014,
+      "steps": 1446360,
+      "extrema": {},
+      "duration_seconds": 197.84905670001172
+    },
+    "historical-cold": {
+      "case": "historical",
+      "member": "cold",
+      "start": 1850,
+      "years": 165,
+      "parameters": {
+        "truncation": 2,
+        "levels": 3,
+        "dt": 3600.0,
+        "start": "1850-01-01",
+        "calendar": "gregorian",
+        "daily_mean": true,
+        "scheme": "split",
+        "co2": 284.30951575
+      },
+      "grid_shape": [
+        4,
+        8
+      ],
+      "python": "3.11.15",
+      "numpy": "2.4.6",
+      "numba": "0.68.1",
+      "forcing_sha256": "d8973b1cf1e5e199e0772232e4bba8ec8f87635c9c8289797e06898cc475fee3",
+      "initial_checkpoint_sha256": "cf07fc6d85d6afeab5d56d6a79f5266374913eb149970a1b8001789267fceb9c",
+      "end_year": 2014,
+      "steps": 1446360,
+      "extrema": {},
+      "duration_seconds": 197.62837669998407
+    }
+  },
+  "checksums_sha256": {
+    "spinup.csv": "8a8dcc7d74c1e33679d2d124a301a8c07564b2d6dd3d549fb4cf53b465e42022",
+    "control.csv": "f96972c221b8b21caedb6819b9900b2eca8cdd54f7e36090e6f6745f1452a06b",
+    "historical.csv": "75f98d89c1e37fc603b40ca8356bff300b4a7bc5fce02e57c90551ea8f671f43",
+    "one-percent.csv": "ccb7818ab3869ac8cd7f55d8974a97735e739b3ed34075c3c356188c0af4fc8a",
+    "abrupt4x.csv": "b97f8ca6f88da0ae90fbe56356cc685456029f69f8cd35387fb6d025c45027f5",
+    "control-cold.csv": "1eca7de4da867caf48e3f23547ff05d3e4609e5e26751ddab91fffa33b11a804",
+    "historical-cold.csv": "89e4013f797afb59cadae0c60e1afc961f29d0af6d42e4afa7c713db6fa80a8d",
+    "warm.npz": "880b6e833d255b2b41cdbd985c29ba2bc76c16d5c7c276806346a0071d8e1aef",
+    "cold.npz": "cf07fc6d85d6afeab5d56d6a79f5266374913eb149970a1b8001789267fceb9c",
+    "spatial-anomalies.npz": "9987969307533aef6895eb32c402664f6e604cfe7ffbae06b5bd2c72bb79b649"
+  }
+}

@@ -33,6 +33,9 @@ DURATION = {"control": 165, "historical": 165, "one-percent": 140, "abrupt4x": 1
 @njit(cache=True)
 def integrate(atmos, surface, c, edges, geo, neighbours, sunlight, ppm, dt):
     values = np.zeros(7)
+    levels = len(c.ds)
+    air_sum = np.zeros_like(atmos[2*levels:3*levels])
+    grid_sum = np.zeros((6, surface.shape[1]))
     globe = geo[0].sum()
     wet = np.sum(geo[0] * (1.0 - surface[LAND]))
     if wet <= 0:
@@ -42,14 +45,21 @@ def integrate(atmos, surface, c, edges, geo, neighbours, sunlight, ppm, dt):
         du, dv, delta_t, delta_q, flux = column(t, q, u, v, ps, edges, surface, sunlight[i], ppm[i], dt)
         atmos = apply_physics(dry, du, dv, delta_t, delta_q, c)
         surface = surface_step(surface, flux, geo, neighbours, dt)
+        air_sum += atmos[2*levels:3*levels]
         skin, top, precip, evapor, ocean = 0.0, 0.0, 0.0, 0.0, 0.0
         for j in range(surface.shape[1]):
             area = geo[0, j]
             if surface[LAND, j] == 0:
                 ocean += area * sum_layer(surface, TEMP, j)
                 skin += area * surface[TEMP, j]
+                grid_sum[0, j] += surface[TEMP, j]
             else:
                 skin += area * surface[SOIL, j]
+                grid_sum[0, j] += surface[SOIL, j]
+            for k in range(3):
+                grid_sum[1+k, j] += surface[TEMP+k, j]
+            grid_sum[4, j] += flux[5, j]
+            grid_sum[5, j] += flux[1, j] * 86400
             top += area * flux[5, j]
             precip += area * flux[1, j]
             evapor += area * flux[2, j]
@@ -62,7 +72,7 @@ def integrate(atmos, surface, c, edges, geo, neighbours, sunlight, ppm, dt):
         values[6] += ocean / wet
     if not np.isfinite(values).all() or not np.isfinite(surface).all():
         raise FloatingPointError("nonfinite state in long integration")
-    return atmos, surface, values / len(ppm)
+    return atmos, surface, values / len(ppm), air_sum / len(ppm), grid_sum / len(ppm)
 
 
 def solar_year(model, leap):
@@ -126,6 +136,7 @@ def run(case, output, co2_file, *, truncation=1, dt=7200, spinup=None, member="w
                 forcing_sha256=sha256(Path(co2_file).read_bytes()).hexdigest(),
                 initial_checkpoint_sha256=None if spin else sha256((Path(spinup)/(member+".npz")).read_bytes()).hexdigest())
     extrema = {}
+    maps = {}
     elapsed_steps = 0
     start_time = perf_counter()
     with (output / "annual.csv").open("w", newline="", encoding="utf-8") as stream:
@@ -134,7 +145,15 @@ def run(case, output, co2_file, *, truncation=1, dt=7200, spinup=None, member="w
         for year in range(start, start + count):
             sun = suns[calendar.isleap(year)]
             ppms = target_forcing(case, year, len(sun), base, series)
-            atm, surface, values = integrate(atm, surface, c, model.core.interfaces, geo, neighbours, sun, ppms, dt)
+            atm, surface, values, air, grid_mean = integrate(atm, surface, c, model.core.interfaces, geo, neighbours, sun, ppms, dt)
+            if not spin:
+                for first, last in ((1855, 1859), (1910, 1929), (1980, 1989), (1990, 1999), (2005, 2014)):
+                    if start <= first <= year <= last < start + count:
+                        # Equal weight per year, consistent with annual-anomaly diagnostics.
+                        period = f"{first}_{last}"
+                        spatial = np.concatenate((model.core._synthesize(air),
+                                                  grid_mean.reshape((-1, *model.core.grid_shape))))
+                        maps[period] = maps.get(period, 0.0) + spatial / (last - first + 1)
             elapsed_steps += len(sun)
             writer.writerow((year, len(sun), *values))
             stream.flush()
@@ -154,6 +173,12 @@ def run(case, output, co2_file, *, truncation=1, dt=7200, spinup=None, member="w
                     model.save(temporary, checkpoint)
                     temporary.replace(output / (name + ".npz"))
     meta.update(end_year=start+count-1, steps=elapsed_steps, extrema=extrema, duration_seconds=perf_counter()-start_time)
+    if maps:
+        np.savez_compressed(output / "period-means.npz", latitude_deg=np.rad2deg(model.grid.latitude),
+                            longitude_deg=np.rad2deg(model.grid.longitude), sigma=model.core.sigma,
+                            land_mask=state.surface.land_mask,
+                            fields=np.array(["air_top_K", "air_mid_K", "air_bottom_K", "skin_K", "ocean_top_K",
+                                             "ocean_mid_K", "ocean_bottom_K", "toa_W_m2", "rain_mm_day"]), **maps)
     (output / "summary.json").write_text(json.dumps(meta, indent=2, allow_nan=False) + "\n", encoding="utf-8")
     return meta
 

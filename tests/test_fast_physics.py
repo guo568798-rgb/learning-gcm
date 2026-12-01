@@ -41,12 +41,16 @@ class CompiledColumnTests(unittest.TestCase):
             ocean = np.average(state.surface.ocean_temperature, weights=DEPTH, axis=0)
             diag["ocean_temperature_K"] = model.grid.area_mean(ocean * wet) / wet_area
             records.append([diag[key] for key in COLUMNS])
-        fast_atm, fast_surf, fast_mean = integrate(initial.atmosphere, pack_surface(initial.surface),
+        fast_atm, fast_surf, fast_mean, air_mean, grid_mean = integrate(initial.atmosphere, pack_surface(initial.surface),
                                                   prepare(model.core, model.dt), model.core.interfaces,
                                                   *surface_geometry(model.grid), np.stack(suns), ppm, model.dt)
         np.testing.assert_allclose(fast_atm, state.atmosphere, atol=2e-10, rtol=1e-12)
         np.testing.assert_allclose(fast_surf, pack_surface(state.surface), atol=2e-10, rtol=1e-12)
         np.testing.assert_allclose(fast_mean, np.mean(records, axis=0), atol=1e-10, rtol=1e-12)
+        self.assertAlmostEqual(model.grid.area_mean(model.core._synthesize(air_mean)[-1]), fast_mean[5], places=10)
+        for row, diagnostic in ((0, 1), (4, 2), (5, 3)):
+            self.assertAlmostEqual(model.grid.area_mean(grid_mean[row].reshape(model.core.grid_shape)),
+                                   fast_mean[diagnostic], places=10)
 
     def test_compiled_air_and_surface_match_reference_on_two_grids(self):
         for truncation in (1, 2):

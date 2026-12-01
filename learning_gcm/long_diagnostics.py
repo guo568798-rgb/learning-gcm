@@ -97,6 +97,22 @@ def collect(suite, spin_directory, output):
         destination = output / name
         shutil.copyfile(source, destination)
         result["checksums_sha256"][name] = sha256(destination.read_bytes()).hexdigest()
+    # Older, otherwise compatible suites can contain scalar annual series only.
+    period_files = {name: suite / name / "period-means.npz" for name in names}
+    if all(path.exists() for path in period_files.values()):
+        with np.load(period_files["control"], allow_pickle=False) as archive:
+            contrasts = {key: archive[key] for key in ("latitude_deg", "longitude_deg", "sigma", "land_mask", "fields")}
+        selections = (("historical", "control", "2005_2014"), ("historical-cold", "control-cold", "2005_2014"),
+                      ("one-percent", "control", "1910_1929"), ("one-percent", "control", "1980_1989"),
+                      ("abrupt4x", "control", "1990_1999"))
+        for experiment, control, period in selections:
+            with np.load(period_files[experiment], allow_pickle=False) as forced, np.load(period_files[control], allow_pickle=False) as ref:
+                contrast = forced[period] - ref[period]
+                contrast[4:7, contrasts["land_mask"]] = np.nan
+                contrasts[experiment + "_" + period] = contrast
+        destination = output / "spatial-anomalies.npz"
+        np.savez_compressed(destination, **contrasts)
+        result["checksums_sha256"][destination.name] = sha256(destination.read_bytes()).hexdigest()
     path = output / "long-run-summary.json"
     path.write_text(json.dumps(result, indent=2, allow_nan=False) + "\n", encoding="utf-8")
     return result

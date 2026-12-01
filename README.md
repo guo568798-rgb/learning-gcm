@@ -35,6 +35,10 @@ uv run --locked python -m learning_gcm.experiments run --restart runs/two-days/r
 - [第一章对照](docs/reference.md) 记录独立运行的上游 PlaSiC T21、10 层、一个模式日。
 - [与 PlaSiC 的逐项对照](docs/plasic-comparison.md) 区分上游教程公布的结果、本机独立运行与本项目的计算。
 
+上排是 T2 最低空气层相对同年、同初态对照的温度变化。下排比较 T21 直接起报与持续性预报，零线以下表示该时效的模式误差更小。[重画此图](tools/plot_experiments.py)
+
+![两种气候强迫的长期增温，以及三个 ERA5 个例随预报时效变化的误差差值](docs/experiments/overview.png)
+
 ![单层 Rossby 波初态和 24 小时后的相对涡度场](docs/rossby-wave.png)
 
 ## 在本机验证和打开界面
