@@ -1,0 +1,179 @@
+{
+  "model": "two equal layers, inviscid, imposed uniform basic winds",
+  "params": {
+    "ld": 700000.0,
+    "uref": 10.0,
+    "beta_si": 1.6e-11,
+    "shear_si": 24.0,
+    "mean_si": 15.0
+  },
+  "domain_km": [
+    24000,
+    12000
+  ],
+  "wavenumbers": [
+    [
+      4,
+      0
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      4,
+      -1
+    ],
+    [
+      3,
+      -1
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      6,
+      -2
+    ]
+  ],
+  "init_rms_m_s": 0.15,
+  "continuum": {
+    "beta_1e11": 1.5999999999999999,
+    "shear_m_s": 24.0,
+    "Q1y_1e11": 4.048979591836734,
+    "Q2y_1e11": -0.8489795918367344,
+    "instability": true,
+    "opt_kLd": 0.7689315366641234,
+    "lambda_opt_km": 5719.923693215484,
+    "efold_days": 2.3781670853195127,
+    "growth_per_day": 0.4204919015880028,
+    "c_east_m_s": 5.906579589360775,
+    "short_cutoff_km": 4542.951685211972,
+    "long_cutoff_km": 7450.154654800229
+  },
+  "eigensolver_max_abs_growth_diff_day": 2.886579864025407e-15,
+  "single_mode": [
+    {
+      "dt_nd": 0.4,
+      "semi_discrete_mode": 4,
+      "wavelength_km": 6000.0,
+      "diagnosed_growth_per_day": 0.41282854180633816,
+      "theory_growth_per_day": 0.41282414782165666,
+      "diagnosed_speed_m_s": 5.155094431268244,
+      "theory_speed_m_s": 5.155024436849241,
+      "terminal_complex_relative_error": 4.995998761822317e-05
+    },
+    {
+      "dt_nd": 0.2,
+      "semi_discrete_mode": 4,
+      "wavelength_km": 6000.0,
+      "diagnosed_growth_per_day": 0.4128244114159554,
+      "theory_growth_per_day": 0.41282414782165666,
+      "diagnosed_speed_m_s": 5.155029254419489,
+      "theory_speed_m_s": 5.155024436849241,
+      "terminal_complex_relative_error": 3.301593199769117e-06
+    },
+    {
+      "dt_nd": 0.1,
+      "semi_discrete_mode": 4,
+      "wavelength_km": 6000.0,
+      "diagnosed_growth_per_day": 0.4128241638738687,
+      "theory_growth_per_day": 0.41282414782165666,
+      "diagnosed_speed_m_s": 5.1550247521887735,
+      "theory_speed_m_s": 5.155024436849241,
+      "terminal_complex_relative_error": 2.1218372652640297e-07
+    },
+    {
+      "dt_nd": 0.05,
+      "semi_discrete_mode": 4,
+      "wavelength_km": 6000.0,
+      "diagnosed_growth_per_day": 0.41282414881044044,
+      "theory_growth_per_day": 0.41282414782165666,
+      "diagnosed_speed_m_s": 5.155024457008944,
+      "theory_speed_m_s": 5.155024436849241,
+      "terminal_complex_relative_error": 1.3447619929772575e-08
+    }
+  ],
+  "grids": {
+    "48": {
+      "steps": 700,
+      "terminal": {
+        "nx": 48,
+        "ny": 24,
+        "day": 14.0,
+        "energy_m2_s2": 539.0610868801814,
+        "linear_energy_m2_s2": 615.2344325734592,
+        "ke_m2_s2": 383.933089542663,
+        "ape_m2_s2": 155.12799733751842,
+        "instant_conversion_m2_s2_day": 378.51331891097317,
+        "budget_error_m2_s2_day": -3.288797805518178e-13,
+        "new_mode_energy_fraction": 0.11536040604841041,
+        "upper_quarter_energy_fraction": 1.980204729252592e-05,
+        "nonlinear_vs_linear_energy_norm_error": 0.41388134299730683,
+        "advective_cfl_estimate": 0.342364727997665
+      },
+      "peak_absolute_budget_error": 3.288797805518178e-13,
+      "max_cfl": 0.342364727997665
+    },
+    "72": {
+      "steps": 700,
+      "terminal": {
+        "nx": 72,
+        "ny": 36,
+        "day": 14.0,
+        "energy_m2_s2": 539.060831688174,
+        "linear_energy_m2_s2": 615.2344325734592,
+        "ke_m2_s2": 383.9330252736363,
+        "ape_m2_s2": 155.1278064145377,
+        "instant_conversion_m2_s2_day": 378.51272720197574,
+        "budget_error_m2_s2_day": 1.644398902759089e-13,
+        "new_mode_energy_fraction": 0.1153560705704772,
+        "upper_quarter_energy_fraction": 5.276183405184884e-07,
+        "nonlinear_vs_linear_energy_norm_error": 0.4138815376576386,
+        "advective_cfl_estimate": 0.5176410973897906
+      },
+      "peak_absolute_budget_error": 2.0554986284488611e-13,
+      "max_cfl": 0.5176410973897906
+    },
+    "96": {
+      "steps": 700,
+      "terminal": {
+        "nx": 96,
+        "ny": 48,
+        "day": 14.0,
+        "energy_m2_s2": 539.0608334381488,
+        "linear_energy_m2_s2": 615.2344325734592,
+        "ke_m2_s2": 383.93302593182267,
+        "ape_m2_s2": 155.12780750632592,
+        "instant_conversion_m2_s2_day": 378.5127349505991,
+        "budget_error_m2_s2_day": 2.740664837931815e-13,
+        "new_mode_energy_fraction": 0.11535602325865625,
+        "upper_quarter_energy_fraction": 2.1553188066919155e-08,
+        "nonlinear_vs_linear_energy_norm_error": 0.4138814893823985,
+        "advective_cfl_estimate": 0.6892329917497634
+      },
+      "peak_absolute_budget_error": 8.221994513795445e-13,
+      "max_cfl": 0.6892329917497634
+    }
+  },
+  "refined_time_step": {
+    "nx": 96,
+    "ny": 48,
+    "day": 14.0,
+    "energy_m2_s2": 539.0608332900487,
+    "linear_energy_m2_s2": 615.2344325734592,
+    "ke_m2_s2": 383.9330258521327,
+    "ape_m2_s2": 155.12780743791606,
+    "instant_conversion_m2_s2_day": 378.51273479660466,
+    "budget_error_m2_s2_day": 7.673861546209082e-13,
+    "new_mode_energy_fraction": 0.11535602316448881,
+    "upper_quarter_energy_fraction": 2.155322820663127e-08,
+    "nonlinear_vs_linear_energy_norm_error": 0.4138814897559956,
+    "advective_cfl_estimate": 0.3446164964627187
+  }
+}

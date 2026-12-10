@@ -1,0 +1,9 @@
+{
+ "lead_hours":48,"training_seasons":[2000,2009],"test_seasons":[2010,2022],
+ "conditioning":"two bins separated at median training-only past-12-h translation speed",
+ "rotation":"along predicted great-circle chord's final bearing; rightward is positive cross-track",
+ "selection":"choose one observed training vector uniformly in each of 96 radial rank bins using seed 14919",
+ "controls":"same 96 radii with independent uniform angles, 16 equal-size realizations; also the same vectors rotated 180 degrees",
+ "score":"energy score for the finite empirical forecast in azimuthal-equidistant residual coordinates",
+ "aggregation":"equal storms; bootstrap whole held seasons, 3000 draws, recompute storm-weighted ratio; positive gain favors observed angles"
+}

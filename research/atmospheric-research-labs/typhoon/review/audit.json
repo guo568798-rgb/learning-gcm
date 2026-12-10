@@ -1,0 +1,18 @@
+{
+  "archive_sha256": "536c7dbe0b3a253987ca43f3cc6809d87365d9726158868cccc7efe00b6f4405",
+  "validated_forecasts": 18309,
+  "max_recomputed_distance_discrepancy_km": 0.0007623067739075395,
+  "issue_eligible": 11367,
+  "forecast_method_names": [
+    "combined",
+    "motion",
+    "learned_motion",
+    "clim"
+  ],
+  "years": [
+    2000,
+    2022
+  ],
+  "seed": 763101,
+  "bootstrap_draws": 5000
+}

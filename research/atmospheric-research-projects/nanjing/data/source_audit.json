@@ -1,0 +1,28 @@
+{
+  "access_date": "2026-12-10",
+  "product": "NOAA GHCN-Daily; README version 3.35",
+  "canonicalization": "Filter station, JJA months, TMIN/TMAX and stated years. Sort on the 21-column key. Restore right-edge blanks to 269 columns, preserve both values and flag case, append LF. Hashes below identify only canonical subsets.",
+  "checks": "Source slices around July TMAX (or targeted summer rows when absent) were reconstructed from the published station text. A second traversal centered on July PRCP independently located the neighboring summer temperature rows in the same NOAA publication. All rows matched. This checks extraction and does not constitute independent measurement validation.",
+  "stations": [
+    {
+      "id": "CHM00058238",
+      "source": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/CHM00058238.dly",
+      "first_summer": 1951,
+      "last_summer": 2025,
+      "canonical_rows": 438,
+      "second_pass_rows": 438,
+      "different_or_unmatched": 0,
+      "sha256": "04b3b173b8ca4b385c0c8473d7e610ead11e989323f8393084cf259e34b8b466"
+    },
+    {
+      "id": "CHM00058321",
+      "source": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/CHM00058321.dly",
+      "first_summer": 1956,
+      "last_summer": 2012,
+      "canonical_rows": 342,
+      "second_pass_rows": 342,
+      "different_or_unmatched": 0,
+      "sha256": "ccf2b60549046bf6eb1163d0ab89555d176151aa093e235f5fb09c4e062381db"
+    }
+  ]
+}

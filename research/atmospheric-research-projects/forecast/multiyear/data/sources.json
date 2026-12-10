@@ -1,0 +1,22 @@
+{
+  "checked_date":"2026-12-10",
+  "publisher":"Japan Meteorological Agency, RSMC Tokyo – Typhoon Center",
+  "2019":{
+    "annual_report":"https://www.jma.go.jp/jma/jma-eng/jma-center/rsmc-hp-pub-eg/AnnualReport/2019/Text/Text2019.pdf",
+    "standalone_table_4_1":"https://www.jma.go.jp/jma/jma-eng/jma-center/rsmc-hp-pub-eg/AnnualReport/2019/Tables/Tables_2019.pdf#page=3",
+    "spot_checks":"Appendix 3, Pabuk 1901 and Neoguri 1920. Read all positive leads with nonblank errors, not a full-season issue extraction.",
+    "neoguri":"https://www.jma.go.jp/jma/jma-eng/jma-center/rsmc-hp-pub-eg/AnnualReport/2019/Text/Text2019.pdf#page=69"
+  },
+  "2020":{"see":"../../data/sources.json"},
+  "2021":{
+    "annual_report":"https://www.jma.go.jp/jma/jma-eng/jma-center/rsmc-hp-pub-eg/AnnualReport/2021/Text/Text2021.pdf",
+    "appendix_3_pdf_pages":[63,91],
+    "coverage":"All 22 named cyclones. Case data and Table 4.1 independently checked in check_2021.py."
+  },
+  "2022":{
+    "table_4_1":"https://www.jma.go.jp/jma/jma-eng/jma-center/rsmc-hp-pub-eg/AnnualReport/2022/Text/Text2022.pdf#page=22",
+    "aere":"https://www.jma.go.jp/jma/jma-eng/jma-center/rsmc-hp-pub-eg/AnnualReport/2022/Text/Text2022.pdf#page=70",
+    "errata":"https://www.jma.go.jp/jma/jma-eng/jma-center/rsmc-hp-pub-eg/AnnualReport/2022/Errata/Errata2022.pdf",
+    "coverage":"Official counts and mean errors by storm and lead. Appendix 3 Aere, 30 June 18 UTC, directly verified. The 19 July 2024 erratum is for the Hinnamnor Appendix 3 panel."
+  }
+}

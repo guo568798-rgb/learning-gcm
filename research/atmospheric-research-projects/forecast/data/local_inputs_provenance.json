@@ -1,0 +1,10 @@
+{
+  "source_best_track_file": "bst_all.txt",
+  "source_best_track_sha256": "536c7dbe0b3a253987ca43f3cc6809d87365d9726158868cccc7efe00b6f4405",
+  "retained_raw_uncompressed_sha256": "99063ca2841c632569d9275691dad123c5545fda1d2465e38a05cf5895fa0868",
+  "snapshot_selection": "full JMA records for storms whose first fix was in 1981 through 2020, original bytes/line endings retained",
+  "retained_storms": 1028,
+  "previous_forecasts_archive_sha256": "e5fb6bd3b30d618536d635982cf4a2411b4740b5239cfef0fbdf186cc1b63e37",
+  "rows_of_previous_2020_predictions": 1007,
+  "previous_track_model_file_sha256": "9775b8e3977aaf558b45ba92f562d361e674cf49a298ce26a9e4b1a2e3fcef08"
+}

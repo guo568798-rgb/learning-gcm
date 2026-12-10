@@ -1,0 +1,50 @@
+{
+  "protocol_sha256": "0cb3f38b57b537a97d13421b68ed0187eafd2cc3733b768b7dfd50e325800292",
+  "immutable_rmm_git_blob": "edae07bef848dab0f751c816f4faf1b912e6258b",
+  "source_hashes": {
+    "nanjing_daily.csv": "7fb1fbddf405e03fdbd526c83e664408f63aba0643bd5058584ced0867f97708",
+    "rmm_1979_1983.csv": "393595f09071852d6effd3d98e4c45c3ddc956ac12f15f00cdd4b65c638984da",
+    "rmm_1984_1988.csv": "96e6eba1c19ef51e98cc910e06cddd5b2f58299e870502646043929402945dfc",
+    "rmm_1989_1993.csv": "23b3e2841b3ebb7a0143f7c00bfaac987546c2b8057438fc6fe9ed90a53fc6ef",
+    "rmm_1994_1998.csv": "651d0bb4c16eaa94de96afe1658fe6ea3ebeccd085359e92cd41b334487408af",
+    "rmm_1999_2003.csv": "592892ee0505032a7a1d1ff2e460ef9438928ce9160b75a003a2a2f5ffcd442d",
+    "rmm_2004_2007.csv": "d55cc4a094722001a7b71257dfb1b8e343a0e90290f57e0fa494421eb7d90452"
+  },
+  "numpy": "2.5.4",
+  "python": "3.14.6",
+  "seed": 19792007,
+  "draws": 20000,
+  "years_train_initial": [
+    1979,
+    1980,
+    1981,
+    1982,
+    1983,
+    1984,
+    1985,
+    1986,
+    1987,
+    1988,
+    1989,
+    1990,
+    1991,
+    1992,
+    1993
+  ],
+  "years_test": [
+    1994,
+    1995,
+    1996,
+    1997,
+    1998,
+    1999,
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "git_commit": "0aaaaf819a9c436fee6375aa2f7ea05de9fac78c",
+  "upstream": "https://github.com/guo568798-rgb/learning-gcm",
+  "source_blob_sha1": {
+    "learning_gcm/__init__.py": "a167ec9eeb04bfd18de861875cba5206ea0f71d7",
+    "learning_gcm/dynamics.py": "1ee1d189803c90cd1872deb3e9d6aaf4babcf7ad",
+    "learning_gcm/primitive.py": "f459f157e78efe267b1991b09c3e40e7ad04ceaa"
+  },
+  "python": "3.14.6",
+  "numpy": "2.5.4",
+  "truncations": [
+    5,
+    8,
+    12,
+    16,
+    21,
+    28
+  ],
+  "hours_integrated": 24,
+  "temperature_k": 280.0,
+  "levels": 3,
+  "dt_s": 600,
+  "filter_strength": 0.06,
+  "dissipation": "off",
+  "gradient_relative_definition": "rms(wind tendency)/rms(gradient of resolved terrain geopotential)",
+  "validation": {
+    "flat_max_acceleration_m_s2": 2.253788912159563e-14,
+    "uniform_pressure_force_relative_error_max": 3.8768988019910466e-13,
+    "absolute_mean_pressure_drift_max_pa": 2.1245796233415604e-09
+  }
+}

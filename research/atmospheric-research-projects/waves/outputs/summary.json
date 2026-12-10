@@ -1,0 +1,64 @@
+{
+  "symmetric": {
+    "mjo_box": {
+      "east": 37.01711586060364,
+      "west": 13.5992925785577,
+      "ratio": 2.721988342170778,
+      "contrast": 0.4626528037877898,
+      "bins_east": 9,
+      "peak_k": 1,
+      "peak_period": 42.666666666666664,
+      "peak_speed": 10.858879555132688,
+      "null_q025": 0.6281341035913269,
+      "null_median": 0.9868878405086938,
+      "null_q975": 1.4114763690992316,
+      "null_p": 0.015625,
+      "year_block_sign_p": 0.03125,
+      "annual_ratio_min": 1.975480527252632,
+      "annual_ratio_max": 3.0837689596678612,
+      "leave_one_year_min": 2.303366933386258,
+      "leave_one_year_max": 2.540392685789327
+    },
+    "kelvin_wedge": {
+      "east": 58.18824197479556,
+      "west": 48.454893617826656,
+      "ratio": 1.2008744139185972,
+      "contrast": 0.09127027541791706,
+      "bins_east": 346,
+      "peak_k": 2,
+      "peak_period": 18.285714285714285,
+      "peak_speed": 12.66869281432147,
+      "null_q025": 0.9602386757932649,
+      "null_median": 0.999633176256209,
+      "null_q975": 1.0353330125223854,
+      "null_p": 0.015625,
+      "year_block_sign_p": 0.03125,
+      "annual_ratio_min": 1.0162555972590936,
+      "annual_ratio_max": 1.3270027037554395,
+      "leave_one_year_min": 1.1744412501898447,
+      "leave_one_year_max": 1.2594312652998358
+    }
+  },
+  "antisymmetric": {
+    "mjo_box": {
+      "east": 12.416584088530085,
+      "west": 7.360257064471028,
+      "ratio": 1.6869769601481233,
+      "contrast": 0.2556690921943196,
+      "bins_east": 9,
+      "peak_k": 1,
+      "peak_period": 64.0,
+      "peak_speed": 7.239253036755126
+    },
+    "kelvin_wedge": {
+      "east": 31.598954503364375,
+      "west": 42.770383628818436,
+      "ratio": 0.7388045610625101,
+      "contrast": -0.15021552438181113,
+      "bins_east": 346,
+      "peak_k": 2,
+      "peak_period": 18.285714285714285,
+      "peak_speed": 12.66869281432147
+    }
+  }
+}

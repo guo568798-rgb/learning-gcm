@@ -1,0 +1,15 @@
+{
+  "upstream_commit": "0aaaaf819a9c436fee6375aa2f7ea05de9fac78c",
+  "horizontal_vertical_diffusion_m_combinations": 1136,
+  "supplementary_inviscid_combinations": 115,
+  "total_spectral_cases": 1251,
+  "complete_m_sweeps": 40,
+  "prolongation_tests": 20,
+  "bulk_Eady_estimates": 9,
+  "finite_difference_random_direction_count": 30,
+  "max_relative_direction_error": 8.323071314957273e-10,
+  "complete_T16_L5_m5_tangent_matrix_relative_difference": 5.010965743841807e-09,
+  "batched_tangent_application_relative_difference": 5.543308635250452e-16,
+  "inherited_finite_difference_eigenvalue_comparisons": 56,
+  "max_overlapping_growth_difference_per_day": 1.151139386590394e-08
+}

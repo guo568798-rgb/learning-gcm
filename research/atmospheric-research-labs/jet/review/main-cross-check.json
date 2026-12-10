@@ -1,0 +1,13 @@
+{
+  "dispersion_rows_checked": 1300,
+  "max_abs_eigenrate_difference_per_day": 2.831068712794149e-15,
+  "continuum_fastest_wavelength_difference_km": 1.1512438504723832e-05,
+  "finest_time_integration_amplitude_growth_error_per_day": 9.88783721567188e-10,
+  "finest_time_integration_phase_speed_error_m_per_s": 2.015970146374002e-08,
+  "pseudospectral_Jacobian_vs_direct_Galerkin_relative_L2": 8.043317791667559e-16,
+  "normalized_nonlinear_energy_tendency": -7.894277451352643e-18,
+  "normalized_nonlinear_layer_enstrophy_tendencies": [
+    4.5599302257102054e-17,
+    0.0
+  ]
+}

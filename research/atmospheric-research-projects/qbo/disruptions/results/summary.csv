@@ -1,0 +1,3 @@
+model,threshold,calibration_months,test_months,window_months,outside_months,alert_months_inside,alert_months_outside,outside_alert_month_fraction,test_alarm_runs,outside_alarm_starts,reference_events_detected,reference_events,calibration_alert_months
+two_eof_shape,0.5552546849879516,180,132,12,120,3,9,0.075,8,6,2,2,4
+monthly_climatology,1.2834350741265719,180,132,12,120,0,11,0.09166666666666666,4,4,0,2,5

@@ -1,0 +1,31 @@
+{
+  "seed": 516039,
+  "phases": 8192,
+  "half_width_km": [
+    60.0,
+    150.0,
+    300.0
+  ],
+  "grids_deg": [
+    0.5,
+    2.5,
+    5.625
+  ],
+  "tilt_hpa_km": [
+    0.0,
+    0.006
+  ],
+  "depth_hpa": 45.0,
+  "p0_hpa": 1010.0,
+  "cuts_hpa": [
+    0.0,
+    0.25,
+    1.0,
+    2.0
+  ],
+  "latitude_deg": 30.0,
+  "phase_design": "independent uniform on [-0.5,0.5)^2, shared across all scenarios",
+  "scenario_count": 144,
+  "numpy": "2.5.4",
+  "radius_km": 6371.0088
+}

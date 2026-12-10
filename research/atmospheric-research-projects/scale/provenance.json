@@ -1,0 +1,26 @@
+{
+  "version": "IBTrACS v04r01",
+  "sid": "2020239N13134",
+  "accessed": "2026-12-10",
+  "origin": "https://ncics.org/ibtracs/index.php?name=v04r01-2020239N13134",
+  "format": "All available IBTrACS Data table, source lines 163–259, trimmed cells in source order; time-only cells inherit current day's date",
+  "sha256": "2727f1f0391c12c438ba4e9c94af0b87af8fe6152d341ac145738fe31cf8f490",
+  "original_position_flags": [
+    "O",
+    "I",
+    "V"
+  ],
+  "original_intensity_flags": [
+    "O",
+    "V"
+  ],
+  "source_time_rows": 97,
+  "retained_positions": 189,
+  "position_pairs": 282,
+  "target_utc": [
+    "2020-09-01 00:00",
+    "2020-09-02 00:00",
+    "2020-09-03 00:00"
+  ],
+  "earth_radius_km": 6371.0088
+}

@@ -1,0 +1,17 @@
+# Local downloads used by the full observational tests.
+/atmospheric-research-projects/nanjing/data/hefei_jja_1956_2012.dly
+/atmospheric-research-projects/nanjing/data/nanjing_jja_1951_2025.dly
+/atmospheric-research-projects/nanjing/results/CHM00058238_daily.csv
+/atmospheric-research-projects/nanjing/results/CHM00058321_daily.csv
+/atmospheric-research-projects/sounding/58238_2014071112_uwyo.txt
+/atmospheric-research-projects/subseasonal/data/nanjing_daily.csv
+/atmospheric-research-projects/subseasonal/data/rmm_1979_1983.csv
+/atmospheric-research-projects/subseasonal/data/rmm_1984_1988.csv
+/atmospheric-research-projects/subseasonal/data/rmm_1989_1993.csv
+/atmospheric-research-projects/subseasonal/data/rmm_1994_1998.csv
+/atmospheric-research-projects/subseasonal/data/rmm_1999_2003.csv
+/atmospheric-research-projects/subseasonal/data/rmm_2004_2007.csv
+/atmospheric-research-projects/volcano/data/RSS_TLS.txt
+/atmospheric-research-projects/volcano/data/RSS_TLT.txt
+__pycache__/
+*.pyc

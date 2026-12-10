@@ -1,0 +1,13 @@
+{
+  "factorial_cases": 4,
+  "output_hours_per_case": 14,
+  "tracking_endpoints_tested": 72,
+  "radial_log_pressure_gradient_step_m": 50.0,
+  "n_radii": 5,
+  "n_levels": 8,
+  "radial_force_FD_relative_error": 1.349399976882599e-09,
+  "max_sigma_wind_reconstruction_error_m_s": 4.472034517442035e-14,
+  "max_initial_ps_reconstruction_error_Pa": 1.0111911308285926e-10,
+  "archived_control_max_ps_diff_Pa": 0.0,
+  "archived_pressureonly_max_ps_diff_Pa": 5.820766091346741e-11
+}

@@ -1,0 +1,29 @@
+﻿科研问题,项目包内证据文件,行或实验选择,统计量列名,原始数值,单位,解释的边界,证据文件SHA256
+同起报业务与统计回报,forecast/multiyear/results/paired_year_summary.csv,"2020, each_lead, 48 h, combined",jma_mean_km,119.12571,km,该年度同一时效配对并求平均,3edbdeec2e014a30dbb19ca236166194f11374e27185f18ad1cfe7113740c1b2
+同起报业务与统计回报,forecast/multiyear/results/paired_year_summary.csv,"2020, each_lead, 48 h, combined",baseline_mean_km,408.27273,km,该年度同一时效配对并求平均,3edbdeec2e014a30dbb19ca236166194f11374e27185f18ad1cfe7113740c1b2
+同起报业务与统计回报,forecast/multiyear/results/paired_year_summary.csv,"2021, each_lead, 48 h, combined",jma_mean_km,156.9802,km,该年度同一时效配对并求平均,3edbdeec2e014a30dbb19ca236166194f11374e27185f18ad1cfe7113740c1b2
+同起报业务与统计回报,forecast/multiyear/results/paired_year_summary.csv,"2021, each_lead, 48 h, combined",baseline_mean_km,400.05234,km,该年度同一时效配对并求平均,3edbdeec2e014a30dbb19ca236166194f11374e27185f18ad1cfe7113740c1b2
+两种投影次序的外部个例,maysak/projection/holdout/summary.csv,"project_fields_then_reduce, two_holdouts",n_reference,252,格点时刻,22天；一对一750公里容差，不是独立气旋个数,21865e3a735995cf1f94cf09059407b13efa0aef4e4ad3ddae90e8e57a262c8b
+两种投影次序的外部个例,maysak/projection/holdout/summary.csv,"project_fields_then_reduce, two_holdouts",n_evaluated,181,格点时刻,22天；一对一750公里容差，不是独立气旋个数,21865e3a735995cf1f94cf09059407b13efa0aef4e4ad3ddae90e8e57a262c8b
+两种投影次序的外部个例,maysak/projection/holdout/summary.csv,"project_fields_then_reduce, two_holdouts",n_within750,76,格点时刻,22天；一对一750公里容差，不是独立气旋个数,21865e3a735995cf1f94cf09059407b13efa0aef4e4ad3ddae90e8e57a262c8b
+两种投影次序的外部个例,maysak/projection/holdout/summary.csv,"reduce_then_project, two_holdouts",n_reference,252,格点时刻,22天；一对一750公里容差，不是独立气旋个数,21865e3a735995cf1f94cf09059407b13efa0aef4e4ad3ddae90e8e57a262c8b
+两种投影次序的外部个例,maysak/projection/holdout/summary.csv,"reduce_then_project, two_holdouts",n_evaluated,125,格点时刻,22天；一对一750公里容差，不是独立气旋个数,21865e3a735995cf1f94cf09059407b13efa0aef4e4ad3ddae90e8e57a262c8b
+两种投影次序的外部个例,maysak/projection/holdout/summary.csv,"reduce_then_project, two_holdouts",n_within750,75,格点时刻,22天；一对一750公里容差，不是独立气旋个数,21865e3a735995cf1f94cf09059407b13efa0aef4e4ad3ddae90e8e57a262c8b
+新加坡下层风留出预测,qbo/results/forecast_scores.csv,"2000-2025, 3 months, persistence",rmse_ms,11.910617973590643,m/s,312 个逐月目标；模型名称区分信息集,ea86e7daf83f6aac1466f5142822edfcc6a7230e4381e3dbbc0b411c56ee92dc
+新加坡下层风留出预测,qbo/results/forecast_scores.csv,"2000-2025, 3 months, season",rmse_ms,12.318864940930442,m/s,312 个逐月目标；模型名称区分信息集,ea86e7daf83f6aac1466f5142822edfcc6a7230e4381e3dbbc0b411c56ee92dc
+新加坡下层风留出预测,qbo/results/forecast_scores.csv,"2000-2025, 3 months, lower_ar",rmse_ms,9.046651265914393,m/s,312 个逐月目标；模型名称区分信息集,ea86e7daf83f6aac1466f5142822edfcc6a7230e4381e3dbbc0b411c56ee92dc
+新加坡下层风留出预测,qbo/results/forecast_scores.csv,"2000-2025, 3 months, lower_plus_upper",rmse_ms,7.68892461007084,m/s,312 个逐月目标；模型名称区分信息集,ea86e7daf83f6aac1466f5142822edfcc6a7230e4381e3dbbc0b411c56ee92dc
+新加坡下层风留出预测,qbo/results/forecast_scores.csv,"2000-2025, 6 months, persistence",rmse_ms,17.223215921153248,m/s,312 个逐月目标；模型名称区分信息集,ea86e7daf83f6aac1466f5142822edfcc6a7230e4381e3dbbc0b411c56ee92dc
+新加坡下层风留出预测,qbo/results/forecast_scores.csv,"2000-2025, 6 months, season",rmse_ms,12.330656107674764,m/s,312 个逐月目标；模型名称区分信息集,ea86e7daf83f6aac1466f5142822edfcc6a7230e4381e3dbbc0b411c56ee92dc
+新加坡下层风留出预测,qbo/results/forecast_scores.csv,"2000-2025, 6 months, lower_ar",rmse_ms,10.789022372771393,m/s,312 个逐月目标；模型名称区分信息集,ea86e7daf83f6aac1466f5142822edfcc6a7230e4381e3dbbc0b411c56ee92dc
+新加坡下层风留出预测,qbo/results/forecast_scores.csv,"2000-2025, 6 months, lower_plus_upper",rmse_ms,9.721940935709316,m/s,312 个逐月目标；模型名称区分信息集,ea86e7daf83f6aac1466f5142822edfcc6a7230e4381e3dbbc0b411c56ee92dc
+两周提前期暖夜概率,subseasonal/results/comparisons.csv,"quadratic, season_local_mjo vs season_local, 2-year blocks",bss,-0.02607806364902654,比例,负值为增量技巧下降；14 个夏季,ece85075a6d9bc02a2dc9db7d9eb08810746118ee8769e40d3610240724a4011
+两周提前期暖夜概率,subseasonal/results/comparisons.csv,"quadratic, season_local_mjo vs season_local, 2-year blocks",bss_ci_low,-0.05162817617584494,比例,负值为增量技巧下降；14 个夏季,ece85075a6d9bc02a2dc9db7d9eb08810746118ee8769e40d3610240724a4011
+两周提前期暖夜概率,subseasonal/results/comparisons.csv,"quadratic, season_local_mjo vs season_local, 2-year blocks",bss_ci_high,-0.005167789828193564,比例,负值为增量技巧下降；14 个夏季,ece85075a6d9bc02a2dc9db7d9eb08810746118ee8769e40d3610240724a4011
+48小时二维概率预报,energy48/outputs/summary.json,2000–09 训练，2010–22 测试,directed_km,301.91680968374476,km,同半径定向与随机方向对照；分数越低越好,b7151a5362b3390616b8b23a6e0153cf8010f2127824ad43fbaca1fbc7b751f1
+48小时二维概率预报,energy48/outputs/summary.json,2000–09 训练，2010–22 测试,random_km,303.6622019670647,km,同半径定向与随机方向对照；分数越低越好,b7151a5362b3390616b8b23a6e0153cf8010f2127824ad43fbaca1fbc7b751f1
+48小时二维概率预报,energy48/outputs/summary.json,2000–09 训练，2010–22 测试,random_minus_directed_km,1.745392283319871,km,同半径定向与随机方向对照；分数越低越好,b7151a5362b3390616b8b23a6e0153cf8010f2127824ad43fbaca1fbc7b751f1
+真实动力核心短波实验,gcm/transfer/results/validation.json,GCM 原提交与独立切线程序,total_spectral_cases,1251,组,最高水平截断的扩展部分为抽样,bac687c8d25d49ecc3390b45f6607a64322c1da0a3df2750df35a246f16be8a5
+真实动力核心短波实验,gcm/transfer/results/validation.json,GCM 原提交与独立切线程序,complete_m_sweeps,40,次,最高水平截断的扩展部分为抽样,bac687c8d25d49ecc3390b45f6607a64322c1da0a3df2750df35a246f16be8a5
+真实动力核心短波实验,gcm/transfer/results/validation.json,GCM 原提交与独立切线程序,prolongation_tests,20,次,最高水平截断的扩展部分为抽样,bac687c8d25d49ecc3390b45f6607a64322c1da0a3df2750df35a246f16be8a5
+真实动力核心短波实验,gcm/transfer/results/validation.json,GCM 原提交与独立切线程序,max_overlapping_growth_difference_per_day,1.151139386590394e-08,天⁻¹,最高水平截断的扩展部分为抽样,bac687c8d25d49ecc3390b45f6607a64322c1da0a3df2750df35a246f16be8a5

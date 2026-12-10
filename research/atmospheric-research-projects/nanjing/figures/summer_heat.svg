@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 690" width="960" height="690" role="img" aria-labelledby="title desc">
+<title id="title">南京站夏季热日、热夜和观测覆盖</title>
+<desc id="desc">上图为完整夏季的高温日与暖夜，下图为两个站分别满足质量要求的配对天数。图中标出南京迁站和数据来源变化。</desc>
+<rect width="960" height="690" fill="#faf9f5"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#23363a">
+<text x="74" y="40" font-size="27" fill="#23363a" font-weight="bold" text-anchor="start">南京的夏季热日和暖夜</text>
+<text x="74" y="68" font-size="15" fill="#546665" font-weight="normal" text-anchor="start">GHCN-Daily 单站日值  ·  6–8 月  ·  1951–2025 年覆盖审查</text>
+<text x="74" y="107" font-size="17" fill="#23363a" font-weight="bold" text-anchor="start">A  完整夏季的越线天数</text>
+<text x="399" y="107" font-size="14" fill="#ad431d" font-weight="normal" text-anchor="start">日最高 ≥35°C</text>
+<text x="565" y="107" font-size="14" fill="#11667b" font-weight="normal" text-anchor="start">日最低 ≥25°C</text>
+<text x="731" y="107" font-size="13" fill="#647275" font-weight="normal" text-anchor="start">粗线为迁址前线性拟合</text>
+<line x1="74.00" y1="350.00" x2="918.00" y2="350.00" stroke="#d7ddda" stroke-width="1" stroke-dasharray=""/>
+<text x="64" y="355.0" font-size="12" fill="#23363a" font-weight="normal" text-anchor="end">0</text>
+<line x1="74.00" y1="316.33" x2="918.00" y2="316.33" stroke="#d7ddda" stroke-width="1" stroke-dasharray=""/>
+<text x="64" y="321.3333333333333" font-size="12" fill="#23363a" font-weight="normal" text-anchor="end">10</text>
+<line x1="74.00" y1="282.67" x2="918.00" y2="282.67" stroke="#d7ddda" stroke-width="1" stroke-dasharray=""/>
+<text x="64" y="287.6666666666667" font-size="12" fill="#23363a" font-weight="normal" text-anchor="end">20</text>
+<line x1="74.00" y1="249.00" x2="918.00" y2="249.00" stroke="#d7ddda" stroke-width="1" stroke-dasharray=""/>
+<text x="64" y="254.0" font-size="12" fill="#23363a" font-weight="normal" text-anchor="end">30</text>
+<line x1="74.00" y1="215.33" x2="918.00" y2="215.33" stroke="#d7ddda" stroke-width="1" stroke-dasharray=""/>
+<text x="64" y="220.33333333333334" font-size="12" fill="#23363a" font-weight="normal" text-anchor="end">40</text>
+<line x1="74.00" y1="181.67" x2="918.00" y2="181.67" stroke="#d7ddda" stroke-width="1" stroke-dasharray=""/>
+<text x="64" y="186.66666666666666" font-size="12" fill="#23363a" font-weight="normal" text-anchor="end">50</text>
+<line x1="74.00" y1="148.00" x2="918.00" y2="148.00" stroke="#d7ddda" stroke-width="1" stroke-dasharray=""/>
+<text x="64" y="153.0" font-size="12" fill="#23363a" font-weight="normal" text-anchor="end">60</text>
+<line x1="718.41" y1="142.00" x2="718.41" y2="350.00" stroke="#9a795a" stroke-width="1" stroke-dasharray="3 4"/>
+<line x1="775.43" y1="142.00" x2="775.43" y2="350.00" stroke="#7b7c8e" stroke-width="1" stroke-dasharray="3 4"/>
+<polyline points="74.00,282.67 85.41,309.60 96.81,232.17 108.22,323.07 119.62,326.43 131.03,319.70 142.43,312.97 153.84,275.93 165.24,265.83 176.65,329.80 188.05,275.93 199.46,323.07 210.86,333.17 222.27,272.57 233.68,323.07 245.08,225.43 256.49,249.00 267.89,326.43 279.30,296.13 290.70,309.60 302.11,259.10 313.51,339.90 324.92,339.90 336.32,323.07 347.73,333.17 359.14,275.93 370.54,309.60 381.95,245.63 393.35,323.07 404.76,326.43 416.16,309.60 427.57,350.00 438.97,302.87 450.38,326.43 461.78,336.53 473.19,316.33 484.59,339.90 496.00,282.67 507.41,329.80 518.81,289.40 530.22,319.70 541.62,302.87 553.03,326.43 564.43,238.90 575.84,292.77 587.24,319.70 598.65,329.80 610.05,275.93 621.46,346.63 632.86,319.70 644.27,289.40 655.68,309.60 667.08,282.67 678.49,282.67 689.89,279.30 701.30,289.40 712.70,296.13 724.11,312.97 735.51,296.13 746.92,275.93 758.32,306.23 769.73,286.03" fill="none" stroke="#ad431d" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray=""/>
+<polyline points="131.03,302.77 712.70,304.90" fill="none" stroke="#ad431d" stroke-width="3.8" stroke-linejoin="round" stroke-dasharray=""/>
+<polyline points="74.00,269.20 85.41,282.67 96.81,168.20 108.22,272.57 119.62,269.20 131.03,238.90 142.43,259.10 153.84,238.90 165.24,235.53 176.65,222.07 188.05,168.20 199.46,232.17 210.86,259.10 222.27,218.70 233.68,279.30 245.08,238.90 256.49,195.13 267.89,306.23 279.30,262.47 290.70,262.47 302.11,205.23 313.51,279.30 324.92,218.70 336.32,269.20 347.73,222.07 359.14,259.10 370.54,252.37 381.95,171.57 393.35,252.37 404.76,316.33 416.16,245.63 427.57,289.40 438.97,275.93 450.38,262.47 461.78,249.00 473.19,282.67 484.59,292.77 496.00,252.37 507.41,306.23 518.81,181.67 530.22,279.30 541.62,269.20 553.03,292.77 564.43,171.57 575.84,228.80 587.24,265.83 598.65,259.10 610.05,208.60 621.46,289.40 632.86,198.50 644.27,211.97 655.68,282.67 667.08,235.53 678.49,222.07 689.89,228.80 701.30,181.67 712.70,188.40 724.11,249.00 735.51,225.43 746.92,205.23 758.32,245.63 769.73,218.70" fill="none" stroke="#11667b" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray=""/>
+<polyline points="131.03,248.05 712.70,241.01" fill="none" stroke="#11667b" stroke-width="3.8" stroke-linejoin="round" stroke-dasharray=""/>
+<text x="849.5675675675676" y="244" font-size="14" fill="#7b7c8e" font-weight="normal" text-anchor="middle">覆盖不足</text>
+<text x="849.5675675675676" y="267" font-size="13" fill="#7b7c8e" font-weight="normal" text-anchor="middle">不计算天数</text>
+<text x="74.0" y="372" font-size="12" fill="#23363a" font-weight="normal" text-anchor="middle">1951</text>
+<text x="176.64864864864865" y="372" font-size="12" fill="#23363a" font-weight="normal" text-anchor="middle">1960</text>
+<text x="290.7027027027027" y="372" font-size="12" fill="#23363a" font-weight="normal" text-anchor="middle">1970</text>
+<text x="404.7567567567568" y="372" font-size="12" fill="#23363a" font-weight="normal" text-anchor="middle">1980</text>
+<text x="518.8108108108108" y="372" font-size="12" fill="#23363a" font-weight="normal" text-anchor="middle">1990</text>
+<text x="632.8648648648649" y="372" font-size="12" fill="#23363a" font-weight="normal" text-anchor="middle">2000</text>
+<text x="746.9189189189188" y="372" font-size="12" fill="#23363a" font-weight="normal" text-anchor="middle">2010</text>
+<text x="860.972972972973" y="372" font-size="12" fill="#23363a" font-weight="normal" text-anchor="middle">2020</text>
+<text x="918.0" y="372" font-size="12" fill="#23363a" font-weight="normal" text-anchor="middle">2025</text>
+<text x="74" y="419" font-size="17" fill="#23363a" font-weight="bold" text-anchor="start">B  每年可用的成对日值</text>
+<text x="367" y="419" font-size="14" fill="#11667b" font-weight="normal" text-anchor="start">南京</text>
+<text x="473" y="419" font-size="14" fill="#a4548a" font-weight="normal" text-anchor="start">合肥（对照仅取 1956–2012 年）</text>
+<line x1="74.00" y1="586.00" x2="918.00" y2="586.00" stroke="#d7ddda" stroke-width="1" stroke-dasharray=""/>
+<text x="64" y="591.0" font-size="12" fill="#23363a" font-weight="normal" text-anchor="end">0</text>
+<line x1="74.00" y1="530.00" x2="918.00" y2="530.00" stroke="#d7ddda" stroke-width="1" stroke-dasharray=""/>
+<text x="64" y="535.0" font-size="12" fill="#23363a" font-weight="normal" text-anchor="end">46</text>
+<line x1="74.00" y1="474.00" x2="918.00" y2="474.00" stroke="#d7ddda" stroke-width="1" stroke-dasharray=""/>
+<text x="64" y="479.0" font-size="12" fill="#23363a" font-weight="normal" text-anchor="end">92</text>
+<line x1="718.41" y1="458.00" x2="718.41" y2="586.00" stroke="#9a795a" stroke-width="1" stroke-dasharray="3 4"/>
+<line x1="775.43" y1="458.00" x2="775.43" y2="586.00" stroke="#7b7c8e" stroke-width="1" stroke-dasharray="3 4"/>
+<polyline points="74.00,474.00 85.41,474.00 96.81,474.00 108.22,474.00 119.62,474.00 131.03,474.00 142.43,474.00 153.84,474.00 165.24,474.00 176.65,474.00 188.05,474.00 199.46,474.00 210.86,474.00 222.27,474.00 233.68,474.00 245.08,474.00 256.49,474.00 267.89,474.00 279.30,474.00 290.70,474.00 302.11,474.00 313.51,474.00 324.92,474.00 336.32,474.00 347.73,474.00 359.14,474.00 370.54,474.00 381.95,474.00 393.35,474.00 404.76,474.00 416.16,474.00 427.57,474.00 438.97,474.00 450.38,474.00 461.78,474.00 473.19,474.00 484.59,474.00 496.00,474.00 507.41,474.00 518.81,474.00 530.22,474.00 541.62,474.00 553.03,474.00 564.43,474.00 575.84,474.00 587.24,474.00 598.65,474.00 610.05,474.00 621.46,474.00 632.86,474.00 644.27,474.00 655.68,474.00 667.08,474.00 678.49,474.00 689.89,474.00 701.30,474.00 712.70,474.00 724.11,474.00 735.51,474.00 746.92,474.00 758.32,474.00 769.73,474.00 781.14,584.78 792.54,555.57 803.95,583.57 815.35,586.00 826.76,586.00 838.16,583.57 849.57,586.00 860.97,542.17 872.38,530.00 883.78,562.87 895.19,543.39 906.59,540.96 918.00,560.43" fill="none" stroke="#11667b" stroke-width="3.3" stroke-linejoin="round" stroke-dasharray=""/>
+<polyline points="131.03,474.00 142.43,474.00 153.84,474.00 165.24,474.00 176.65,475.22 188.05,474.00 199.46,474.00 210.86,474.00 222.27,474.00 233.68,474.00 245.08,474.00 256.49,474.00 267.89,474.00 279.30,475.22 290.70,475.22 302.11,474.00 313.51,474.00 324.92,474.00 336.32,474.00 347.73,474.00 359.14,474.00 370.54,475.22 381.95,474.00 393.35,474.00 404.76,474.00 416.16,474.00 427.57,474.00 438.97,474.00 450.38,474.00 461.78,474.00 473.19,474.00 484.59,474.00 496.00,474.00 507.41,474.00 518.81,474.00 530.22,474.00 541.62,474.00 553.03,474.00 564.43,474.00 575.84,474.00 587.24,474.00 598.65,474.00 610.05,474.00 621.46,474.00 632.86,474.00 644.27,474.00 655.68,474.00 667.08,474.00 678.49,474.00 689.89,474.00 701.30,474.00 712.70,474.00 724.11,474.00 735.51,474.00 746.92,474.00 758.32,474.00 769.73,474.00" fill="none" stroke="#a4548a" stroke-width="2.0" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<text x="74.0" y="608" font-size="12" fill="#23363a" font-weight="normal" text-anchor="middle">1951</text>
+<text x="176.64864864864865" y="608" font-size="12" fill="#23363a" font-weight="normal" text-anchor="middle">1960</text>
+<text x="290.7027027027027" y="608" font-size="12" fill="#23363a" font-weight="normal" text-anchor="middle">1970</text>
+<text x="404.7567567567568" y="608" font-size="12" fill="#23363a" font-weight="normal" text-anchor="middle">1980</text>
+<text x="518.8108108108108" y="608" font-size="12" fill="#23363a" font-weight="normal" text-anchor="middle">1990</text>
+<text x="632.8648648648649" y="608" font-size="12" fill="#23363a" font-weight="normal" text-anchor="middle">2000</text>
+<text x="746.9189189189188" y="608" font-size="12" fill="#23363a" font-weight="normal" text-anchor="middle">2010</text>
+<text x="860.972972972973" y="608" font-size="12" fill="#23363a" font-weight="normal" text-anchor="middle">2020</text>
+<text x="918.0" y="608" font-size="12" fill="#23363a" font-weight="normal" text-anchor="middle">2025</text>
+<text x="74" y="650" font-size="14" fill="#23363a" font-weight="normal" text-anchor="start">虚线标出 2008 年南京迁址、2013 年南京日值来源切换。完整夏季须有 92 天通过质控的成对记录。</text>
+</g></svg>

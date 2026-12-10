@@ -1,0 +1,21 @@
+{
+  "question": "Can a straight, eastward Kelvin dispersion line learned in other calendar years describe an independent year's local OLR spectral ridge better than a fixed 25 m equivalent-depth line?",
+  "years": [2000,2001,2002,2003,2004],
+  "domain": "Symmetric NOAA interpolated daily OLR, 15S to 15N, all longitudes; no windows cross year boundaries.",
+  "primary_window_days": 128,
+  "overlap_fraction": 0.5,
+  "positive_zonal_wavenumbers": [3,4,5,6,7],
+  "speed_min_mps": 10,
+  "speed_max_mps": 24,
+  "speed_step_mps": 0.25,
+  "fixed_depth_m": 25,
+  "g_m_s2": 9.81,
+  "log_frequency_flank_offset": 0.22,
+  "score": "log power on line minus half of interpolated log power on each log-symmetric flank, averaged equally over zonal wavenumbers",
+  "near_optimal_score_tolerance": 0.05,
+  "controls": ["westward mirror at training-selected speed", "fixed 25 m eastward line", "all 5! reassignments of five center frequencies to five observed wavenumbers"],
+  "fit": "Leave one full year out; maximize unweighted training-year mean eastward score; choose lowest speed in exact tie.",
+  "chronological_secondary": "At least two complete earlier years used for each forecast of a later year's score curve.",
+  "sensitivity": ["96/160 day windows", "k 3-5 and 5-7", "log flank offsets 0.16 and 0.30"],
+  "synthetic": "Same grid, fixed separable power-law red background, seeded independent gamma spectral scatter with shape four, five synthetic years per realization. These ideal draws are not the observational null model."
+}

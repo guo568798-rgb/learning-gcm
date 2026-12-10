@@ -1,0 +1,124 @@
+{
+ "python": "3.14.6",
+ "numpy": "2.5.4",
+ "cold_start": true,
+ "local_imports": {
+  "model": "model.py",
+  "controls": "controls.py"
+ },
+ "relative_references": [
+  {
+   "relative_reference": "outputs/steady_response.svg",
+   "present": true
+  },
+  {
+   "relative_reference": "outputs/switch_off.svg",
+   "present": true
+  }
+ ],
+ "cells": [
+  {
+   "cell_position": 2,
+   "saved_count": 1,
+   "sequence_count": 1,
+   "exact_output_match": true,
+   "expected": [
+    [
+     "stream",
+     "stdout",
+     "Grid shape [x, component, Hermite mode] (192, 3, 12)\nSteady residual 3.170806046165878e-16\n"
+    ]
+   ],
+   "actual": [
+    [
+     "stream",
+     "stdout",
+     "Grid shape [x, component, Hermite mode] (192, 3, 12)\nSteady residual 3.170806046165878e-16\n"
+    ]
+   ]
+  },
+  {
+   "cell_position": 4,
+   "saved_count": 2,
+   "sequence_count": 2,
+   "exact_output_match": true,
+   "expected": [
+    [
+     "stream",
+     "stdout",
+     "x, equatorial u -4 0.1251194018257171\nx, equatorial u 4 -0.08523520655168616\n"
+    ]
+   ],
+   "actual": [
+    [
+     "stream",
+     "stdout",
+     "x, equatorial u -4 0.1251194018257171\nx, equatorial u 4 -0.08523520655168616\n"
+    ]
+   ]
+  },
+  {
+   "cell_position": 7,
+   "saved_count": 3,
+   "sequence_count": 3,
+   "exact_output_match": true,
+   "expected": [
+    [
+     "stream",
+     "stdout",
+     "0.55 {'kelvin_energy_fraction': 0.5854, 'rossby1_energy_fraction': 0.3625, 'rest_energy_fraction': 0.0521}\n1.0 {'kelvin_energy_fraction': 0.4609, 'rossby1_energy_fraction': 0.5366, 'rest_energy_fraction': 0.0024}\n1.6 {'kelvin_energy_fraction': 0.3354, 'rossby1_energy_fraction': 0.5827, 'rest_energy_fraction': 0.0818}\n"
+    ]
+   ],
+   "actual": [
+    [
+     "stream",
+     "stdout",
+     "0.55 {'kelvin_energy_fraction': 0.5854, 'rossby1_energy_fraction': 0.3625, 'rest_energy_fraction': 0.0521}\n1.0 {'kelvin_energy_fraction': 0.4609, 'rossby1_energy_fraction': 0.5366, 'rest_energy_fraction': 0.0024}\n1.6 {'kelvin_energy_fraction': 0.3354, 'rossby1_energy_fraction': 0.5827, 'rest_energy_fraction': 0.0818}\n"
+    ]
+   ]
+  },
+  {
+   "cell_position": 9,
+   "saved_count": 4,
+   "sequence_count": 4,
+   "exact_output_match": true,
+   "expected": [
+    [
+     "stream",
+     "stdout",
+     "Kelvin delta x 12.0 remaining energy 0.0347\nRossby_n1 delta x -3.8216 remaining energy 0.0347\n"
+    ]
+   ],
+   "actual": [
+    [
+     "stream",
+     "stdout",
+     "Kelvin delta x 12.0 remaining energy 0.0347\nRossby_n1 delta x -3.8216 remaining energy 0.0347\n"
+    ]
+   ]
+  },
+  {
+   "cell_position": 12,
+   "saved_count": 5,
+   "sequence_count": 5,
+   "exact_output_match": true,
+   "expected": [
+    [
+     "stream",
+     "stdout",
+     "{'c_mps': 16.0, 'decay_days': 4.0, 'source_amplitude': 1.0, 'tail_scale_km': 5529.6, 'amplitude_relative': np.float64(1.0), 'normalized_shape_difference': 0.0}\n{'c_mps': 32.0, 'decay_days': 2.0, 'source_amplitude': 1.0, 'tail_scale_km': 5529.6, 'amplitude_relative': np.float64(0.5), 'normalized_shape_difference': 0.0}\n{'c_mps': 32.0, 'decay_days': 2.0, 'source_amplitude': 2.0, 'tail_scale_km': 5529.6, 'amplitude_relative': np.float64(1.0), 'normalized_shape_difference': 0.0}\n1.0 0.43580232815271674\n0.0 2.3087084176192624e-16\n-1.0 0.43580232815271674\n"
+    ]
+   ],
+   "actual": [
+    [
+     "stream",
+     "stdout",
+     "{'c_mps': 16.0, 'decay_days': 4.0, 'source_amplitude': 1.0, 'tail_scale_km': 5529.6, 'amplitude_relative': np.float64(1.0), 'normalized_shape_difference': 0.0}\n{'c_mps': 32.0, 'decay_days': 2.0, 'source_amplitude': 1.0, 'tail_scale_km': 5529.6, 'amplitude_relative': np.float64(0.5), 'normalized_shape_difference': 0.0}\n{'c_mps': 32.0, 'decay_days': 2.0, 'source_amplitude': 2.0, 'tail_scale_km': 5529.6, 'amplitude_relative': np.float64(1.0), 'normalized_shape_difference': 0.0}\n1.0 0.43580232815271674\n0.0 2.3087084176192624e-16\n-1.0 0.43580232815271674\n"
+    ]
+   ]
+  }
+ ],
+ "original_file_sha256": "e837d05247952e2b03eaaf0f1556a78e4ce23f29832fbcc726bf94fe996b022d",
+ "offline_file_sha256": "077dc32773eb35e10e01b6b690b40fca680d1f17a2c1c9d8ed112a59292aa25d",
+ "omitted_numerical_source_lines": 0
+}

@@ -1,0 +1,14 @@
+{
+  "Nanjing": {
+    "lcl_hpa": 892.3390583983901,
+    "mixed_depth_hpa": 75,
+    "levels": 52,
+    "source": "58238_2014071112_uwyo.txt"
+  },
+  "Norman": {
+    "lcl_hpa": 924.2071406757225,
+    "mixed_depth_hpa": 75,
+    "levels": 70,
+    "source": "20110522_OUN_12Z.txt"
+  }
+}

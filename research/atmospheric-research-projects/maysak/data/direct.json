@@ -1,0 +1,17 @@
+{
+  "upstream": "0aaaaf819a9c436fee6375aa2f7ea05de9fac78c",
+  "upstream_script_sha256": "cb37a3fc706686bd1239b1577ce5d3ec9de8e33b8e9ec82d529550c29c7ec086",
+  "case_input_sha256": "456e30f47f31c52c5e03a432111298a72a135546e1361e48f977677c9d3f2397",
+  "spinup_sha256": null,
+  "output_sha256": "52d8a99f7b29882f5c7adc53152d705d201a91f7dd5cde705d48145d81523429",
+  "weatherbench2": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2022-6h-64x32_equiangular_conservative.zarr",
+  "sea_surface_temperature": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3",
+  "truncation": 21,
+  "levels": 8,
+  "dt_seconds": 1200,
+  "co2_ppm": 414.0,
+  "mode": "direct",
+  "start_utc": "2020-09-01T00",
+  "numpy": "2.4.6",
+  "python": "3.11.15"
+}

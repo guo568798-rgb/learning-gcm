@@ -1,0 +1,4 @@
+c_mps,decay_days,source_amplitude,tail_scale_km,amplitude_relative,normalized_shape_difference
+16.0,4.0,1.0,5529.6,1.0,0.0
+32.0,2.0,1.0,5529.6,0.5,0.0
+32.0,2.0,2.0,5529.6,1.0,0.0

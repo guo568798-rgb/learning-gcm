@@ -1,0 +1,7 @@
+station,parcel,step_ln_p,half_step,CAPE_change,CIN_change
+Nanjing,surface,0.002,0.001,0.00134,-0.00016
+Nanjing,ML50,0.002,0.001,0.00136,-0.00013
+Nanjing,ML100,0.002,0.001,0.00138,-6e-05
+Norman,surface,0.002,0.001,0.00141,1e-05
+Norman,ML50,0.002,0.001,0.00143,1e-05
+Norman,ML100,0.002,0.001,0.00143,-1e-05

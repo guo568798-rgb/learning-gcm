@@ -1,0 +1,6 @@
+{
+  "constant_albedo_max_K": 2.8381898155854814e-14,
+  "orthonormality_max": 2.72629141484515e-14,
+  "augmented_directional_derivative_max": 6.9044148176544695e-09,
+  "constant_ice_albedo_equator_crossing_W_m2": 1842.1052631578948
+}

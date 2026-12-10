@@ -1,0 +1,2 @@
+# Preserve input and result checksums with any global autocrlf setting.
+* -text

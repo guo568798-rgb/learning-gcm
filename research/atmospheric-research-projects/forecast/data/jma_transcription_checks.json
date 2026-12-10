@@ -1,0 +1,34 @@
+{
+  "storms": 23,
+  "issue_rows": 439,
+  "all_blank_issue_rows": 18,
+  "nonempty_analysis_cells": 421,
+  "nonempty_forecast_cells": 895,
+  "maysak_independent_comparisons_including_blank_cells": 156,
+  "appendix3": {
+    "sample_counts_checked": 274,
+    "published_means_checked": 174,
+    "largest_absolute_mean_discrepancy_km": 0.667
+  },
+  "table4_1": {
+    "sample_counts_checked": 120,
+    "published_means_checked": 73,
+    "largest_absolute_mean_discrepancy_km": 0.667
+  },
+  "non_TD_counts_by_lead": {
+    "0": 345,
+    "24": 257,
+    "48": 175,
+    "72": 113,
+    "96": 66,
+    "120": 34
+  },
+  "non_TD_means_by_lead_km": {
+    "0": 20.638,
+    "24": 74.066,
+    "48": 119.126,
+    "72": 176.035,
+    "96": 213.682,
+    "120": 266.735
+  }
+}

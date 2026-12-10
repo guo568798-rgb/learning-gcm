@@ -1,0 +1,28 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>美莎克在粗网格上留下了什么</title><style>
+:root{color-scheme:light;--ink:#153947;--teal:#006859;--line:#cfdcda}*{box-sizing:border-box}body{margin:0;font:16px/1.65 system-ui,"Microsoft Yahei",sans-serif;color:var(--ink);background:#f4f6f1}main{max-width:1000px;margin:24px auto;padding:0 20px}header,section{background:#fff;border:1px solid var(--line);border-radius:12px;padding:17px 22px;margin:12px 0}.tag{font-weight:700;font-size:.8rem;letter-spacing:.12em;color:var(--teal)}h1{font-size:clamp(1.6rem,4vw,2.3rem);margin:.2em 0}p{margin:.4em 0}label{display:inline-block;margin:2px 12px 6px 0;font-size:.88rem;font-weight:700}select{font:inherit;padding:5px;background:white;border:1px solid #8ca6a3;border-radius:4px}svg{width:100%;height:auto;display:block}#state{color:#005849;font-weight:bold;min-height:1.6em}.help{font-size:.88rem;color:#45616b}footer{font-size:.82rem;color:#45616b;margin-bottom:26px} a{color:#006859}
+</style><main><header><div class="tag">LEARNING GCM　/　个例实验 01</div><h1>美莎克在粗网格上留下了什么？</h1><p>从 2020 年 9 月 1 日 00 UTC 出发，比较台风中心、再分析和教学模式中的大尺度旋转。选一个场，再沿时间向前看。</p></header>
+<section><label>资料 <select id="src"><option value="GCM_direct">GCM　直接初值</option><option value="GCM_nudged">GCM　12 小时松弛初值</option><option value="ERA5">ERA5　同期粗网格再分析</option></select></label>
+<label>变量 <select id="metric"><option value="vorticity">850 hPa 相对涡度</option><option value="pressure">等温折算气压</option></select></label>
+<label>起报后 <select id="lead" aria-label="预报时效"></select></label>
+<p id="state" aria-live="polite"></p><svg id="map" viewBox="0 0 800 460" role="img" aria-label="西北太平洋经纬网格诊断图"></svg>
+<p class="help">黑色折线与圆点为 JMA 最佳路径；橙色方框为按连续性连接的格点中心。格点中的灰点表示该格陆地面积超过一半。底色表示场值，悬停可读数。图为等经纬度示意，距离按球面计算。</p></section>
+<section><strong>试一试</strong><p>先看 48 小时的直接初值与 ERA5 涡度，再切换气压。风速随空间变化产生的旋转可以覆盖多个格点。另一种中心定义要求气压向四周八个邻格均上升至少 1 hPa，起报未通过时，这条轨迹会一直留空。</p><p class="help">格点间隔约 5.6°。折算气压使用固定 290 K 将地表气压折算到海平面，地形较高时误差尤其明显。这里没有精细地形订正，也没有业务海平面气压场。</p></section>
+<footer>资料为经处理的 ERA5 / WeatherBench 2、JMA 最佳路径与 learning-gcm 模拟。离线交互图，包含全部绘图数据。</footer></main><script>
+const data=/*DATA*/null, ns="http://www.w3.org/2000/svg";const src=document.querySelector("#src"),met=document.querySelector("#metric"),lead=document.querySelector("#lead"),map=document.querySelector("#map");
+function add(tag,attrs,txt){let n=document.createElementNS(ns,tag);for(let k in attrs)n.setAttribute(k,attrs[k]);if(txt!==undefined)n.textContent=txt;map.appendChild(n);return n}
+const x=lon=>76+(lon-104)*13.1,y=lat=>356-(lat-13)*7.3;const pcols=["#245886","#4689ad","#8dbfc9","#d1e2d7","#f1edd2","#dfc69c","#c29270"],vcols=["#668ab4","#a5c6da","#e0e9ec","#eff3df","#c7d99b","#7dbba4","#338d87","#16636f"];
+function fill(t,val){if(val===null)return "#f4f3ef";let cols=t==="vorticity"?vcols:pcols;let cuts=t==="vorticity"?[-4,-2,0,1,2,4,6]:[982,990,998,1006,1014,1022];let idx=0;while(idx<cuts.length&&val>=cuts[idx])idx++;return cols[idx]}
+function setTimes(){let prev=lead.value||"48",arr=Object.keys(data.fields[src.value]).map(Number).sort((a,b)=>a-b);lead.replaceChildren(...arr.map(h=>new Option(h+" 小时",h)));lead.value=arr.includes(+prev)?prev:String(arr.reduce((a,b)=>Math.abs(b-prev)<Math.abs(a-prev)?b:a));draw()}
+function draw(){map.replaceChildren();let h=+lead.value,t=met.value,z=data.fields[src.value][h][t],point=data.points[src.value+t+h];
+document.querySelector("#state").textContent=point?"连续追踪通过　·　距同期最佳路径 "+point.error+" 公里":"连续追踪缺测　·　当前无可评分的中心";
+let ys=data.lat,xs=data.lon;
+for(let i=1;i<ys.length-1;i++)for(let j=1;j<xs.length-1;j++){let la=ys[i],lo=xs[j];if(la<13||la>54||lo<104||lo>155)continue;let x0=x((lo+xs[j-1])/2),x1=x((lo+xs[j+1])/2),y0=y((la+ys[i+1])/2),y1=y((la+ys[i-1])/2);let val=z[i][j];let cell=add("rect",{x:x0,y:y0,width:x1-x0,height:y1-y0,fill:fill(t,val),stroke:"#ffffff","stroke-width":1.2});let tip=document.createElementNS(ns,"title");tip.textContent=la.toFixed(1)+"°N "+lo.toFixed(1)+"°E　"+(val===null?"缺测":val+(t==="pressure"?" hPa":" ×10⁻⁵ s⁻¹"));cell.append(tip);if(data.land[i][j]>.5)add("circle",{cx:x(lo),cy:y(la),r:2.2,fill:"#71807a"})}
+for(let v of [110,120,130,140,150])add("text",{x:x(v),y:380,"text-anchor":"middle","font-size":13,fill:"#34505b"},v+"°E");
+for(let v of [20,30,40,50])add("text",{x:57,y:y(v)+5,"text-anchor":"end","font-size":13,fill:"#34505b"},v+"°N");
+let pts=Object.keys(data.best).map(Number).sort((a,b)=>a-b).filter(k=>k<=h).map(k=>data.best[k]);add("polyline",{points:pts.map(p=>x(p[1])+","+y(p[0])).join(" "),fill:"none",stroke:"#192e3a","stroke-width":3});for(let p of pts)add("circle",{cx:x(p[1]),cy:y(p[0]),r:2.5,fill:"#192e3a"});let p=pts[pts.length-1];add("circle",{cx:x(p[1]),cy:y(p[0]),r:5.5,fill:"#192e3a",stroke:"white","stroke-width":1.7});
+if(point)add("rect",{x:x(point.lon)-8,y:y(point.lat)-8,width:16,height:16,fill:"none",stroke:"#bc4b0a","stroke-width":3.8});
+let cs=t==="vorticity"?vcols:pcols,txt=t==="vorticity"?["<−4","−4~−2","−2~0","0~1","1~2","2~4","4~6","≥6"]:["<982","982~990","990~998","998~1006","1006~1014","1014~1022","≥1022"];
+cs.forEach((c,i)=>{let w=650/cs.length;add("rect",{x:82+i*w,y:402,width:w,height:12,fill:c});add("text",{x:82+(i+.5)*w,y:430,"text-anchor":"middle","font-size":12,fill:"#23414d"},txt[i])});add("text",{x:408,y:451,"text-anchor":"middle","font-size":13,fill:"#34505b"},t==="vorticity"?"850 hPa 相对涡度（×10⁻⁵ s⁻¹）":"等温折算气压（hPa）");}
+src.onchange=setTimes;met.onchange=draw;lead.onchange=draw;setTimes();
+</script></html>

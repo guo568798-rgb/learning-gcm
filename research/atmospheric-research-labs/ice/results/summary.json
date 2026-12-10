@@ -1,0 +1,86 @@
+{
+  "parameters": {
+    "n": 90,
+    "A": 210.0,
+    "B": 2.0,
+    "D": 0.6,
+    "C": 4.0,
+    "alpha_o": 0.3,
+    "alpha_i": 0.62,
+    "Tf": -10.0,
+    "width": 2.0,
+    "s2": -0.48
+  },
+  "major_freeze_wm2": 1293.23560928808,
+  "major_melt_wm2": 1760.3016902435602,
+  "quasi_static_span_wm2": 467.0660809554802,
+  "full_fold_sequence": [
+    {
+      "kind": "max",
+      "mean_T_c": -20.731800603707356,
+      "solar_wm2": 1760.3016902435602,
+      "ice_proxy": 0.992418628794668,
+      "largest_rate_per_year": -1.961731005523385e-06,
+      "local_residual_max_wm2": 1.0880505385557626e-09,
+      "arc_bracket": 1.3512528319464195e-05
+    },
+    {
+      "kind": "min",
+      "mean_T_c": -7.439519157080252,
+      "solar_wm2": 1293.23560928808,
+      "ice_proxy": 0.3932177891836045,
+      "largest_rate_per_year": -5.015370325050051e-08,
+      "local_residual_max_wm2": 1.4933903003111482e-09,
+      "arc_bracket": 1.526250405298381e-05
+    },
+    {
+      "kind": "max",
+      "mean_T_c": 10.07726685173124,
+      "solar_wm2": 1332.4004190562819,
+      "ice_proxy": 0.05039105864554903,
+      "largest_rate_per_year": 5.691601345080323e-07,
+      "local_residual_max_wm2": 2.9619400265801232e-09,
+      "arc_bracket": 1.540645029166508e-05
+    },
+    {
+      "kind": "min",
+      "mean_T_c": 10.912366171513508,
+      "solar_wm2": 1329.2570459875528,
+      "ice_proxy": 0.013711920453541844,
+      "largest_rate_per_year": 2.5893793670228745e-06,
+      "local_residual_max_wm2": 1.7508341443317477e-09,
+      "arc_bracket": 1.0332018071509387e-05
+    }
+  ],
+  "stable_states_at_1331": [
+    {
+      "mean_T_c": -41.77749999994849,
+      "stable": true,
+      "rate_per_year": -0.4999999999745837
+    },
+    {
+      "mean_T_c": -17.400705393976523,
+      "stable": false,
+      "rate_per_year": 0.35092522825643857
+    },
+    {
+      "mean_T_c": 9.119755166671187,
+      "stable": true,
+      "rate_per_year": -0.0658656166205995
+    },
+    {
+      "mean_T_c": 10.627721707631228,
+      "stable": false,
+      "rate_per_year": 0.10914562450569863
+    },
+    {
+      "mean_T_c": 11.253847960277627,
+      "stable": true,
+      "rate_per_year": -0.284405614959558
+    }
+  ],
+  "maximum_local_residual_wm2": 4.981984602636658e-09,
+  "maximum_abs_global_residual_wm2": 8.480940986525335e-10,
+  "python": "3.14.6",
+  "numpy": "2.5.4"
+}

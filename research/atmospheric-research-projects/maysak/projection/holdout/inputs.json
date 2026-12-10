@@ -1,0 +1,17 @@
+[
+  {
+    "case": "winter2020",
+    "start_utc": "2020-01-15T00",
+    "input_sha256": "52c1475d65e423f74d98b77fd60193baa68a93859f729f0d26b4698285ca7c78"
+  },
+  {
+    "case": "summer2020",
+    "start_utc": "2020-07-15T00",
+    "input_sha256": "3c0a77876865fe86c0757d3ee63de18479e50e00955e9a5832a8f5e628c7b730"
+  },
+  {
+    "case": "typhoon2020",
+    "start_utc": "2020-09-01T00",
+    "input_sha256": "456e30f47f31c52c5e03a432111298a72a135546e1361e48f977677c9d3f2397"
+  }
+]

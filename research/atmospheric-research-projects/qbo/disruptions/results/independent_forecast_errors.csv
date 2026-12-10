@@ -1,0 +1,9 @@
+subset,model,months,rmse_ms
+2016,lower_ar,6,17.580465445310256
+2016,lower_plus_upper,6,19.146182138610595
+2019/20,lower_ar,6,12.453647104784066
+2019/20,lower_plus_upper,6,15.921691584171466
+both_windows,lower_ar,12,15.234272077855318
+both_windows,lower_plus_upper,12,17.607903813150617
+outside,lower_ar,120,9.148891580263383
+outside,lower_plus_upper,120,7.709945074049754

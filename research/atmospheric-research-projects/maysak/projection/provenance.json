@@ -1,0 +1,11 @@
+{
+  "input_sha256": "456e30f47f31c52c5e03a432111298a72a135546e1361e48f977677c9d3f2397",
+  "output_sha256": "531f03a0d6404610dbaa3f91c8b51572e33fa6ee63175f5085b402eef56a890a",
+  "upstream": "0aaaaf819a9c436fee6375aa2f7ea05de9fac78c",
+  "units": {
+    "ps": "Pa",
+    "phi": "m2 s-2",
+    "latitude": "degN",
+    "longitude": "degE"
+  }
+}

@@ -1,0 +1,17 @@
+design,metric,q10,median,q90
+equator,c,11.3,16.0,23.0
+equator,tau,3.5,4.5,6.5
+equator,width,2000.0,2200.0,2600.0
+equator,blind_latent_rmse_mps,0.16375715368035568,0.5390361916349988,0.7816142683186369
+more_east_u,c,11.0,17.0,24.0
+more_east_u,tau,3.5,4.5,7.0
+more_east_u,width,2200.0,2200.0,2400.0
+more_east_u,blind_latent_rmse_mps,0.1437243273082499,0.6112015218211593,0.8267214228001702
+offequator_wind,c,15.0,17.0,18.0
+offequator_wind,tau,4.5,4.75,5.5
+offequator_wind,width,2200.0,2200.0,2400.0
+offequator_wind,blind_latent_rmse_mps,0.04996705011049472,0.13048580966150425,0.21463727810132938
+enriched,c,16.3,17.0,18.0
+enriched,tau,4.5,4.5,5.0
+enriched,width,2200.0,2200.0,2400.0
+enriched,blind_latent_rmse_mps,0.041469198623545714,0.059012536369792395,0.09479028283522935

@@ -1,0 +1,5 @@
+model,event,window_start,window_end,first_alert_start,lag_months,alert_months_in_window,max_score
+two_eof_shape,2016,2016-02,2016-07,2016-03,1,1,0.6476557822305911
+two_eof_shape,2019/20,2019-12,2020-05,2020-03,3,2,0.7729319224957764
+monthly_climatology,2016,2016-02,2016-07,,,0,1.1256311069649965
+monthly_climatology,2019/20,2019-12,2020-05,,,0,1.0502616253810353

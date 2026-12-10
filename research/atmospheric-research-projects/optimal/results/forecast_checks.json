@@ -1,0 +1,15 @@
+{
+  "T": 12,
+  "L": 5,
+  "m": 2,
+  "U": 15,
+  "hours": 6,
+  "dt_s": 180,
+  "seed_amplitude": 0.002,
+  "direction_step": 0.01,
+  "adjoint_gradient_prediction": 0.35085594163997497,
+  "nonlinear_cost_directional_derivative": 0.3508559416424528,
+  "relative_gradient_error": 7.062303821698598e-12,
+  "longitude_gridpoint_shift": 3,
+  "translated_full_nonlinear_state_relative_error": 5.319007389146419e-13
+}

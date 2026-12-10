@@ -1,0 +1,50 @@
+{
+  "eruption_month": "1991-06",
+  "pre_window": [
+    "1989-06",
+    "1991-05"
+  ],
+  "post_window": [
+    "1991-12",
+    "1992-11"
+  ],
+  "n_training_months": 463,
+  "raw_pre_mean_degC": 0.3970833333333334,
+  "raw_post_mean_degC": 0.23083333333333333,
+  "raw_contrast_degC": -0.16625000000000006,
+  "background_contrast_degC": 0.12509150999677177,
+  "nino_contribution_degC": 0.09808218880104322,
+  "nino_lagged_contrast_degC": 1.1629166666666664,
+  "residual_contrast_degC": -0.2913415099967717,
+  "background_trend_degC_per_decade": 0.13504660597864235,
+  "background_nino_slope": 0.08434154536814897,
+  "pre_aod_mean": 0.006025,
+  "post_aod_mean": 0.12607500000000002,
+  "aod_peak_month": "1992-02",
+  "aod_peak_lag": 8,
+  "aod_peak": 0.1494,
+  "residual_trough_center": "1992-09",
+  "residual_trough_center_lag": 15,
+  "residual_trough_window": [
+    "1992-07",
+    "1992-11"
+  ],
+  "residual_trough_minus_baseline_degC": -0.43532148677419247,
+  "separation_of_peak_and_trough_months": 7,
+  "placebo_count": 20,
+  "placebo_as_cool_or_cooler": 0,
+  "placebo_min": -0.09468680936489773,
+  "placebo_median": 0.03712597889158634,
+  "placebo_max": 0.1476883908073095,
+  "placebo_q10_q90": [
+    -0.07430764376260394,
+    0.11867472165560292
+  ],
+  "raw_input_sha256": {
+    "AOD.txt": "a9dfb8043aaa949d3f8118dc5e5654cadeed257dc69391a5c676166841a39245",
+    "GISTEMP.txt": "6532bc5ce9e5dc24199d437891e4e8c782857d2db983daabac380079f6de23c8",
+    "NINO34.txt": "4c1d8c0b86c1f0d867b40abaa6f93f6a7d993ac641ca32b76c5e60c3348d0221",
+    "RSS_TLS.txt": "098c8005f42f2b8cb704cfdfe587ec3b5d94366c7eb903c2b64e980c1bc63614",
+    "RSS_TLT.txt": "928d98710be073ce473e61a661fb967fcb999ba88b725e2a1486912b6f92c74a"
+  }
+}

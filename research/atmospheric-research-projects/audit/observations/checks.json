@@ -1,0 +1,89 @@
+{
+  "volcano": {
+    "months": 744,
+    "fit_months": 463,
+    "baseline_months": 24,
+    "post_months": 12,
+    "raw_post_minus_pre": -0.16625000000000006,
+    "residual_post_minus_pre": -0.2913415099967673,
+    "peak_aod": 0.1494,
+    "peak_months_after_eruption": 8,
+    "residual_five_month_low_center_lag": 15,
+    "quiet_junes": 20,
+    "rss_tropical_raw": {
+      "RSS_TLT": -0.029999999999999985,
+      "RSS_TLS": 0.6870416666666667
+    }
+  },
+  "qbo": {
+    "months": 600,
+    "levels": 7,
+    "segment_id_counts": {
+      "48694": 161,
+      "48698": 439
+    },
+    "lead_months": {
+      "3": {
+        "origins": 312,
+        "persistence": 11.910617973590643,
+        "lower_only": 9.046651265914399,
+        "plus_upper": 7.688924610070844,
+        "improvement": 1.357726655843555,
+        "independent_28month_block_95pct_ms": [
+          0.5320893452587118,
+          2.2522923887688
+        ]
+      },
+      "6": {
+        "origins": 312,
+        "persistence": 17.223215921153248,
+        "lower_only": 10.789022372771393,
+        "plus_upper": 9.721940935709316,
+        "improvement": 1.0670814370620771,
+        "independent_28month_block_95pct_ms": [
+          0.3914254448938365,
+          1.7749543852586578
+        ]
+      }
+    },
+    "complete_cycle_blocks": 9,
+    "complete_cycle_months": 270,
+    "west_periods_30hpa": 19,
+    "west_median_months": 28.0,
+    "phase_lag_30_to_50": {
+      "1": {
+        "n": 20,
+        "mean_months": 3.15
+      },
+      "-1": {
+        "n": 21,
+        "mean_months": 7.666666666666667
+      }
+    },
+    "paired_phase_cycles": 19,
+    "paired_easterly_extra_months": 4.7368421052631575,
+    "paired_cycles_where_easterly_slower": 15,
+    "paired_equal": 3,
+    "independently_resampled_95pct_extra_months": [
+      3.0526315789473686,
+      6.421052631578948
+    ]
+  },
+  "subseasonal": {
+    "input_days": 2668,
+    "eligible_weeks": 290,
+    "test_weeks": 140,
+    "test_nights": 980,
+    "events": 503,
+    "wins": 4,
+    "Brier_local": 0.22089941931952123,
+    "Brier_plus_MJO": 0.2266600484365687,
+    "BSS": -0.02607806364902654,
+    "independently_resampled_95pct_BSS": [
+      -0.0519539105799014,
+      -0.004978475816828284
+    ],
+    "seed": 34289,
+    "bootstrap_draws": 50000
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "parameter_units": "SI except fields explicitly labeled days, per_day, km",
+  "F_per_m2": 1.020408163265306e-12,
+  "Ld_km": 700.0,
+  "beta": 1.6e-11,
+  "Ubar": 15.0,
+  "baseline_deltaU": 24.0,
+  "subcritical_deltaU": 12.0,
+  "critical_deltaU": 15.68,
+  "baseline_unstable_wavelength_band_km_at_l0": [
+    4542.951685211972,
+    7450.154654800231
+  ],
+  "baseline_peak": {
+    "wavelength_km": 5719.923681703045,
+    "sigma_per_day": 0.4204919015880028,
+    "efold_days": 2.3781670853195127,
+    "phase_speed_m_per_s": 5.906579619733471,
+    "box_best_zonal_mode_Lx24000km": 4
+  },
+  "beta_zero_peak": {
+    "analytic_wavelength_km": 6833.854863012495,
+    "numeric_wavelength_km": 6833.854868455817,
+    "analytic_sigma_per_day": 0.6135094592406072,
+    "numeric_sigma_per_day": 0.6135094592406071
+  },
+  "subcritical_lambda_range_km": [
+    1800.0,
+    18000.0
+  ],
+  "subcritical_day_3_optimization": {
+    "wavelength_km": 5400.52915114938,
+    "energy_gain": 4.284063870919146
+  },
+  "subcritical_individual_leads": {
+    "1": {
+      "wavelength_km": 7945.934227324435,
+      "energy_gain": 1.823634657373916
+    },
+    "3": {
+      "wavelength_km": 5400.52915114938,
+      "energy_gain": 4.284063870919146
+    },
+    "5": {
+      "wavelength_km": 5082.360084320946,
+      "energy_gain": 7.254812978443053
+    }
+  },
+  "subcritical_box_m1_to_m13_day3_best_mode": 4,
+  "subcritical_box_day3_energy_gain": 4.147854980489731,
+  "optimal_initial_upper_to_lower_psi_magnitude": 0.3650336684165786,
+  "optimal_initial_upper_minus_lower_phase_degrees": 67.30319551401334,
+  "optimal_initial_upper_peak_eastward_displacement_from_lower_km": -1009.6468592748199,
+  "same_3day_wave_random_isotropic_mean_gain": 2.2587435473928297,
+  "same_3day_wave_first_exact_return_days": 13.526954155777046,
+  "same_3day_optimal_perturbation_at_return_gain": 1.0000000000000009,
+  "same_3day_wave_RK4_rechecked_gain": 4.284063870912149,
+  "same_3day_wave_RK4_final_norm_disagreement": 3.234679196577379e-12
+}

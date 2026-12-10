@@ -1,0 +1,16 @@
+{
+  "storm_count": 22,
+  "issues": 543,
+  "analysis": 531,
+  "forecasts": 1438,
+  "appendix3_totals": {
+    "checked_counts": 264,
+    "checked_means": 199,
+    "max_mean_discrepancy_km": 0.833
+  },
+  "table4_1": {
+    "checked_counts": 115,
+    "checked_means": 86,
+    "max_mean_discrepancy_km": 0.833
+  }
+}

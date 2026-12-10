@@ -1,0 +1,15 @@
+station,ours_method,metric,calculated,published,difference
+Norman,surface_virtual,CAPE_Jkg,3311.85853,3297.18,14.67853
+Norman,surface_virtual,CIN_Jkg,-128.1773,-128.3,0.1227
+Norman,surface,LCL_hpa,949.07814,949.0,0.07814
+Norman,surface_T_crossing,LFC_hpa,736.01344,735.84,0.17344
+Norman,surface_T_crossing,EL_hpa,194.72222,194.83,-0.10778
+Nanjing,bottom_500m_dpweighted_T,CAPE_Jkg,2358.75941,2260.31,98.44941
+Nanjing,bottom_500m_dpweighted_T,CIN_Jkg,-10.06222,-9.94,-0.12222
+Nanjing,bottom_500m_dpweighted_T,LFC_hpa,872.68128,872.21,0.47128
+Nanjing,bottom_500m_dpweighted_T,EL_hpa,124.72141,124.35,0.37141
+Nanjing,bottom_500m_dpweighted_virtual,CAPE_Jkg,2643.53171,2537.56,105.97171
+Nanjing,bottom_500m_dpweighted_virtual,CIN_Jkg,-3.85838,-3.89,0.03162
+Nanjing,bottom_500m_dpweighted_virtual,LFC_hpa,884.68985,884.74,-0.05015
+Nanjing,bottom_500m_dpweighted_virtual,EL_hpa,124.69907,123.28,1.41907
+Nanjing,bottom_500m_dpweighted,LCL_hpa,895.43086,895.46,-0.02914

@@ -1,0 +1,10 @@
+{
+  "reproduced_old_rows": 1007,
+  "old_methods": 5,
+  "max_abs_error_difference_km": 0.0,
+  "training_label_cutoff_exclusive_utc": "2020-01-01T00:00Z",
+  "new_leads_h": [
+    96,
+    120
+  ]
+}

@@ -1,0 +1,7 @@
+run,feature,first_missing_hour,n_candidates_in_domain,nearest_to_last_fix_km,allowed_radius_km
+P0W0,pressure,0,1,2864.5657828501535,900
+P1W0,pressure,12,0,,860
+P0W1,pressure,0,1,2864.5657828501535,900
+P0W1,vorticity,42,0,,860
+P1W1,pressure,12,0,,860
+P1W1,vorticity,42,0,,860

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="890" height="480" viewBox="0 0 890 480" role="img" aria-labelledby="title desc"><title id="title">南京暖夜和十四日前的 MJO</title><desc id="desc">左图显示十四个夏季的 Brier 改善，右图显示目标周逐夜概率的可靠性。四个夏季改善，十个变差。</desc><rect width="890" height="480" fill="#f8f8f2"/><g fill="#273f41" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="30.0" y="38.0" font-size="24" text-anchor="start" font-weight="700">在两周前加入 MJO，南京暖夜概率预报有改善吗？</text>
+<text x="30.0" y="65.0" font-size="14" text-anchor="start" font-weight="400">1994–2007 年逐夏验证 · 目标周 7 夜共用一个概率 · 14 个完整日历日不使用任何观测</text>
+<text x="30.0" y="111.0" font-size="16" text-anchor="start" font-weight="700">A  每年加入 MJO 的 Brier 分数改善</text>
+<text x="475.0" y="111.0" font-size="16" text-anchor="start" font-weight="700">B  预报概率与实际暖夜频率</text>
+<line x1="53.0" y1="334.7" x2="425.0" y2="334.7" stroke="#dde5dc" stroke-width="1"/>
+<text x="47.0" y="338.7" font-size="11" text-anchor="end" font-weight="400">-0.03</text>
+<line x1="53.0" y1="288.0" x2="425.0" y2="288.0" stroke="#dde5dc" stroke-width="1"/>
+<text x="47.0" y="292.0" font-size="11" text-anchor="end" font-weight="400">-0.02</text>
+<line x1="53.0" y1="241.3" x2="425.0" y2="241.3" stroke="#dde5dc" stroke-width="1"/>
+<text x="47.0" y="245.3" font-size="11" text-anchor="end" font-weight="400">-0.01</text>
+<line x1="53.0" y1="194.7" x2="425.0" y2="194.7" stroke="#879d94" stroke-width="1"/>
+<text x="47.0" y="198.7" font-size="11" text-anchor="end" font-weight="400">0.00</text>
+<line x1="53.0" y1="148.0" x2="425.0" y2="148.0" stroke="#dde5dc" stroke-width="1"/>
+<text x="47.0" y="152.0" font-size="11" text-anchor="end" font-weight="400">0.01</text>
+<rect x="64.0" y="194.7" width="14" height="59.8" fill="#ac684d"><title>1994 年 -0.01281</title></rect>
+<rect x="90.0" y="194.7" width="14" height="1.8" fill="#ac684d"><title>1995 年 -0.00039</title></rect>
+<rect x="116.0" y="194.7" width="14" height="146.5" fill="#ac684d"><title>1996 年 -0.03139</title></rect>
+<rect x="142.0" y="194.7" width="14" height="0.8" fill="#ac684d"><title>1997 年 -0.00018</title></rect>
+<rect x="168.0" y="194.7" width="14" height="53.0" fill="#ac684d"><title>1998 年 -0.01136</title></rect>
+<rect x="194.0" y="194.7" width="14" height="110.7" fill="#ac684d"><title>1999 年 -0.02372</title></rect>
+<rect x="220.0" y="194.7" width="14" height="1.9" fill="#ac684d"><title>2000 年 -0.00041</title></rect>
+<rect x="246.0" y="194.7" width="14" height="11.9" fill="#ac684d"><title>2001 年 -0.00254</title></rect>
+<rect x="272.0" y="168.3" width="14" height="26.4" fill="#3b8773"><title>2002 年 +0.00566</title></rect>
+<rect x="298.0" y="194.7" width="14" height="44.3" fill="#ac684d"><title>2003 年 -0.00950</title></rect>
+<rect x="324.0" y="174.4" width="14" height="20.2" fill="#3b8773"><title>2004 年 +0.00434</title></rect>
+<rect x="350.0" y="181.0" width="14" height="13.7" fill="#3b8773"><title>2005 年 +0.00293</title></rect>
+<rect x="376.0" y="194.7" width="14" height="19.3" fill="#ac684d"><title>2006 年 -0.00413</title></rect>
+<rect x="402.0" y="181.4" width="14" height="13.3" fill="#3b8773"><title>2007 年 +0.00285</title></rect>
+<text x="71.0" y="379.0" font-size="11" text-anchor="middle" font-weight="400">1994</text>
+<text x="175.0" y="379.0" font-size="11" text-anchor="middle" font-weight="400">1998</text>
+<text x="279.0" y="379.0" font-size="11" text-anchor="middle" font-weight="400">2002</text>
+<text x="409.0" y="379.0" font-size="11" text-anchor="middle" font-weight="400">2007</text>
+<text x="32.0" y="410.0" font-size="12" text-anchor="start" font-weight="400">正值代表加入 MJO 后更准。14 个夏季中仅 4 个改善。</text>
+<line x1="550.0" y1="354.0" x2="550.0" y2="156.0" stroke="#d4ddd7" stroke-width="1"/>
+<line x1="550.0" y1="354.0" x2="748.0" y2="354.0" stroke="#d4ddd7" stroke-width="1"/>
+<text x="550.0" y="372.0" font-size="10" text-anchor="middle" font-weight="400">0.0</text>
+<text x="543.0" y="357.0" font-size="10" text-anchor="end" font-weight="400">0.0</text>
+<line x1="589.6" y1="354.0" x2="589.6" y2="156.0" stroke="#d4ddd7" stroke-width="1"/>
+<line x1="550.0" y1="314.4" x2="748.0" y2="314.4" stroke="#d4ddd7" stroke-width="1"/>
+<text x="589.6" y="372.0" font-size="10" text-anchor="middle" font-weight="400">0.2</text>
+<text x="543.0" y="317.4" font-size="10" text-anchor="end" font-weight="400">0.2</text>
+<line x1="629.2" y1="354.0" x2="629.2" y2="156.0" stroke="#d4ddd7" stroke-width="1"/>
+<line x1="550.0" y1="274.8" x2="748.0" y2="274.8" stroke="#d4ddd7" stroke-width="1"/>
+<text x="629.2" y="372.0" font-size="10" text-anchor="middle" font-weight="400">0.4</text>
+<text x="543.0" y="277.8" font-size="10" text-anchor="end" font-weight="400">0.4</text>
+<line x1="668.8" y1="354.0" x2="668.8" y2="156.0" stroke="#d4ddd7" stroke-width="1"/>
+<line x1="550.0" y1="235.2" x2="748.0" y2="235.2" stroke="#d4ddd7" stroke-width="1"/>
+<text x="668.8" y="372.0" font-size="10" text-anchor="middle" font-weight="400">0.6</text>
+<text x="543.0" y="238.2" font-size="10" text-anchor="end" font-weight="400">0.6</text>
+<line x1="708.4" y1="354.0" x2="708.4" y2="156.0" stroke="#d4ddd7" stroke-width="1"/>
+<line x1="550.0" y1="195.6" x2="748.0" y2="195.6" stroke="#d4ddd7" stroke-width="1"/>
+<text x="708.4" y="372.0" font-size="10" text-anchor="middle" font-weight="400">0.8</text>
+<text x="543.0" y="198.6" font-size="10" text-anchor="end" font-weight="400">0.8</text>
+<line x1="748.0" y1="354.0" x2="748.0" y2="156.0" stroke="#d4ddd7" stroke-width="1"/>
+<line x1="550.0" y1="156.0" x2="748.0" y2="156.0" stroke="#d4ddd7" stroke-width="1"/>
+<text x="748.0" y="372.0" font-size="10" text-anchor="middle" font-weight="400">1.0</text>
+<text x="543.0" y="159.0" font-size="10" text-anchor="end" font-weight="400">1.0</text>
+<line x1="550.0" y1="354.0" x2="748.0" y2="156.0" stroke="#9da69c" stroke-width="1.3"/>
+<polyline points="580.4,313.1 608.3,269.1 650.3,258.5 684.5,217.9" fill="none" stroke="#35587d" stroke-width="2"/>
+<circle cx="580.4" cy="313.1" r="4" fill="#35587d"><title>126 夜，平均预报 0.154，实测 0.206</title></circle>
+<circle cx="608.3" cy="269.1" r="4" fill="#35587d"><title>203 夜，平均预报 0.294，实测 0.429</title></circle>
+<circle cx="650.3" cy="258.5" r="4" fill="#35587d"><title>280 夜，平均预报 0.507，实测 0.482</title></circle>
+<circle cx="684.5" cy="217.9" r="4" fill="#35587d"><title>371 夜，平均预报 0.679，实测 0.687</title></circle>
+<polyline points="581.5,307.5 606.2,284.9 648.0,251.1 687.2,214.3" fill="none" stroke="#b25e37" stroke-width="2"/>
+<rect x="578.0" y="304.0" width="7" height="7" fill="#b25e37"><title>98 夜，平均预报 0.159，实测 0.235</title></rect>
+<rect x="602.7" y="281.4" width="7" height="7" fill="#b25e37"><title>238 夜，平均预报 0.284，实测 0.349</title></rect>
+<rect x="644.5" y="247.6" width="7" height="7" fill="#b25e37"><title>308 夜，平均预报 0.495，实测 0.519</title></rect>
+<rect x="683.7" y="210.8" width="7" height="7" fill="#b25e37"><title>336 夜，平均预报 0.693，实测 0.705</title></rect>
+<text x="646.0" y="394.0" font-size="12" text-anchor="middle" font-weight="400">平均预报概率</text>
+<text x="498.0" y="141.0" font-size="11" text-anchor="start" font-weight="400">实测频率</text>
+<text x="763.0" y="231.0" font-size="11" text-anchor="start" font-weight="400">●  当地对照</text>
+<text x="763.0" y="252.0" font-size="11" text-anchor="start" font-weight="400">■  加入 MJO</text>
+<text x="475.0" y="418.0" font-size="12" text-anchor="start" font-weight="400">每点为一个非空概率分组；0.8–1.0 区间没有样本。</text>
+<line x1="30.0" y1="437.0" x2="858.0" y2="437.0" stroke="#d4ddd7" stroke-width="1"/>
+<text x="30.0" y="463.0" font-size="12" text-anchor="start" font-weight="400">对照含目标周日序、年份和相同截止日的当地近期暖夜比例。数据来自 GHCN-Daily 和澳大利亚气象局。</text>
+</g></svg>

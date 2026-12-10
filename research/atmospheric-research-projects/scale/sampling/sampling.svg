@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="936" height="617" viewBox="0 0 936 617" role="img"><title>理想低压在不同格距和压力梯度下的检出率</title>
+<desc>四幅热图，横轴为格距，纵轴为涡旋半宽，注释是随机相位中通过一百帕邻格门槛的百分比。</desc>
+<rect width="936" height="617" fill="#fbfaf6"/>
+<g font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">
+<text x="36" y="43" font-size="25" text-anchor="start" fill="#223638" font-weight="bold">同一个低压，几成格点相位能通过 1 hPa 检测门槛？</text>
+<text x="36" y="73" font-size="15" text-anchor="start" fill="#223638" font-weight="normal">格中数字为检出率。行给出压差减半的半径，列给出假设格距；颜色越深，检出率越高。</text>
+<text x="42" y="109" font-size="17" text-anchor="start" fill="#223638" font-weight="bold">A  ·  无背景梯度，点采样</text>
+<text x="174" y="143" font-size="13" text-anchor="middle" fill="#223638" font-weight="normal">0.5°</text>
+<text x="262" y="143" font-size="13" text-anchor="middle" fill="#223638" font-weight="normal">2.5°</text>
+<text x="350" y="143" font-size="13" text-anchor="middle" fill="#223638" font-weight="normal">5.625°</text>
+<text x="118" y="177" font-size="13" text-anchor="end" fill="#223638" font-weight="normal">60 km</text>
+<rect x="130" y="152" width="86" height="36" fill="rgb(39,109,120)"/>
+<text x="173" y="176" font-size="15" text-anchor="middle" fill="#fff" font-weight="bold">89.5%</text>
+<rect x="218" y="152" width="86" height="36" fill="rgb(60,124,132)"/>
+<text x="261" y="176" font-size="15" text-anchor="middle" fill="#fff" font-weight="bold">79.7%</text>
+<rect x="306" y="152" width="86" height="36" fill="rgb(198,214,209)"/>
+<text x="349" y="176" font-size="15" text-anchor="middle" fill="#173638" font-weight="bold">18.5%</text>
+<text x="118" y="215" font-size="13" text-anchor="end" fill="#223638" font-weight="normal">150 km</text>
+<rect x="130" y="190" width="86" height="36" fill="rgb(123,165,167)"/>
+<text x="173" y="214" font-size="15" text-anchor="middle" fill="#173638" font-weight="bold">51.9%</text>
+<rect x="218" y="190" width="86" height="36" fill="rgb(25,101,113)"/>
+<text x="261" y="214" font-size="15" text-anchor="middle" fill="#fff" font-weight="bold">95.4%</text>
+<rect x="306" y="190" width="86" height="36" fill="rgb(45,114,124)"/>
+<text x="349" y="214" font-size="15" text-anchor="middle" fill="#fff" font-weight="bold">86.5%</text>
+<text x="118" y="253" font-size="13" text-anchor="end" fill="#223638" font-weight="normal">300 km</text>
+<rect x="130" y="228" width="86" height="36" fill="rgb(239,241,232)"/>
+<text x="173" y="252" font-size="15" text-anchor="middle" fill="#173638" font-weight="bold">0.0%</text>
+<rect x="218" y="228" width="86" height="36" fill="rgb(39,109,120)"/>
+<text x="261" y="252" font-size="15" text-anchor="middle" fill="#fff" font-weight="bold">89.5%</text>
+<rect x="306" y="228" width="86" height="36" fill="rgb(25,100,112)"/>
+<text x="349" y="252" font-size="15" text-anchor="middle" fill="#fff" font-weight="bold">95.6%</text>
+<text x="494" y="109" font-size="17" text-anchor="start" fill="#223638" font-weight="bold">B  ·  无背景梯度，格平均</text>
+<text x="626" y="143" font-size="13" text-anchor="middle" fill="#223638" font-weight="normal">0.5°</text>
+<text x="714" y="143" font-size="13" text-anchor="middle" fill="#223638" font-weight="normal">2.5°</text>
+<text x="802" y="143" font-size="13" text-anchor="middle" fill="#223638" font-weight="normal">5.625°</text>
+<text x="570" y="177" font-size="13" text-anchor="end" fill="#223638" font-weight="normal">60 km</text>
+<rect x="582" y="152" width="86" height="36" fill="rgb(42,112,122)"/>
+<text x="625" y="176" font-size="15" text-anchor="middle" fill="#fff" font-weight="bold">87.9%</text>
+<rect x="670" y="152" width="86" height="36" fill="rgb(40,110,121)"/>
+<text x="713" y="176" font-size="15" text-anchor="middle" fill="#fff" font-weight="bold">89.0%</text>
+<rect x="758" y="152" width="86" height="36" fill="rgb(62,125,133)"/>
+<text x="801" y="176" font-size="15" text-anchor="middle" fill="#fff" font-weight="bold">79.1%</text>
+<text x="570" y="215" font-size="13" text-anchor="end" fill="#223638" font-weight="normal">150 km</text>
+<rect x="582" y="190" width="86" height="36" fill="rgb(126,167,169)"/>
+<text x="625" y="214" font-size="15" text-anchor="middle" fill="#173638" font-weight="bold">50.6%</text>
+<rect x="670" y="190" width="86" height="36" fill="rgb(31,104,116)"/>
+<text x="713" y="214" font-size="15" text-anchor="middle" fill="#fff" font-weight="bold">93.0%</text>
+<rect x="758" y="190" width="86" height="36" fill="rgb(38,109,120)"/>
+<text x="801" y="214" font-size="15" text-anchor="middle" fill="#fff" font-weight="bold">89.8%</text>
+<text x="570" y="253" font-size="13" text-anchor="end" fill="#223638" font-weight="normal">300 km</text>
+<rect x="582" y="228" width="86" height="36" fill="rgb(239,241,232)"/>
+<text x="625" y="252" font-size="15" text-anchor="middle" fill="#173638" font-weight="bold">0.0%</text>
+<rect x="670" y="228" width="86" height="36" fill="rgb(42,112,122)"/>
+<text x="713" y="252" font-size="15" text-anchor="middle" fill="#fff" font-weight="bold">87.9%</text>
+<rect x="758" y="228" width="86" height="36" fill="rgb(31,104,116)"/>
+<text x="801" y="252" font-size="15" text-anchor="middle" fill="#fff" font-weight="bold">93.0%</text>
+<text x="42" y="322" font-size="17" text-anchor="start" fill="#223638" font-weight="bold">C  ·  背景压力向东增加，点采样</text>
+<text x="174" y="356" font-size="13" text-anchor="middle" fill="#223638" font-weight="normal">0.5°</text>
+<text x="262" y="356" font-size="13" text-anchor="middle" fill="#223638" font-weight="normal">2.5°</text>
+<text x="350" y="356" font-size="13" text-anchor="middle" fill="#223638" font-weight="normal">5.625°</text>
+<text x="118" y="390" font-size="13" text-anchor="end" fill="#223638" font-weight="normal">60 km</text>
+<rect x="130" y="365" width="86" height="36" fill="rgb(39,109,120)"/>
+<text x="173" y="389" font-size="15" text-anchor="middle" fill="#fff" font-weight="bold">89.5%</text>
+<rect x="218" y="365" width="86" height="36" fill="rgb(85,140,146)"/>
+<text x="261" y="389" font-size="15" text-anchor="middle" fill="#fff" font-weight="bold">68.8%</text>
+<rect x="306" y="365" width="86" height="36" fill="rgb(213,224,218)"/>
+<text x="349" y="389" font-size="15" text-anchor="middle" fill="#173638" font-weight="bold">11.5%</text>
+<text x="118" y="428" font-size="13" text-anchor="end" fill="#223638" font-weight="normal">150 km</text>
+<rect x="130" y="403" width="86" height="36" fill="rgb(124,165,168)"/>
+<text x="173" y="427" font-size="15" text-anchor="middle" fill="#173638" font-weight="bold">51.5%</text>
+<rect x="218" y="403" width="86" height="36" fill="rgb(25,101,113)"/>
+<text x="261" y="427" font-size="15" text-anchor="middle" fill="#fff" font-weight="bold">95.5%</text>
+<rect x="306" y="403" width="86" height="36" fill="rgb(86,141,147)"/>
+<text x="349" y="427" font-size="15" text-anchor="middle" fill="#fff" font-weight="bold">68.2%</text>
+<text x="118" y="466" font-size="13" text-anchor="end" fill="#223638" font-weight="normal">300 km</text>
+<rect x="130" y="441" width="86" height="36" fill="rgb(239,241,232)"/>
+<text x="173" y="465" font-size="15" text-anchor="middle" fill="#173638" font-weight="bold">0.0%</text>
+<rect x="218" y="441" width="86" height="36" fill="rgb(38,109,120)"/>
+<text x="261" y="465" font-size="15" text-anchor="middle" fill="#fff" font-weight="bold">89.9%</text>
+<rect x="306" y="441" width="86" height="36" fill="rgb(25,100,112)"/>
+<text x="349" y="465" font-size="15" text-anchor="middle" fill="#fff" font-weight="bold">95.7%</text>
+<text x="494" y="322" font-size="17" text-anchor="start" fill="#223638" font-weight="bold">D  ·  背景压力向东增加，格平均</text>
+<text x="626" y="356" font-size="13" text-anchor="middle" fill="#223638" font-weight="normal">0.5°</text>
+<text x="714" y="356" font-size="13" text-anchor="middle" fill="#223638" font-weight="normal">2.5°</text>
+<text x="802" y="356" font-size="13" text-anchor="middle" fill="#223638" font-weight="normal">5.625°</text>
+<text x="570" y="390" font-size="13" text-anchor="end" fill="#223638" font-weight="normal">60 km</text>
+<rect x="582" y="365" width="86" height="36" fill="rgb(43,112,122)"/>
+<text x="625" y="389" font-size="15" text-anchor="middle" fill="#fff" font-weight="bold">87.7%</text>
+<rect x="670" y="365" width="86" height="36" fill="rgb(39,110,121)"/>
+<text x="713" y="389" font-size="15" text-anchor="middle" fill="#fff" font-weight="bold">89.2%</text>
+<rect x="758" y="365" width="86" height="36" fill="rgb(239,241,232)"/>
+<text x="801" y="389" font-size="15" text-anchor="middle" fill="#173638" font-weight="bold">0.0%</text>
+<text x="570" y="428" font-size="13" text-anchor="end" fill="#223638" font-weight="normal">150 km</text>
+<rect x="582" y="403" width="86" height="36" fill="rgb(126,167,169)"/>
+<text x="625" y="427" font-size="15" text-anchor="middle" fill="#173638" font-weight="bold">50.3%</text>
+<rect x="670" y="403" width="86" height="36" fill="rgb(31,104,116)"/>
+<text x="713" y="427" font-size="15" text-anchor="middle" fill="#fff" font-weight="bold">93.0%</text>
+<rect x="758" y="403" width="86" height="36" fill="rgb(41,111,122)"/>
+<text x="801" y="427" font-size="15" text-anchor="middle" fill="#fff" font-weight="bold">88.4%</text>
+<text x="570" y="466" font-size="13" text-anchor="end" fill="#223638" font-weight="normal">300 km</text>
+<rect x="582" y="441" width="86" height="36" fill="rgb(239,241,232)"/>
+<text x="625" y="465" font-size="15" text-anchor="middle" fill="#173638" font-weight="bold">0.0%</text>
+<rect x="670" y="441" width="86" height="36" fill="rgb(42,112,122)"/>
+<text x="713" y="465" font-size="15" text-anchor="middle" fill="#fff" font-weight="bold">88.0%</text>
+<rect x="758" y="441" width="86" height="36" fill="rgb(30,104,116)"/>
+<text x="801" y="465" font-size="15" text-anchor="middle" fill="#fff" font-weight="bold">93.2%</text>
+<text x="36" y="544" font-size="14" text-anchor="start" fill="#223638" font-weight="normal">背景梯度为每 100 km 上升 0.6 hPa。中心压差 45 hPa。无背景时的“真中心”为解析低压核中心。</text>
+<text x="36" y="572" font-size="14" text-anchor="start" fill="#223638" font-weight="normal">在格点贴近两个同深邻格的相位，严格八邻规则很容易失败。检出率与压力场是否存在是两件事。</text>
+<text x="36" y="601" font-size="12" text-anchor="start" fill="#536765" font-weight="normal">理想化试验  ·  结果不代表任何一次真实台风的实况或预报</text>
+</g></svg>

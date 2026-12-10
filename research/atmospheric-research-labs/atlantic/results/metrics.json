@@ -1,0 +1,174 @@
+[
+  {
+    "training_last": 1982,
+    "first": 1948,
+    "last": 2012,
+    "n_fit": 35,
+    "n_test": 30,
+    "exclusion_radius_km": 0,
+    "n_grid": 1225,
+    "train_eof1_fraction": 0.36270578157438865,
+    "train_eof2_fraction": 0.23057586000028288,
+    "scores": {
+      "south_only": {
+        "correlation": 0.7357385124253506,
+        "pc_rmse": 0.7307640049854346,
+        "spatial_skill": 0.26413873490576834
+      },
+      "north_only": {
+        "correlation": 0.8612389281998994,
+        "pc_rmse": 0.7087166031849348,
+        "spatial_skill": 0.2730262036323374
+      },
+      "fixed_difference": {
+        "correlation": 0.8534157580010129,
+        "pc_rmse": 0.5847387944463461,
+        "spatial_skill": 0.31793281281352515
+      },
+      "two_site_fit": {
+        "correlation": 0.8737386708134471,
+        "pc_rmse": 0.59159701425754,
+        "spatial_skill": 0.3156735977872608
+      }
+    },
+    "two_site_corr_ci_block3": [
+      0.7464053133302953,
+      0.9486284528433654
+    ],
+    "oracle_full_field_spatial_skill": 0.4136827870893681,
+    "climatology_pc_rmse": 1.2154197815050078,
+    "cpc_vs_fullpc_test_corr": 0.8462603283469596,
+    "cpc_vs_two_sites_test_corr": 0.9112149058739367,
+    "reference_pair_corr_median": 0.8162603653143569,
+    "fraction_reference_pairs_below_chosen": 0.5675
+  },
+  {
+    "training_last": 1982,
+    "first": 1948,
+    "last": 2012,
+    "n_fit": 35,
+    "n_test": 30,
+    "exclusion_radius_km": 750,
+    "n_grid": 1141,
+    "train_eof1_fraction": 0.35483225578511773,
+    "train_eof2_fraction": 0.24076608586269255,
+    "scores": {
+      "south_only": {
+        "correlation": 0.6825562625529495,
+        "pc_rmse": 0.7566807276924543,
+        "spatial_skill": 0.22387777542353848
+      },
+      "north_only": {
+        "correlation": 0.811721113509936,
+        "pc_rmse": 0.7580830995956415,
+        "spatial_skill": 0.22328510898498988
+      },
+      "fixed_difference": {
+        "correlation": 0.7980947670914609,
+        "pc_rmse": 0.6524121936921059,
+        "spatial_skill": 0.26486939785692765
+      },
+      "two_site_fit": {
+        "correlation": 0.820141180782469,
+        "pc_rmse": 0.6645444679301894,
+        "spatial_skill": 0.26041164579894327
+      }
+    },
+    "two_site_corr_ci_block3": [
+      0.637034422168903,
+      0.9273891619715655
+    ],
+    "oracle_full_field_spatial_skill": 0.3836228781085306,
+    "climatology_pc_rmse": 1.1726033917570613,
+    "cpc_vs_fullpc_test_corr": 0.8014915915652142,
+    "cpc_vs_two_sites_test_corr": 0.9099034393967601,
+    "reference_pair_corr_median": 0.7735024466893592,
+    "fraction_reference_pairs_below_chosen": 0.5475
+  },
+  {
+    "training_last": 1992,
+    "first": 1948,
+    "last": 2012,
+    "n_fit": 45,
+    "n_test": 20,
+    "exclusion_radius_km": 0,
+    "n_grid": 1225,
+    "train_eof1_fraction": 0.39936872249943955,
+    "train_eof2_fraction": 0.2069372229314286,
+    "scores": {
+      "south_only": {
+        "correlation": 0.8157477015103312,
+        "pc_rmse": 0.6485426686708674,
+        "spatial_skill": 0.22731089707233376
+      },
+      "north_only": {
+        "correlation": 0.8742938554611653,
+        "pc_rmse": 0.5449960639895405,
+        "spatial_skill": 0.27380728583056235
+      },
+      "fixed_difference": {
+        "correlation": 0.884229217317208,
+        "pc_rmse": 0.4918596633037247,
+        "spatial_skill": 0.2945352814290304
+      },
+      "two_site_fit": {
+        "correlation": 0.8933781398811248,
+        "pc_rmse": 0.462241111408976,
+        "spatial_skill": 0.3051670352862732
+      }
+    },
+    "two_site_corr_ci_block3": [
+      0.8097829629646836,
+      0.9642807678433348
+    ],
+    "oracle_full_field_spatial_skill": 0.3855536946657331,
+    "climatology_pc_rmse": 1.0123227870248648,
+    "cpc_vs_fullpc_test_corr": 0.8960968105303898,
+    "cpc_vs_two_sites_test_corr": 0.9469537908581492,
+    "reference_pair_corr_median": 0.8881565990265259,
+    "fraction_reference_pairs_below_chosen": 0.5125
+  },
+  {
+    "training_last": 1992,
+    "first": 1948,
+    "last": 2012,
+    "n_fit": 45,
+    "n_test": 20,
+    "exclusion_radius_km": 750,
+    "n_grid": 1141,
+    "train_eof1_fraction": 0.3893910394725224,
+    "train_eof2_fraction": 0.21680902286519665,
+    "scores": {
+      "south_only": {
+        "correlation": 0.7772472258753804,
+        "pc_rmse": 0.6595358081837577,
+        "spatial_skill": 0.18873559617013624
+      },
+      "north_only": {
+        "correlation": 0.8316463405767006,
+        "pc_rmse": 0.5826016566283866,
+        "spatial_skill": 0.22479584241539907
+      },
+      "fixed_difference": {
+        "correlation": 0.841879198586119,
+        "pc_rmse": 0.5383010841766402,
+        "spatial_skill": 0.24353357893049754
+      },
+      "two_site_fit": {
+        "correlation": 0.8500375925297827,
+        "pc_rmse": 0.5174051270138343,
+        "spatial_skill": 0.2518578306484661
+      }
+    },
+    "two_site_corr_ci_block3": [
+      0.7067571549716322,
+      0.9517815385417425
+    ],
+    "oracle_full_field_spatial_skill": 0.3528764233798476,
+    "climatology_pc_rmse": 0.9670332173868037,
+    "cpc_vs_fullpc_test_corr": 0.8632278875352658,
+    "cpc_vs_two_sites_test_corr": 0.94787668123829,
+    "reference_pair_corr_median": 0.8669570817190765,
+    "fraction_reference_pairs_below_chosen": 0.44
+  }
+]

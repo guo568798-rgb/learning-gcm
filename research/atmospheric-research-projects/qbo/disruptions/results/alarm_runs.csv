@@ -1,0 +1,13 @@
+model,alert_start,alert_end,duration,reference_at_alert_start,any_overlap
+two_eof_shape,2015-08,2015-08,1,outside,0
+two_eof_shape,2015-11,2015-12,2,outside,0
+two_eof_shape,2016-03,2016-03,1,2016,1
+two_eof_shape,2020-03,2020-04,2,2019/20,1
+two_eof_shape,2020-07,2020-08,2,outside,0
+two_eof_shape,2021-11,2021-12,2,outside,0
+two_eof_shape,2022-03,2022-03,1,outside,0
+two_eof_shape,2022-08,2022-08,1,outside,0
+monthly_climatology,2015-06,2015-08,3,outside,0
+monthly_climatology,2018-10,2018-11,2,outside,0
+monthly_climatology,2022-07,2022-09,3,outside,0
+monthly_climatology,2024-05,2024-07,3,outside,0

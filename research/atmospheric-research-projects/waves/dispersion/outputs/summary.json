@@ -1,0 +1,16 @@
+{
+  "primary": {
+    "case": "main",
+    "c_min": 16.25,
+    "c_max": 17.5,
+    "mean_held_east": 0.12599403962478606,
+    "mean_gain_fixed": -0.01012876702263491,
+    "mean_gain_west": 0.17548353277007317,
+    "n_better_fixed": 3
+  },
+  "chronological_gain_fixed": -0.04754272981852679,
+  "apparent_depth_min": 26.91768603465851,
+  "apparent_depth_max": 31.21814475025484,
+  "fixed_speed": 15.660459763365825,
+  "mean_permutation_gain": 0.10294446192738187
+}

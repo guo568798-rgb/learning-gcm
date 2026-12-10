@@ -1,0 +1,10 @@
+{
+  "same_origin_4_leads": 3525,
+  "all_four_covered_uniform": 0.47887,
+  "all_four_covered_conditional": 0.47149,
+  "total_cases": 19701,
+  "distinct_test_storms": 321,
+  "fallback_case_count": 428,
+  "bootstrap_repeats": 2500,
+  "bootstrap_unit": "whole storm, resampled within genesis season, fitted radii held fixed"
+}

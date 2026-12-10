@@ -1,0 +1,20 @@
+{
+  "data_hashes_sha256": {
+    "CHM00058238_summers.csv": "f41b8cb55367c5a0c6f5b0aa83b7e9a926fe6a63cc97e2dbc6181e3f1ba1b0df",
+    "CHM00058321_summers.csv": "f72d7c89522b05245395707dc656dbaed6b485d6b868ee776f3ab71b78918d9e",
+    "nino34.data": "ee8d1aaa881d24b79a1c2c43d34acc4e733e0ee2bb90a10f384ae98f7dd825ac"
+  },
+  "seed": 19562007,
+  "reps": 10000,
+  "comparison": "rmse(trend) - rmse(trend+DJF); positive favors DJF",
+  "inputs_earliest": "1955-12",
+  "main_first_fit_year": 1956,
+  "main_issue_date": "04-01",
+  "latest_month_per_forecast": "February",
+  "primary_common_test": [
+    1980,
+    2007
+  ],
+  "python": "3.14.6",
+  "numpy": "2.5.4"
+}

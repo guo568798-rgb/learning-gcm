@@ -1,0 +1,21 @@
+{
+  "provider": "NOAA Physical Sciences Laboratory",
+  "dataset": "Daily Mean Interpolated OLR",
+  "netcdf_url": "https://raw.githubusercontent.com/ajaramillomoreno/PyWKSpectra/4077f2123a27e4748849acf33d004ad67ddd0577/examples/data/noaa_olr_daily_2000_2004.nc",
+  "git_commit": "4077f2123a27e4748849acf33d004ad67ddd0577",
+  "upstream_git_blob_sha1": "25b1d666e0bdb764f8903af2bf1803e4dd507305",
+  "upstream_bytes": 5561269,
+  "upstream_sha256": "e2d12ae303f917615a412c5e7ff0f8cb36a0f6812e31733fc72a8b39a64f12b2",
+  "nc_time_units": "hours since 1800-01-01",
+  "units": "W/m²",
+  "canonical_olr_sha256": "6f7806cca203da17e30610ca299ed3d245b903a51b1b84ab6cb8dd18915adf0b",
+  "snapshot_encoding": "olr_wm2",
+  "days": 1827,
+  "spacing_degrees": 2.5,
+  "south": -15,
+  "north": 15,
+  "latitude_order": "ascending",
+  "min_wm2": 72.25,
+  "max_wm2": 343.0,
+  "missing": 0
+}

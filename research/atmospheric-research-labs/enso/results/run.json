@@ -1,0 +1,20 @@
+{
+  "data_sha256": "bbe1dddb3b7ed98878626e308bcd097de1a2912bdce9dc1d21c5161dce4adde2",
+  "numpy": "2.5.4",
+  "origin_start": "1991-01",
+  "origin_end": "2024-12",
+  "evaluation_target_last": "2025-12",
+  "n_origins": 408,
+  "n_hindcast_rows": 4896,
+  "ridge_alpha": 12.0,
+  "models": [
+    "climatology",
+    "persistence",
+    "damped",
+    "sst",
+    "sst_soi"
+  ],
+  "soi_last_data_offset": -1,
+  "min_training_origin_months": 15,
+  "bootstrap": "paired circular blocks of 3 consecutive origin years; 4000 resamples; pointwise intervals"
+}

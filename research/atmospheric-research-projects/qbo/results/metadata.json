@@ -1,0 +1,27 @@
+{
+  "n_months": 600,
+  "data_range": [
+    "1976-01",
+    "2025-12"
+  ],
+  "numpy": "2.5.4",
+  "python": "3.14.6",
+  "cross_checked": "KIT qbo.dat and Zenodo v33 independently read, all 600 rows identical after trimming trailing spaces",
+  "data_sha256": {
+    "qbo_1976_1985.dat": "613f21ab8a4f0354135e8e687b7fa814772c00c4745e5c14ee02ac31934df4f3",
+    "qbo_1986_1995.dat": "8240f70dc2e077d25b3191a3061000dbeaa1814aa239f92891d2fc89fdb090f8",
+    "qbo_1996_2005.dat": "1e578d1b40352e65aaefb867f19fd3b848a92b001708b8c9881276511bb64a44",
+    "qbo_2006_2015.dat": "b36aa7284b7c7c7d60dc2990b588ada421ca3e7a57a3b396e294537e8a4e856b",
+    "qbo_2016_2025.dat": "7ae2af29ac01c07bc14980fa93c5d970f4b5b8c6002814cd18c4684febef393c"
+  },
+  "flagged_count_by_level": {
+    "70": 0,
+    "50": 0,
+    "40": 59,
+    "30": 0,
+    "20": 5,
+    "15": 93,
+    "10": 87
+  },
+  "seed": 300050
+}

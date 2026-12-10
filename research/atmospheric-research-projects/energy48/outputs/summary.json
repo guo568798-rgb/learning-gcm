@@ -1,0 +1,19 @@
+{
+  "train_years": "2000-2009",
+  "test_years": "2010-2022",
+  "train_n": 3700,
+  "test_n": 4552,
+  "storms": 289,
+  "threshold_kmh": 16.22975754555945,
+  "radial_max_mismatch_km": 4.547473508864641e-13,
+  "source_validation_max_km": 0.0032618213481327984,
+  "directed_km": 301.91680968374476,
+  "random_km": 303.6622019670647,
+  "reverse_km": 310.6709527087536,
+  "random_minus_directed_km": 1.745392283319871,
+  "ci95": [
+    -0.22700689863836448,
+    3.7370410359769033
+  ],
+  "positive_years": 7
+}

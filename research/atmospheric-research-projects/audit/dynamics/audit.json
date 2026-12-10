@@ -1,0 +1,181 @@
+{
+  "optimal": [
+    {
+      "wavenumber": 2,
+      "U_ms": 0,
+      "energy_gain": 2.6960086009857296,
+      "amplitude_gain": 1.641952679277247,
+      "modal_energy_gain": 1.0000000000000364,
+      "initial_T_fraction": 0.9125424260663477,
+      "final_wind_fraction": 0.8568357520417943,
+      "energy_gain_table_abs_diff": 4.440892098500626e-15,
+      "max_fraction_abs_diff": 1.1102230246251565e-16,
+      "recomputed_sqrt_metric_max_diff": 3.552713678800501e-15
+    },
+    {
+      "wavenumber": 2,
+      "U_ms": 15,
+      "energy_gain": 2.918902346055352,
+      "amplitude_gain": 1.7084795421822738,
+      "modal_energy_gain": 1.0412360402904324,
+      "initial_T_fraction": 0.8975154091478541,
+      "final_wind_fraction": 0.8280993886339618,
+      "energy_gain_table_abs_diff": 8.881784197001252e-16,
+      "max_fraction_abs_diff": 1.1102230246251565e-16,
+      "recomputed_sqrt_metric_max_diff": 3.552713678800501e-15
+    },
+    {
+      "wavenumber": 5,
+      "U_ms": 55,
+      "energy_gain": 4.046374660678806,
+      "amplitude_gain": 2.011560255294085,
+      "modal_energy_gain": 2.0054214789094007,
+      "initial_T_fraction": 0.847284390976511,
+      "final_wind_fraction": 0.7525034885817076,
+      "energy_gain_table_abs_diff": 8.881784197001252e-16,
+      "max_fraction_abs_diff": 1.1102230246251565e-16,
+      "recomputed_sqrt_metric_max_diff": 8.881784197001252e-16
+    }
+  ],
+  "projection": {
+    "cases": 45,
+    "global_pressure_projection_max_abs_Pa": 6.83940015733242e-10,
+    "global_terrain_projection_max_abs_m2s2": 1.2732925824820995e-10,
+    "max_pressure_table_diff_hPa": 7.503331289626658e-12,
+    "max_rise_table_diff_hPa": 4.206412995699793e-12,
+    "at_fixed_launch_cell_factorial_pressure_interaction_hPa": -0.0566857928185982
+  },
+  "gill": {
+    "energy": 0.38480199416934696,
+    "kelvin_energy_fraction": 0.4609486097588811,
+    "rossby1_energy_fraction": 0.5366303483755235,
+    "rest_energy_fraction": 0.002421041079734239,
+    "east_kelvin_share": 0.9949659594855286,
+    "west_rossby1_share": 0.9944235129452568,
+    "relative_field_diff_kelvin": 3.762734062206268e-11,
+    "relative_field_diff_rossby": 7.242212780694102e-10,
+    "forcing_work": 0.10774455840718036,
+    "dissipation": 0.10774455836741716,
+    "max_table_difference": 9.494968145062899e-10,
+    "packet": {
+      "Kelvin": {
+        "spectral_centroid_speed": 1.0,
+        "finite_difference_group_speed": 1.0,
+        "centroid_vs_archive_abs_diff": 2.220446049250313e-16,
+        "spread_related_difference": 0.0
+      },
+      "Rossby_n1": {
+        "spectral_centroid_speed": -0.22571835392884632,
+        "finite_difference_group_speed": -0.22574142969966465,
+        "centroid_vs_archive_abs_diff": 6.661338147750939e-16,
+        "spread_related_difference": 2.3075770818337116e-05
+      }
+    }
+  },
+  "four_arm": {
+    "rectangle": {
+      "0": {
+        "pressure_alone": [
+          5.742181805501919,
+          0.07660773245370264
+        ],
+        "wind_alone": [
+          0.0,
+          7.1757281552170085
+        ],
+        "joint": [
+          5.742181805501919,
+          7.170906852338817
+        ],
+        "interaction": [
+          0.0,
+          0.006043050142756257
+        ]
+      },
+      "6": {
+        "pressure_alone": [
+          0.7280248032442213,
+          0.8597170688119843
+        ],
+        "wind_alone": [
+          4.59359530780897,
+          5.043184395750238
+        ],
+        "joint": [
+          5.2676506184294025,
+          5.775499365443226
+        ],
+        "interaction": [
+          0.05422141186042011,
+          0.059602516449005355
+        ]
+      },
+      "48": {
+        "pressure_alone": [
+          0.41276423065068424,
+          0.37150925712481453
+        ],
+        "wind_alone": [
+          1.334377839030828,
+          2.9019635881889005
+        ],
+        "joint": [
+          1.7111097787638843,
+          3.0110782747154645
+        ],
+        "interaction": [
+          0.1851472649674842,
+          0.30919342105270964
+        ]
+      }
+    },
+    "official_disk_last": {
+      "lead_h": 48,
+      "disk_wind_cells": 21,
+      "ps_RMS_hPa": 0.18088022678263144,
+      "wind_RMS_m_s": 0.3687962231432914,
+      "abs_table_diff_hPa": 1.0907941216942163e-14,
+      "abs_table_diff_m_s": 0.0
+    },
+    "max_disk_pressure_table_diff": 2.892130979148533e-14,
+    "max_disk_wind_table_diff": 1.8041124150158794e-16,
+    "vertical_bracket": [
+      {
+        "arm": "P0W0",
+        "total": 2310,
+        "finite_850": 1975,
+        "bracketed_but_missing": 0,
+        "finite_without_bracket": 0,
+        "above_surface_below_lowest_model_level": 166,
+        "below_surface": 169
+      },
+      {
+        "arm": "P1W0",
+        "total": 2310,
+        "finite_850": 1975,
+        "bracketed_but_missing": 0,
+        "finite_without_bracket": 0,
+        "above_surface_below_lowest_model_level": 166,
+        "below_surface": 169
+      },
+      {
+        "arm": "P0W1",
+        "total": 2310,
+        "finite_850": 1975,
+        "bracketed_but_missing": 0,
+        "finite_without_bracket": 0,
+        "above_surface_below_lowest_model_level": 164,
+        "below_surface": 171
+      },
+      {
+        "arm": "P1W1",
+        "total": 2310,
+        "finite_850": 1975,
+        "bracketed_but_missing": 0,
+        "finite_without_bracket": 0,
+        "above_surface_below_lowest_model_level": 164,
+        "below_surface": 171
+      }
+    ]
+  }
+}

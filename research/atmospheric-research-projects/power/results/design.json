@@ -1,0 +1,12 @@
+{
+  "n_historical": 28,
+  "baseline_rmse_days": 8.043811825878823,
+  "augmented_rmse_days": 7.564298117522695,
+  "mean_annual_loss_difference_days2": 7.484302679390598,
+  "sd_annual_difference_days2": 28.800837859669773,
+  "annual_min_days2": -41.99449146080687,
+  "annual_max_days2": 85.85602266878212,
+  "lag1_sample_correlation": 0.2389087917290302,
+  "independent_draws_per_stream": 30000,
+  "seed_base": 72026
+}

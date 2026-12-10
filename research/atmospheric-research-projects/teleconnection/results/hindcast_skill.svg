@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 560" width="850" height="560" role="img" aria-labelledby="t d"><title id="t">前冬 Niño3.4 对两站夏季热事件的预测增益</title><desc id="d">上方显示趋势模型加入前冬海温后的 RMSE 改善及配对区组区间，下方是 1980 至 2007 年逐年误差绝对值的胜负。</desc>
+<rect width="850" height="560" fill="#f7f8f3"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#23342e">
+<text x="34" y="40" font-size="24" text-anchor="start" fill="#23342e" font-weight="bold">前冬海温能改善当年夏季热事件预测吗？</text>
+<text x="34" y="69" font-size="14" text-anchor="start" fill="#23342e" font-weight="normal">4 月 1 日起报 · 南京和合肥共同完整的 28 个夏季 · 1980–2007</text>
+<text x="34" y="104" font-size="16" text-anchor="start" fill="#23342e" font-weight="bold">A   平均预测误差改善（天）</text>
+<text x="34" y="128" font-size="13" text-anchor="start" fill="#23342e" font-weight="normal">正值表示加入海温后 RMSE 下降。横线为 4 年配对区组的 95% 区间。</text>
+<line x1="197.9" y1="148.0" x2="197.9" y2="278.0" stroke="#d8ded4" stroke-width="1"/>
+<text x="197.89473684210523" y="298" font-size="12" text-anchor="middle" fill="#23342e" font-weight="normal">-2</text>
+<line x1="324.2" y1="148.0" x2="324.2" y2="278.0" stroke="#d8ded4" stroke-width="1"/>
+<text x="324.2105263157895" y="298" font-size="12" text-anchor="middle" fill="#23342e" font-weight="normal">-1</text>
+<line x1="450.5" y1="148.0" x2="450.5" y2="278.0" stroke="#84988d" stroke-width="1.5"/>
+<text x="450.5263157894737" y="298" font-size="12" text-anchor="middle" fill="#23342e" font-weight="normal">0</text>
+<line x1="576.8" y1="148.0" x2="576.8" y2="278.0" stroke="#d8ded4" stroke-width="1"/>
+<text x="576.8421052631579" y="298" font-size="12" text-anchor="middle" fill="#23342e" font-weight="normal">1</text>
+<text x="34" y="165" font-size="14" text-anchor="start" fill="#23342e" font-weight="normal">南京 · 暖夜</text>
+<line x1="366.1" y1="160.0" x2="478.0" y2="160.0" stroke="#9a5039" stroke-width="2"/>
+<line x1="366.1" y1="156.0" x2="366.1" y2="164.0" stroke="#9a5039" stroke-width="2"/>
+<line x1="478.0" y1="156.0" x2="478.0" y2="164.0" stroke="#9a5039" stroke-width="2"/>
+<circle cx="421.0" cy="160" r="5" fill="#9a5039"/>
+<text x="650" y="165" font-size="13" text-anchor="start" fill="#23342e" font-weight="normal">-0.23  [-0.67, +0.22]</text>
+<text x="34" y="197" font-size="14" text-anchor="start" fill="#23342e" font-weight="normal">南京 · 高温日</text>
+<line x1="435.5" y1="192.0" x2="617.8" y2="192.0" stroke="#177c6a" stroke-width="2"/>
+<line x1="435.5" y1="188.0" x2="435.5" y2="196.0" stroke="#177c6a" stroke-width="2"/>
+<line x1="617.8" y1="188.0" x2="617.8" y2="196.0" stroke="#177c6a" stroke-width="2"/>
+<circle cx="511.1" cy="192" r="5" fill="#177c6a"/>
+<text x="650" y="197" font-size="13" text-anchor="start" fill="#23342e" font-weight="normal">+0.48  [-0.12, +1.32]</text>
+<text x="34" y="229" font-size="14" text-anchor="start" fill="#23342e" font-weight="normal">合肥 · 暖夜</text>
+<line x1="190.7" y1="224.0" x2="452.1" y2="224.0" stroke="#9a5039" stroke-width="2"/>
+<line x1="190.7" y1="220.0" x2="190.7" y2="228.0" stroke="#9a5039" stroke-width="2"/>
+<line x1="452.1" y1="220.0" x2="452.1" y2="228.0" stroke="#9a5039" stroke-width="2"/>
+<circle cx="328.6" cy="224" r="5" fill="#9a5039"/>
+<text x="650" y="229" font-size="13" text-anchor="start" fill="#23342e" font-weight="normal">-0.96  [-2.06, +0.01]</text>
+<text x="34" y="261" font-size="14" text-anchor="start" fill="#23342e" font-weight="normal">合肥 · 高温日</text>
+<line x1="304.4" y1="256.0" x2="519.7" y2="256.0" stroke="#9a5039" stroke-width="2"/>
+<line x1="304.4" y1="252.0" x2="304.4" y2="260.0" stroke="#9a5039" stroke-width="2"/>
+<line x1="519.7" y1="252.0" x2="519.7" y2="260.0" stroke="#9a5039" stroke-width="2"/>
+<circle cx="413.0" cy="256" r="5" fill="#9a5039"/>
+<text x="650" y="261" font-size="13" text-anchor="start" fill="#23342e" font-weight="normal">-0.30  [-1.16, +0.55]</text>
+<line x1="34.0" y1="320.0" x2="816.0" y2="320.0" stroke="#d8ded4" stroke-width="1"/>
+<text x="34" y="352" font-size="16" text-anchor="start" fill="#23342e" font-weight="bold">B   哪些年受益？</text>
+<text x="34" y="379" font-size="13" text-anchor="start" fill="#23342e" font-weight="normal">每个格子是一个夏季。绿色为海温使绝对误差减小，棕色为绝对误差增大。</text>
+<text x="34" y="409" font-size="13" text-anchor="start" fill="#23342e" font-weight="normal">南京 · 暖夜</text>
+<rect x="150" y="394" width="20" height="19" rx="2" fill="#ba8069"><title>1980，平方误差改善 -81.92 天²</title></rect>
+<rect x="173" y="394" width="20" height="19" rx="2" fill="#ba8069"><title>1981，平方误差改善 -1.10 天²</title></rect>
+<rect x="196" y="394" width="20" height="19" rx="2" fill="#ba8069"><title>1982，平方误差改善 -4.32 天²</title></rect>
+<rect x="219" y="394" width="20" height="19" rx="2" fill="#ba8069"><title>1983，平方误差改善 -45.71 天²</title></rect>
+<rect x="242" y="394" width="20" height="19" rx="2" fill="#ba8069"><title>1984，平方误差改善 -0.81 天²</title></rect>
+<rect x="265" y="394" width="20" height="19" rx="2" fill="#ba8069"><title>1985，平方误差改善 -9.30 天²</title></rect>
+<rect x="288" y="394" width="20" height="19" rx="2" fill="#308978"><title>1986，平方误差改善 +2.82 天²</title></rect>
+<rect x="311" y="394" width="20" height="19" rx="2" fill="#ba8069"><title>1987，平方误差改善 -14.27 天²</title></rect>
+<rect x="334" y="394" width="20" height="19" rx="2" fill="#308978"><title>1988，平方误差改善 +2.33 天²</title></rect>
+<rect x="357" y="394" width="20" height="19" rx="2" fill="#308978"><title>1989，平方误差改善 +18.02 天²</title></rect>
+<rect x="380" y="394" width="20" height="19" rx="2" fill="#308978"><title>1990，平方误差改善 +11.01 天²</title></rect>
+<rect x="403" y="394" width="20" height="19" rx="2" fill="#ba8069"><title>1991，平方误差改善 -3.93 天²</title></rect>
+<rect x="426" y="394" width="20" height="19" rx="2" fill="#ba8069"><title>1992，平方误差改善 -3.19 天²</title></rect>
+<rect x="449" y="394" width="20" height="19" rx="2" fill="#ba8069"><title>1993，平方误差改善 -0.54 天²</title></rect>
+<rect x="472" y="394" width="20" height="19" rx="2" fill="#ba8069"><title>1994，平方误差改善 -2.31 天²</title></rect>
+<rect x="495" y="394" width="20" height="19" rx="2" fill="#308978"><title>1995，平方误差改善 +15.26 天²</title></rect>
+<rect x="518" y="394" width="20" height="19" rx="2" fill="#308978"><title>1996，平方误差改善 +1.62 天²</title></rect>
+<rect x="541" y="394" width="20" height="19" rx="2" fill="#ba8069"><title>1997，平方误差改善 -1.90 天²</title></rect>
+<rect x="564" y="394" width="20" height="19" rx="2" fill="#308978"><title>1998，平方误差改善 +71.20 天²</title></rect>
+<rect x="587" y="394" width="20" height="19" rx="2" fill="#308978"><title>1999，平方误差改善 +49.81 天²</title></rect>
+<rect x="610" y="394" width="20" height="19" rx="2" fill="#ba8069"><title>2000，平方误差改善 -136.62 天²</title></rect>
+<rect x="633" y="394" width="20" height="19" rx="2" fill="#ba8069"><title>2001，平方误差改善 -30.86 天²</title></rect>
+<rect x="656" y="394" width="20" height="19" rx="2" fill="#308978"><title>2002，平方误差改善 +2.75 天²</title></rect>
+<rect x="679" y="394" width="20" height="19" rx="2" fill="#308978"><title>2003，平方误差改善 +10.81 天²</title></rect>
+<rect x="702" y="394" width="20" height="19" rx="2" fill="#308978"><title>2004，平方误差改善 +5.85 天²</title></rect>
+<rect x="725" y="394" width="20" height="19" rx="2" fill="#308978"><title>2005，平方误差改善 +8.31 天²</title></rect>
+<rect x="748" y="394" width="20" height="19" rx="2" fill="#ba8069"><title>2006，平方误差改善 -50.00 天²</title></rect>
+<rect x="771" y="394" width="20" height="19" rx="2" fill="#308978"><title>2007，平方误差改善 +17.85 天²</title></rect>
+<text x="34" y="435" font-size="13" text-anchor="start" fill="#23342e" font-weight="normal">南京 · 高温日</text>
+<rect x="150" y="420" width="20" height="19" rx="2" fill="#ba8069"><title>1980，平方误差改善 -32.79 天²</title></rect>
+<rect x="173" y="420" width="20" height="19" rx="2" fill="#308978"><title>1981，平方误差改善 +0.50 天²</title></rect>
+<rect x="196" y="420" width="20" height="19" rx="2" fill="#ba8069"><title>1982，平方误差改善 -7.69 天²</title></rect>
+<rect x="219" y="420" width="20" height="19" rx="2" fill="#308978"><title>1983，平方误差改善 +7.57 天²</title></rect>
+<rect x="242" y="420" width="20" height="19" rx="2" fill="#308978"><title>1984，平方误差改善 +10.36 天²</title></rect>
+<rect x="265" y="420" width="20" height="19" rx="2" fill="#308978"><title>1985，平方误差改善 +23.58 天²</title></rect>
+<rect x="288" y="420" width="20" height="19" rx="2" fill="#ba8069"><title>1986，平方误差改善 -2.45 天²</title></rect>
+<rect x="311" y="420" width="20" height="19" rx="2" fill="#ba8069"><title>1987，平方误差改善 -41.07 天²</title></rect>
+<rect x="334" y="420" width="20" height="19" rx="2" fill="#308978"><title>1988，平方误差改善 +23.59 天²</title></rect>
+<rect x="357" y="420" width="20" height="19" rx="2" fill="#308978"><title>1989，平方误差改善 +8.64 天²</title></rect>
+<rect x="380" y="420" width="20" height="19" rx="2" fill="#308978"><title>1990，平方误差改善 +7.85 天²</title></rect>
+<rect x="403" y="420" width="20" height="19" rx="2" fill="#ba8069"><title>1991，平方误差改善 -1.39 天²</title></rect>
+<rect x="426" y="420" width="20" height="19" rx="2" fill="#308978"><title>1992，平方误差改善 +22.45 天²</title></rect>
+<rect x="449" y="420" width="20" height="19" rx="2" fill="#ba8069"><title>1993，平方误差改善 -0.42 天²</title></rect>
+<rect x="472" y="420" width="20" height="19" rx="2" fill="#ba8069"><title>1994，平方误差改善 -4.01 天²</title></rect>
+<rect x="495" y="420" width="20" height="19" rx="2" fill="#308978"><title>1995，平方误差改善 +16.67 天²</title></rect>
+<rect x="518" y="420" width="20" height="19" rx="2" fill="#308978"><title>1996，平方误差改善 +6.97 天²</title></rect>
+<rect x="541" y="420" width="20" height="19" rx="2" fill="#308978"><title>1997，平方误差改善 +12.27 天²</title></rect>
+<rect x="564" y="420" width="20" height="19" rx="2" fill="#308978"><title>1998，平方误差改善 +85.86 天²</title></rect>
+<rect x="587" y="420" width="20" height="19" rx="2" fill="#308978"><title>1999，平方误差改善 +79.40 天²</title></rect>
+<rect x="610" y="420" width="20" height="19" rx="2" fill="#ba8069"><title>2000，平方误差改善 -7.32 天²</title></rect>
+<rect x="633" y="420" width="20" height="19" rx="2" fill="#ba8069"><title>2001，平方误差改善 -41.99 天²</title></rect>
+<rect x="656" y="420" width="20" height="19" rx="2" fill="#ba8069"><title>2002，平方误差改善 -1.04 天²</title></rect>
+<rect x="679" y="420" width="20" height="19" rx="2" fill="#308978"><title>2003，平方误差改善 +37.01 天²</title></rect>
+<rect x="702" y="420" width="20" height="19" rx="2" fill="#308978"><title>2004，平方误差改善 +11.56 天²</title></rect>
+<rect x="725" y="420" width="20" height="19" rx="2" fill="#308978"><title>2005，平方误差改善 +22.99 天²</title></rect>
+<rect x="748" y="420" width="20" height="19" rx="2" fill="#ba8069"><title>2006，平方误差改善 -34.00 天²</title></rect>
+<rect x="771" y="420" width="20" height="19" rx="2" fill="#308978"><title>2007，平方误差改善 +6.48 天²</title></rect>
+<text x="34" y="461" font-size="13" text-anchor="start" fill="#23342e" font-weight="normal">合肥 · 暖夜</text>
+<rect x="150" y="446" width="20" height="19" rx="2" fill="#ba8069"><title>1980，平方误差改善 -254.70 天²</title></rect>
+<rect x="173" y="446" width="20" height="19" rx="2" fill="#308978"><title>1981，平方误差改善 +7.19 天²</title></rect>
+<rect x="196" y="446" width="20" height="19" rx="2" fill="#ba8069"><title>1982，平方误差改善 -39.00 天²</title></rect>
+<rect x="219" y="446" width="20" height="19" rx="2" fill="#ba8069"><title>1983，平方误差改善 -273.44 天²</title></rect>
+<rect x="242" y="446" width="20" height="19" rx="2" fill="#ba8069"><title>1984，平方误差改善 -7.13 天²</title></rect>
+<rect x="265" y="446" width="20" height="19" rx="2" fill="#308978"><title>1985，平方误差改善 +14.31 天²</title></rect>
+<rect x="288" y="446" width="20" height="19" rx="2" fill="#308978"><title>1986，平方误差改善 +3.96 天²</title></rect>
+<rect x="311" y="446" width="20" height="19" rx="2" fill="#ba8069"><title>1987，平方误差改善 -52.19 天²</title></rect>
+<rect x="334" y="446" width="20" height="19" rx="2" fill="#308978"><title>1988，平方误差改善 +8.90 天²</title></rect>
+<rect x="357" y="446" width="20" height="19" rx="2" fill="#308978"><title>1989，平方误差改善 +50.41 天²</title></rect>
+<rect x="380" y="446" width="20" height="19" rx="2" fill="#308978"><title>1990，平方误差改善 +20.09 天²</title></rect>
+<rect x="403" y="446" width="20" height="19" rx="2" fill="#ba8069"><title>1991，平方误差改善 -0.63 天²</title></rect>
+<rect x="426" y="446" width="20" height="19" rx="2" fill="#ba8069"><title>1992，平方误差改善 -50.30 天²</title></rect>
+<rect x="449" y="446" width="20" height="19" rx="2" fill="#ba8069"><title>1993，平方误差改善 -0.84 天²</title></rect>
+<rect x="472" y="446" width="20" height="19" rx="2" fill="#ba8069"><title>1994，平方误差改善 -1.14 天²</title></rect>
+<rect x="495" y="446" width="20" height="19" rx="2" fill="#308978"><title>1995，平方误差改善 +39.90 天²</title></rect>
+<rect x="518" y="446" width="20" height="19" rx="2" fill="#ba8069"><title>1996，平方误差改善 -28.78 天²</title></rect>
+<rect x="541" y="446" width="20" height="19" rx="2" fill="#ba8069"><title>1997，平方误差改善 -15.43 天²</title></rect>
+<rect x="564" y="446" width="20" height="19" rx="2" fill="#308978"><title>1998，平方误差改善 +109.47 天²</title></rect>
+<rect x="587" y="446" width="20" height="19" rx="2" fill="#308978"><title>1999，平方误差改善 +5.36 天²</title></rect>
+<rect x="610" y="446" width="20" height="19" rx="2" fill="#ba8069"><title>2000，平方误差改善 -176.16 天²</title></rect>
+<rect x="633" y="446" width="20" height="19" rx="2" fill="#ba8069"><title>2001，平方误差改善 -30.16 天²</title></rect>
+<rect x="656" y="446" width="20" height="19" rx="2" fill="#ba8069"><title>2002，平方误差改善 -3.48 天²</title></rect>
+<rect x="679" y="446" width="20" height="19" rx="2" fill="#308978"><title>2003，平方误差改善 +3.25 天²</title></rect>
+<rect x="702" y="446" width="20" height="19" rx="2" fill="#308978"><title>2004，平方误差改善 +1.72 天²</title></rect>
+<rect x="725" y="446" width="20" height="19" rx="2" fill="#308978"><title>2005，平方误差改善 +4.16 天²</title></rect>
+<rect x="748" y="446" width="20" height="19" rx="2" fill="#ba8069"><title>2006，平方误差改善 -36.64 天²</title></rect>
+<rect x="771" y="446" width="20" height="19" rx="2" fill="#308978"><title>2007，平方误差改善 +10.86 天²</title></rect>
+<text x="34" y="487" font-size="13" text-anchor="start" fill="#23342e" font-weight="normal">合肥 · 高温日</text>
+<rect x="150" y="472" width="20" height="19" rx="2" fill="#ba8069"><title>1980，平方误差改善 -110.39 天²</title></rect>
+<rect x="173" y="472" width="20" height="19" rx="2" fill="#308978"><title>1981，平方误差改善 +4.52 天²</title></rect>
+<rect x="196" y="472" width="20" height="19" rx="2" fill="#ba8069"><title>1982，平方误差改善 -33.85 天²</title></rect>
+<rect x="219" y="472" width="20" height="19" rx="2" fill="#ba8069"><title>1983，平方误差改善 -65.61 天²</title></rect>
+<rect x="242" y="472" width="20" height="19" rx="2" fill="#ba8069"><title>1984，平方误差改善 -6.68 天²</title></rect>
+<rect x="265" y="472" width="20" height="19" rx="2" fill="#308978"><title>1985，平方误差改善 +3.56 天²</title></rect>
+<rect x="288" y="472" width="20" height="19" rx="2" fill="#ba8069"><title>1986，平方误差改善 -0.02 天²</title></rect>
+<rect x="311" y="472" width="20" height="19" rx="2" fill="#ba8069"><title>1987，平方误差改善 -75.87 天²</title></rect>
+<rect x="334" y="472" width="20" height="19" rx="2" fill="#308978"><title>1988，平方误差改善 +27.77 天²</title></rect>
+<rect x="357" y="472" width="20" height="19" rx="2" fill="#308978"><title>1989，平方误差改善 +3.37 天²</title></rect>
+<rect x="380" y="472" width="20" height="19" rx="2" fill="#308978"><title>1990，平方误差改善 +13.95 天²</title></rect>
+<rect x="403" y="472" width="20" height="19" rx="2" fill="#ba8069"><title>1991，平方误差改善 -1.08 天²</title></rect>
+<rect x="426" y="472" width="20" height="19" rx="2" fill="#308978"><title>1992，平方误差改善 +50.33 天²</title></rect>
+<rect x="449" y="472" width="20" height="19" rx="2" fill="#ba8069"><title>1993，平方误差改善 -2.27 天²</title></rect>
+<rect x="472" y="472" width="20" height="19" rx="2" fill="#ba8069"><title>1994，平方误差改善 -1.20 天²</title></rect>
+<rect x="495" y="472" width="20" height="19" rx="2" fill="#308978"><title>1995，平方误差改善 +19.68 天²</title></rect>
+<rect x="518" y="472" width="20" height="19" rx="2" fill="#ba8069"><title>1996，平方误差改善 -11.45 天²</title></rect>
+<rect x="541" y="472" width="20" height="19" rx="2" fill="#308978"><title>1997，平方误差改善 +7.52 天²</title></rect>
+<rect x="564" y="472" width="20" height="19" rx="2" fill="#308978"><title>1998，平方误差改善 +37.47 天²</title></rect>
+<rect x="587" y="472" width="20" height="19" rx="2" fill="#308978"><title>1999，平方误差改善 +55.42 天²</title></rect>
+<rect x="610" y="472" width="20" height="19" rx="2" fill="#ba8069"><title>2000，平方误差改善 -17.72 天²</title></rect>
+<rect x="633" y="472" width="20" height="19" rx="2" fill="#ba8069"><title>2001，平方误差改善 -66.69 天²</title></rect>
+<rect x="656" y="472" width="20" height="19" rx="2" fill="#ba8069"><title>2002，平方误差改善 -4.13 天²</title></rect>
+<rect x="679" y="472" width="20" height="19" rx="2" fill="#308978"><title>2003，平方误差改善 +27.07 天²</title></rect>
+<rect x="702" y="472" width="20" height="19" rx="2" fill="#308978"><title>2004，平方误差改善 +6.01 天²</title></rect>
+<rect x="725" y="472" width="20" height="19" rx="2" fill="#308978"><title>2005，平方误差改善 +12.82 天²</title></rect>
+<rect x="748" y="472" width="20" height="19" rx="2" fill="#ba8069"><title>2006，平方误差改善 -2.79 天²</title></rect>
+<rect x="771" y="472" width="20" height="19" rx="2" fill="#ba8069"><title>2007，平方误差改善 -3.24 天²</title></rect>
+<text x="160" y="518" font-size="12" text-anchor="middle" fill="#23342e" font-weight="normal">1980</text>
+<text x="275" y="518" font-size="12" text-anchor="middle" fill="#23342e" font-weight="normal">1985</text>
+<text x="390" y="518" font-size="12" text-anchor="middle" fill="#23342e" font-weight="normal">1990</text>
+<text x="505" y="518" font-size="12" text-anchor="middle" fill="#23342e" font-weight="normal">1995</text>
+<text x="620" y="518" font-size="12" text-anchor="middle" fill="#23342e" font-weight="normal">2000</text>
+<text x="781" y="518" font-size="12" text-anchor="middle" fill="#23342e" font-weight="normal">2007</text>
+<text x="34" y="544" font-size="12" text-anchor="start" fill="#23342e" font-weight="normal">观测来自 GHCN-Daily；海温为 NOAA PSL Niño3.4 月距平。台站资料与海温均为事后修订快照。</text>
+</g></svg>

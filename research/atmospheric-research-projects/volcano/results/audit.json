@@ -1,0 +1,36 @@
+{
+  "NASA_annual_crosscheck_years": 62,
+  "max_difference_monthly_mean_to_printed_annual_degC": 0.0050000000000000044,
+  "independent_integer_unit_raw_contrast_degC": -0.16625000000000004,
+  "heldout_quiet_RMSE_degC": {
+    "trend_month": 0.16693488453643243,
+    "trend_month_ENSO3": 0.1509957739004457
+  },
+  "nonoverlap_placebo_years": [
+    "1957-06",
+    "1972-06",
+    "1978-06",
+    "1996-06",
+    "2001-06",
+    "2006-06"
+  ],
+  "nonoverlap_placebo_range_degC": [
+    0.006995560826594166,
+    0.124215935643494
+  ],
+  "five_nearest_pre_ENSO_years": [
+    "1959-06",
+    "2004-06",
+    "2002-06",
+    "2005-06",
+    "1997-06"
+  ],
+  "five_nearest_adjusted_range_degC": [
+    -0.09468680936489773,
+    0.085025464482066
+  ],
+  "actual_pre_ENSO_12mo_3mo": [
+    0.23166666666666666,
+    0.3033333333333333
+  ]
+}

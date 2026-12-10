@@ -1,0 +1,184 @@
+{
+  "config": {
+    "n": 40,
+    "forcing": 8.0,
+    "members": 24,
+    "dt": 0.0125,
+    "steps_per_cycle": 4,
+    "spinup_steps": 1600,
+    "cycles": 200,
+    "burn_in": 50,
+    "sigma_obs": 1.0,
+    "sigma_initial": 1.2,
+    "inflation": 1.04,
+    "localization_half_width": 4.0
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "site_offsets": {
+    "0": 35,
+    "1": 7,
+    "2": 22,
+    "3": 21,
+    "4": 35,
+    "5": 8,
+    "6": 9,
+    "7": 19,
+    "8": 39,
+    "9": 6,
+    "10": 1,
+    "11": 27
+  },
+  "networks": {
+    "free": {
+      "prior_rmse": 3.675463938301285,
+      "analysis_rmse": 3.675463938301285,
+      "unobserved_rmse": null,
+      "common_unobserved_rmse": 3.6675041586829114
+    },
+    "uniform10": {
+      "prior_rmse": 1.4082994574712622,
+      "analysis_rmse": 1.334533940847009,
+      "unobserved_rmse": 1.4861774101204326,
+      "common_unobserved_rmse": 1.5077581325910983
+    },
+    "cluster10": {
+      "prior_rmse": 3.162556989604077,
+      "analysis_rmse": 3.147413755122836,
+      "unobserved_rmse": 3.625302266568784,
+      "common_unobserved_rmse": 3.5998042103575743
+    },
+    "dense40": {
+      "prior_rmse": 0.2659179472672352,
+      "analysis_rmse": 0.242604493590743,
+      "unobserved_rmse": null,
+      "common_unobserved_rmse": 0.23942529063283835
+    }
+  },
+  "paired": {
+    "cluster_minus_uniform": {
+      "left": "cluster10",
+      "right": "uniform10",
+      "metric": "analysis_rmse",
+      "mean": 1.8128798142758278,
+      "bootstrap95": [
+        1.5933973652995557,
+        2.0131711430093606
+      ],
+      "positive_count": 12,
+      "n": 12,
+      "seed_differences": [
+        2.032434917972294,
+        2.094730036755496,
+        1.742050683123135,
+        1.1202262291508167,
+        2.2954130003806736,
+        1.9423577865312165,
+        1.1712575215159988,
+        2.2451935141300767,
+        1.9720812874827438,
+        2.074061233477529,
+        1.641904819521055,
+        1.4228467412688932
+      ]
+    },
+    "cluster_minus_uniform_forecast": {
+      "left": "cluster10",
+      "right": "uniform10",
+      "metric": "prior_rmse",
+      "mean": 1.7542575321328149,
+      "bootstrap95": [
+        1.5320562438724623,
+        1.9579348774804002
+      ],
+      "positive_count": 12,
+      "n": 12,
+      "seed_differences": [
+        1.9686075350957284,
+        2.03952137478448,
+        1.689570268951631,
+        1.0518183667043899,
+        2.2351745107869205,
+        1.9025021304375862,
+        1.1053811626309633,
+        2.200373864831266,
+        1.9096273478265082,
+        2.0199838268206096,
+        1.5727822918176373,
+        1.3557477049060536
+      ]
+    },
+    "cluster_minus_uniform_common": {
+      "left": "cluster10",
+      "right": "uniform10",
+      "metric": "common_unobserved_rmse",
+      "mean": 2.092046077766476,
+      "bootstrap95": [
+        1.8069291296691905,
+        2.3532574952811527
+      ],
+      "positive_count": 12,
+      "n": 12,
+      "seed_differences": [
+        2.358907339674918,
+        2.440128901856383,
+        2.0390234266340173,
+        1.2045996269878878,
+        2.788888491848276,
+        2.268153690413282,
+        1.2366314683504198,
+        2.645258522234448,
+        2.2070625876851144,
+        2.4279949526910896,
+        1.7945550498247362,
+        1.6933488749971446
+      ]
+    },
+    "free_minus_uniform": {
+      "left": "free",
+      "right": "uniform10",
+      "metric": "analysis_rmse",
+      "mean": 2.340929997454275,
+      "bootstrap95": [
+        2.1310848560585107,
+        2.5327132533926124
+      ],
+      "positive_count": 12,
+      "n": 12,
+      "seed_differences": [
+        2.5498816039925862,
+        2.6994587794134466,
+        2.2913022853828373,
+        1.6650725997475364,
+        2.715348528487886,
+        2.478764532151526,
+        1.7408878921301991,
+        2.7902355895076902,
+        2.394372917203916,
+        2.5471795546927805,
+        2.2748313135699414,
+        1.9438243731709628
+      ]
+    }
+  },
+  "notes": [
+    "State, time and RMSE are dimensionless model units.",
+    "Mean spatial RMSE per cycle, arithmetic mean over retained cycles, then seeds.",
+    "Common unobserved sites are unobserved by both sparse networks (23 of 40).",
+    "The dense network does observe these sites. Free gets no observations or inflation.",
+    "Paired CIs bootstrap independent seeds, 10000 draws; no time-step independence assumed.",
+    "Single perfect-model parameter setting. Results do not measure real weather forecast skill."
+  ]
+}

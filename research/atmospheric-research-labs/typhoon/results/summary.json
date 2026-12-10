@@ -1,0 +1,23 @@
+{
+  "dataset_sha256": "536c7dbe0b3a253987ca43f3cc6809d87365d9726158868cccc7efe00b6f4405",
+  "number_of_archive_storms": 1884,
+  "archive_first_fix": "1951-02-19 06:00:00",
+  "archive_last_fix": "2023-06-16 18:00:00",
+  "first_training_genesis_year": 1981,
+  "first_test_genesis_year": 2000,
+  "last_test_genesis_year": 2022,
+  "n_test_storms_with_at_least_one_verification": 559,
+  "filtered_counts_training_and_test": {
+    "eligible_tropical_storm_strength_synoptic_initial_fixes": 22428,
+    "eligible_with_past12": 22375,
+    "verifiable_12": 21435,
+    "verifiable_24": 20034,
+    "verifiable_48": 16625,
+    "verifiable_72": 13118
+  },
+  "test_forecast_rows": 35582,
+  "earth_radius_km": 6371.0088,
+  "ridge_penalty_per_sample": 0.001,
+  "bootstrap_repeats": 3000,
+  "bootstrap_seed": 60921
+}

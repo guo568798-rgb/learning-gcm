@@ -1,0 +1,9 @@
+{
+  "row_count": 35582,
+  "max_distance_recalculation_difference_km": 0.0007712446005712081,
+  "sha256": {
+    "bst_all.txt": "536c7dbe0b3a253987ca43f3cc6809d87365d9726158868cccc7efe00b6f4405",
+    "forecasts.csv.gz": "e5fb6bd3b30d618536d635982cf4a2411b4740b5239cfef0fbdf186cc1b63e37",
+    "hindcasts.csv.gz": "49f3fb7d736a48dea082b4bd013d911aaad604d96a4a92e986cd07ca80fac419"
+  }
+}

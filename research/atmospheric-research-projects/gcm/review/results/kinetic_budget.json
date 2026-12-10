@@ -1,0 +1,21 @@
+{
+  "truncation": 16,
+  "levels": 5,
+  "zonal_wavenumber": 5,
+  "shear_peak_setting_m_s": 55.0,
+  "dbasis": "dry constant-reference-layer-mass perturbation kinetic energy",
+  "units": "per day; contributions to (1/2E) dE/dt",
+  "contributions": {
+    "horizontal_advection_and_coriolis": -0.05596156653489712,
+    "vertical_advection_of_mean_wind": -0.055553380876406815,
+    "surface_pressure_gradient": 0.17095917161968355,
+    "hydrostatic_geopotential_gradient": 0.6335314207948587
+  },
+  "pressure_work_total_per_day": 0.8044905924145422,
+  "horizontal_reynolds_stress_check_per_day": -0.05596156653489706,
+  "sum_per_day": 0.6929756450032383,
+  "eigenvalue_growth_per_day": 0.6929756491085911,
+  "growth_closure_abs_per_day": 4.1053528354595414e-09,
+  "vector_tendency_relative_residual": 1.2084082338519905e-10,
+  "horizontal_stress_abs_error_per_day": 5.551115123125783e-17
+}

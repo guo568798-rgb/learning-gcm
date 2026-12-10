@@ -1,0 +1,80 @@
+[
+  {
+    "name": "Nanjing",
+    "requested_top": 100,
+    "policy": "stop",
+    "answer": {
+      "top_hpa": 163.0,
+      "lfc_hpa": 892.3390583983902,
+      "el_hpa": null,
+      "cape": 2335.061832330493,
+      "cin": -1.295541691733629,
+      "status": "open_top"
+    }
+  },
+  {
+    "name": "Nanjing",
+    "requested_top": 100,
+    "policy": "dry",
+    "answer": {
+      "top_hpa": 100.0,
+      "lfc_hpa": 892.3390583983902,
+      "el_hpa": 126.3954199606654,
+      "cape": 2493.105183850819,
+      "cin": -1.295541691733629,
+      "status": "closed"
+    }
+  },
+  {
+    "name": "Nanjing",
+    "requested_top": 143.5,
+    "policy": "dry",
+    "answer": {
+      "top_hpa": 143.5,
+      "lfc_hpa": 892.3390583983902,
+      "el_hpa": null,
+      "cape": 2455.974109092911,
+      "cin": -1.295541691733629,
+      "status": "open_top"
+    }
+  },
+  {
+    "name": "Nanjing",
+    "requested_top": 215,
+    "policy": "dry",
+    "answer": {
+      "top_hpa": 215,
+      "lfc_hpa": 892.3390583983902,
+      "el_hpa": null,
+      "cape": 1956.4736207850967,
+      "cin": -1.295541691733629,
+      "status": "open_top"
+    }
+  },
+  {
+    "name": "Norman",
+    "requested_top": 235,
+    "policy": "stop",
+    "answer": {
+      "top_hpa": 235,
+      "lfc_hpa": 906.5003915690495,
+      "el_hpa": null,
+      "cape": 3280.1387128123497,
+      "cin": -1.1060149309945804,
+      "status": "open_top"
+    }
+  },
+  {
+    "name": "Norman",
+    "requested_top": 112.5,
+    "policy": "stop",
+    "answer": {
+      "top_hpa": 112.5,
+      "lfc_hpa": 906.5003915690495,
+      "el_hpa": 192.14388651281357,
+      "cape": 3556.3273384308845,
+      "cin": -1.1060149309945804,
+      "status": "closed"
+    }
+  }
+]

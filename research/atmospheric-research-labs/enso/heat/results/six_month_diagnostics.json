@@ -1,0 +1,9 @@
+{
+  "correlation_WWVlag1_with_target6": 0.3091991126899147,
+  "correlation_WWVlag1_with_sst_soi_error6": -0.009119462386821653,
+  "sst_only_vs_sst_heat_gain_C": 0.0039676243457843485,
+  "sst_only_vs_sst_heat_interval_C": [
+    -0.04741585754267513,
+    0.05830326470806633
+  ]
+}

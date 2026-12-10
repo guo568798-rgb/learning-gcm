@@ -1,0 +1,20 @@
+{
+  "pinned_source_commit": "0aaaaf819a9c436fee6375aa2f7ea05de9fac78c",
+  "python": "3.14.6",
+  "numpy": "2.5.4",
+  "optimizations": 120,
+  "metric_variants": 144,
+  "initial_subspace_cases": 126,
+  "fixed_initial_trajectory_points": 123,
+  "nonlinear_experiments": 6,
+  "amplitudes_per_experiment": 2,
+  "signed_seeds_per_amplitude": 2,
+  "max_semigroup_relative_error": 5.118276105115034e-15,
+  "max_adjoint_dot_error": 7.53885779243107e-17,
+  "max_grid_vs_spectral_energy_error": 1.4432899320127035e-15,
+  "max_small_seed_nonlinear_discrete_tangent_state_error": 2.4201547188262464e-08,
+  "max_one_layer_invariant_gain_deviation": 7.105427357601002e-15,
+  "midpoint_Richardson_vs_Pade_optimal_state_relative_error": 7.574358132312329e-10,
+  "nonlinear_adjoint_gradient_relative_error": 7.062303821698598e-12,
+  "nonlinear_longitude_translation_relative_error": 5.319007389146419e-13
+}

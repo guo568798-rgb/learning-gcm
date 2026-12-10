@@ -1,0 +1,6 @@
+{
+  "qr_vs_core_pressure_Pa": 1.0186340659856796e-08,
+  "qr_vs_core_geopotential_m2_s2": 6.175469025038183e-09,
+  "direct_initial_pressure_vs_upstream_Pa": 1.0186340659856796e-10,
+  "direct_terrain_vs_upstream_m2_s2": 0.0
+}

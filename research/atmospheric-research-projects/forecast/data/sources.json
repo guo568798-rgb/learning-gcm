@@ -1,0 +1,26 @@
+{
+  "checked_on": "2026-12-10",
+  "primary_verification": {
+    "publisher": "Japan Meteorological Agency, RSMC Tokyo – Typhoon Center",
+    "title": "Annual Report on the Activities of the RSMC Tokyo – Typhoon Center 2020",
+    "report": "https://www.jma.go.jp/jma/jma-eng/jma-center/rsmc-hp-pub-eg/AnnualReport/2020/Text/Text2020.pdf",
+    "verification_method": "Chapter 4.1, printed pp. 14–15, PDF pp. 19–20",
+    "table_4_1": "https://www.jma.go.jp/jma/jma-eng/jma-center/rsmc-hp-pub-eg/AnnualReport/2020/Text/Text2020.pdf#page=21",
+    "appendix_3_pdf_pages": [59,81],
+    "maysak_page": "https://www.jma.go.jp/jma/jma-eng/jma-center/rsmc-hp-pub-eg/AnnualReport/2020/Text/Text2020.pdf#page=67",
+    "interpretation": "Scalar published center-position error; km. T=0 is distance between provisional analysis and best track. Blank cells were not set to zero."
+  },
+  "best_track": {
+    "publisher":"Japan Meteorological Agency, RSMC Tokyo – Typhoon Center",
+    "official_index":"https://www.jma.go.jp/jma/jma-eng/jma-center/rsmc-hp-pub-eg/besttrack.html",
+    "official_format":"https://www.jma.go.jp/jma/jma-eng/jma-center/rsmc-hp-pub-eg/Besttracks/e_format_bst.html",
+    "historical_snapshot_source":"https://github.com/Krys1215/RSMC-Tokyo---Typhoon-Center-Best-Track-Data/blob/main/bst_all.txt",
+    "source_git_blob_sha1":"4f9875f41762497c135235bace6e96e90f9a6e70",
+    "snapshot_note":"Subset of previously acquired historical snapshot, first-fix years 1981–2020. See local_inputs_provenance.json for SHA-256 hashes; newer revisions may differ."
+  },
+  "statistical_source": {
+    "previous_package_files":["typhoon/track.py","typhoon/results/forecasts.csv.gz","typhoon/data/bst_all.txt"],
+    "reproduced_prior_leads_hours":[12,24,48,72],
+    "additional_fits_hours":[96,120]
+  }
+}

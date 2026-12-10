@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="790" height="395" viewBox="0 0 790 395" role="img"><title>给定改善水平下的条件检出概率</title><rect width="790" height="395" fill="#f8f8f3"/><g font-family="Microsoft YaHei, sans-serif" fill="#273d3e">
+<text x="25" y="36" font-size="24">若真实增益只有半天，检出概率有多高？</text>
+<text x="25" y="63" font-size="13">假设南京历史配对误差的波动延续，四年区组、单侧 5% 检验。点是实际模拟，线段仅连接情景。</text>
+<path d="M70 315 H705" stroke="#c5d0cb"/>
+<text x="29" y="319" font-size="12">0%</text>
+<path d="M70 273.0 H705" stroke="#c5d0cb"/>
+<text x="29" y="277.0" font-size="12">20%</text>
+<path d="M70 231.0 H705" stroke="#c5d0cb"/>
+<text x="29" y="235.0" font-size="12">40%</text>
+<path d="M70 189.0 H705" stroke="#c5d0cb"/>
+<text x="29" y="193.0" font-size="12">60%</text>
+<path d="M70 147.0 H705" stroke="#c5d0cb"/>
+<text x="29" y="151.0" font-size="12">80%</text>
+<path d="M70 105 H705" stroke="#c5d0cb"/>
+<text x="29" y="109" font-size="12">100%</text>
+<text x="62" y="339" font-size="12">0</text>
+<text x="141.0" y="339" font-size="12">0.25</text>
+<text x="220.0" y="339" font-size="12">0.5</text>
+<text x="378.0" y="339" font-size="12">1</text>
+<text x="694.0" y="339" font-size="12">2</text>
+<polyline points="70.0,304.0 149.0,288.8 221.5,263.0 228.0,259.8 386.0,171.7 702.0,105.0" fill="none" stroke="#bc734f" stroke-width="2.5"/>
+<circle cx="70.00" cy="304.00" r="3" fill="#bc734f"/>
+<circle cx="149.00" cy="288.83" r="3" fill="#bc734f"/>
+<circle cx="221.53" cy="263.00" r="3" fill="#bc734f"/>
+<circle cx="228.00" cy="259.78" r="3" fill="#bc734f"/>
+<circle cx="386.00" cy="171.70" r="3" fill="#bc734f"/>
+<circle cx="702.00" cy="105.03" r="3" fill="#bc734f"/>
+<rect x="180" y="81" width="17" height="4" fill="#bc734f"/>
+<text x="203" y="87" font-size="12">20 个夏季</text>
+<polyline points="70.0,304.5 149.0,281.8 221.5,242.2 228.0,238.2 386.0,131.2 702.0,105.0" fill="none" stroke="#337e76" stroke-width="2.5"/>
+<circle cx="70.00" cy="304.47" r="3" fill="#337e76"/>
+<circle cx="149.00" cy="281.83" r="3" fill="#337e76"/>
+<circle cx="221.53" cy="242.24" r="3" fill="#337e76"/>
+<circle cx="228.00" cy="238.22" r="3" fill="#337e76"/>
+<circle cx="386.00" cy="131.19" r="3" fill="#337e76"/>
+<circle cx="702.00" cy="105.00" r="3" fill="#337e76"/>
+<rect x="335" y="81" width="17" height="4" fill="#337e76"/>
+<text x="358" y="87" font-size="12">30 个夏季</text>
+<polyline points="70.0,304.4 149.0,269.4 221.5,205.0 228.0,198.5 386.0,107.7 702.0,105.0" fill="none" stroke="#395786" stroke-width="2.5"/>
+<circle cx="70.00" cy="304.39" r="3" fill="#395786"/>
+<circle cx="149.00" cy="269.36" r="3" fill="#395786"/>
+<circle cx="221.53" cy="204.95" r="3" fill="#395786"/>
+<circle cx="228.00" cy="198.54" r="3" fill="#395786"/>
+<circle cx="386.00" cy="107.74" r="3" fill="#395786"/>
+<circle cx="702.00" cy="105.00" r="3" fill="#395786"/>
+<rect x="490" y="81" width="17" height="4" fill="#395786"/>
+<text x="513" y="87" font-size="12">50 个夏季</text>
+<text x="240" y="370" font-size="14">预设的 RMSE 绝对改善（天）</text>
+</g></svg>

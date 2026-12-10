@@ -1,0 +1,20 @@
+{
+  "source_commit": "0aaaaf819a9c436fee6375aa2f7ea05de9fac78c",
+  "git_blob_sha1": {
+    "__init__.py": "a167ec9eeb04bfd18de861875cba5206ea0f71d7",
+    "dynamics.py": "1ee1d189803c90cd1872deb3e9d6aaf4babcf7ad",
+    "primitive.py": "f459f157e78efe267b1991b09c3e40e7ad04ceaa"
+  },
+  "python": "3.14.6",
+  "numpy": "2.5.4",
+  "mode": "full",
+  "arithmetic": "float64 and complex128",
+  "linearization_epsilon": 0.01,
+  "random_seed_base": 1729,
+  "asselin_filter": 0.06,
+  "explicit_forcing": false,
+  "hyperdiffusion": false,
+  "dry_humidity": 0,
+  "surface_geopotential_m2_s2": 0,
+  "reference_ps_Pa": 100000.0
+}

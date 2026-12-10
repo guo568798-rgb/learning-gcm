@@ -1,0 +1,8 @@
+{
+  "origin_lead_rows": 35582,
+  "forecasts_checked": 177910,
+  "max_recomputed_distance_difference_km": 0.0007712446012249075,
+  "invalid_stationary_observed_displacements": 3,
+  "positive_along": "overshoot",
+  "positive_cross": "right of observed great-circle motion"
+}

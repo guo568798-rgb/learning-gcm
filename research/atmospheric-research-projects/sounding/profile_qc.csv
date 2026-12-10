@@ -1,0 +1,3 @@
+station,rows_T,rows_dewpoint,surface_hpa,top_T_hpa,top_Td_hpa,local_sha256
+Nanjing,52,48,998.0,100.0,163.0,631ae425ec820e4cafafe356bdcf8665750353428a75fbfca31600713cbe4ed5
+Norman,70,70,966.0,100.0,100.0,9a831910c077173deede5432b147438c033a460b06a5305697a5a481f9073e21

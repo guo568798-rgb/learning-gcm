@@ -2,6 +2,10 @@
 
 跟着 [PlaSiC Online Tutorial](https://sunmoumou1.github.io/PlaSiC/tutorial/) 从一层旋转大气写到大气、陆地、冰与海洋的耦合模式。动力、物理过程、实验程序和桌面界面在本仓库独立实现。PlaSiC 单独运行，用于核对设计和结果。[上游对照记录](docs/reference.md)
 
+## 大气科研实作
+
+[从研究目录开始](research/README.md)，包含Lorenz-96 资料同化、五个气候与天气实验，以及基于本模式和真实观测的进阶研究。可直接阅读[八页导读](research/atmospheric-research-projects/guide/research-guide.pdf)，或从[南京探空编程练习](research/atmospheric-research-projects/challenge/README.md)开始。
+
 ## 在 Windows 跑出第一个结果
 
 用有仓库访问权的 GitHub 账号克隆，或下载 ZIP 并解压。在仓库目录打开 PowerShell。安装了 uv 后运行下面三行即可；uv 会按锁文件准备 Python 环境。模式的基本运行只依赖 NumPy。

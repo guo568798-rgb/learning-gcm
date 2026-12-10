@@ -1,0 +1,10 @@
+{
+  "amplitude_hpa": -3.0,
+  "width_km": 550.0,
+  "actual_centre_hpa": -2.4945424817195154,
+  "max_abs_delta_ps_hpa": 2.4945424817195154,
+  "mean_delta_ps_Pa": 5.551115123125783e-16,
+  "max_abs_q_adjustment_kgkg": 1.548736139021789e-06,
+  "max_wind_change_at_launch_m_s": 0.0,
+  "max_temperature_change_at_launch_K": 0.0
+}

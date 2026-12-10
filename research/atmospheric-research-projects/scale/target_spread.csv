@@ -1,0 +1,4 @@
+utc,agencies,pairs,median_pair_km,diameter_km,farthest_pair,n_pressure,min_pressure_hpa,max_pressure_hpa,pressure_span_hpa
+2020-09-01 00:00,5,10,10.517929,19.832698,CMA-HKO,5,925.0,940.0,15.0
+2020-09-02 00:00,5,10,16.921382,30.832336,CMA-KMA,5,935.0,950.0,15.0
+2020-09-03 00:00,5,10,35.319056,54.610361,CMA-HKO,5,965.0,975.0,10.0

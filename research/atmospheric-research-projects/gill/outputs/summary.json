@@ -1,0 +1,56 @@
+{
+  "base": {
+    "case": "main",
+    "nx": 192,
+    "modes": 12,
+    "length": 48.0,
+    "r": 0.14,
+    "eps": 0.14,
+    "sx": 2.5,
+    "sy": 1.0,
+    "y0": 0.0,
+    "strength": 1.0,
+    "beta_factor": 1.0,
+    "energy": 0.3848019943207445,
+    "forcing_work": 0.10774455840980848,
+    "dissipation": 0.1077445584098085,
+    "budget_rel": 1.2880267934302562e-16,
+    "algebraic_rel": 3.170806046165878e-16,
+    "reflection_rel": 6.669849632622675e-17,
+    "kelvin_energy_fraction": 0.4609486095959565,
+    "rossby1_energy_fraction": 0.5366303493250203,
+    "rest_energy_fraction": 0.002421041079022884,
+    "east_kelvin_share": 0.9949659594847127,
+    "west_rossby1_share": 0.9944235129405438,
+    "energy_east_outside": 0.07077064957113631,
+    "energy_west_outside": 0.021679121160967034
+  },
+  "scales": {
+    "c_mps": 16.0,
+    "beta_per_m_s": 2.28e-11,
+    "deformation_km": 837.7078165833909,
+    "equatorial_time_days": 0.605980770097939,
+    "drag_efold_days": 4.328434072128136,
+    "chosen_depth_m": 26.095820591233434
+  },
+  "closed_form_rel": 4.587920793017804e-16,
+  "green_kelvin_rel": 2.417779540011673e-06,
+  "independent_x_rk4_rel": 0.0006652203621516099,
+  "mirror_north_south_rel": 4.26403014769262e-16,
+  "switch_kelvin_displacement": 12.0,
+  "switch_rossby_displacement": -3.82155229629806,
+  "switch_final_energy_fraction": 0.03473525894473855,
+  "free_packet": [
+    {
+      "measured": 1.0000000000000002,
+      "theory": 1.0,
+      "energy_drift": 4.612076032500368e-16
+    },
+    {
+      "measured": -0.22571835392884698,
+      "theory": -0.22574142970238698,
+      "energy_drift": 4.612076032500368e-16
+    }
+  ],
+  "finite_grid_component_max_high": 0.011074625964116737
+}

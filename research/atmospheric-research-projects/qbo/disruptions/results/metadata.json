@@ -1,0 +1,9 @@
+{
+  "protocol_sha256": "f165d6235ba243233c6b80242a5e515c6be2764f5ef98dc5f054f51c9c2c3b50",
+  "fit": "1976\u20131999",
+  "calibration": "2000\u20132014",
+  "test": "2015\u20132025",
+  "eof1_variance_fraction": 0.5490669821668722,
+  "eof2_variance_fraction": 0.36186942005520745,
+  "sampling_flags_test_nonblank": 0
+}

@@ -1,0 +1,774 @@
+{
+  "summary": {
+    "jobs": 6,
+    "total_cell_executions": 32,
+    "all_structured_outputs_match": true,
+    "all_execution_numbers_match": true,
+    "all_local_markdown_targets_present": true,
+    "gill_metadata_only": {
+      "code_cells": 5,
+      "blank_execution_count": 5,
+      "no_stored_outputs": 5,
+      "replayed": false,
+      "ipython_display_import_available": false
+    }
+  },
+  "runs": [
+    {
+      "python": "3.14.6",
+      "numpy": "2.5.4",
+      "cold_start": true,
+      "local_imports": {
+        "study": "study.py",
+        "layers": "layers.py"
+      },
+      "relative_references": [
+        {
+          "relative_reference": "results/pinatubo-timeline.svg",
+          "present": true
+        },
+        {
+          "relative_reference": "results/placebos-and-layers.svg",
+          "present": true
+        }
+      ],
+      "cells": [
+        {
+          "cell_position": 3,
+          "saved_count": 1,
+          "sequence_count": 1,
+          "exact_output_match": true,
+          "expected": [
+            [
+              "stream",
+              "stdout",
+              "第一月、末月、月数 1950-01 2011-12 744\n1991-06 AOD 0.0179 GISTEMP 0.53\n1992-02 AOD 0.1494 GISTEMP 0.4\n1992-09 AOD 0.1044 GISTEMP -0.01\n"
+            ]
+          ],
+          "actual": [
+            [
+              "stream",
+              "stdout",
+              "第一月、末月、月数 1950-01 2011-12 744\n1991-06 AOD 0.0179 GISTEMP 0.53\n1992-02 AOD 0.1494 GISTEMP 0.4\n1992-09 AOD 0.1044 GISTEMP -0.01\n"
+            ]
+          ]
+        },
+        {
+          "cell_position": 5,
+          "saved_count": 2,
+          "sequence_count": 2,
+          "exact_output_match": true,
+          "expected": [
+            [
+              "stream",
+              "stdout",
+              "基准期月数与平均温度距平 24 0.397\n响应期月数与平均温度距平 12 0.231\n原始温差 -0.166 °C\n"
+            ]
+          ],
+          "actual": [
+            [
+              "stream",
+              "stdout",
+              "基准期月数与平均温度距平 24 0.397\n响应期月数与平均温度距平 12 0.231\n原始温差 -0.166 °C\n"
+            ]
+          ]
+        },
+        {
+          "cell_position": 7,
+          "saved_count": 3,
+          "sequence_count": 3,
+          "exact_output_match": true,
+          "expected": [
+            [
+              "stream",
+              "stdout",
+              "安静背景月份 463\n观测 -0.166 = 背景 +0.125 + 残差变化 -0.291 °C\nENSO 的估计系数 0.084\n"
+            ]
+          ],
+          "actual": [
+            [
+              "stream",
+              "stdout",
+              "安静背景月份 463\n观测 -0.166 = 背景 +0.125 + 残差变化 -0.291 °C\nENSO 的估计系数 0.084\n"
+            ]
+          ]
+        },
+        {
+          "cell_position": 9,
+          "saved_count": 4,
+          "sequence_count": 4,
+          "exact_output_match": true,
+          "expected": [
+            [
+              "stream",
+              "stdout",
+              "窗口峰值 AOD 0.0028\n假事件残差温差 0.118 °C\n真实事件残差温差 -0.291 °C\n"
+            ]
+          ],
+          "actual": [
+            [
+              "stream",
+              "stdout",
+              "窗口峰值 AOD 0.0028\n假事件残差温差 0.118 °C\n真实事件残差温差 -0.291 °C\n"
+            ]
+          ]
+        },
+        {
+          "cell_position": 11,
+          "saved_count": 5,
+          "sequence_count": 5,
+          "exact_output_match": true,
+          "expected": [
+            [
+              "stream",
+              "stdout",
+              "TLT 热带原始温差 -0.03 °C\nTLS 热带原始温差 0.687 °C\n"
+            ]
+          ],
+          "actual": [
+            [
+              "stream",
+              "stdout",
+              "TLT 热带原始温差 -0.03 °C\nTLS 热带原始温差 0.687 °C\n"
+            ]
+          ]
+        },
+        {
+          "cell_position": 13,
+          "saved_count": 6,
+          "sequence_count": 6,
+          "exact_output_match": true,
+          "expected": [
+            [
+              "stream",
+              "stdout",
+              "AOD 峰值 1992-02 0.1494\n低谷所含的实际月份 ['1992-07', '1992-11']\n峰至谷中心月数 7\n"
+            ]
+          ],
+          "actual": [
+            [
+              "stream",
+              "stdout",
+              "AOD 峰值 1992-02 0.1494\n低谷所含的实际月份 ['1992-07', '1992-11']\n峰至谷中心月数 7\n"
+            ]
+          ]
+        }
+      ],
+      "notebook": "volcano/tutorial.ipynb",
+      "threads_and_seed": 1
+    },
+    {
+      "python": "3.14.6",
+      "numpy": "2.5.4",
+      "cold_start": true,
+      "local_imports": {
+        "study": "study.py",
+        "layers": "layers.py"
+      },
+      "relative_references": [
+        {
+          "relative_reference": "results/pinatubo-timeline.svg",
+          "present": true
+        },
+        {
+          "relative_reference": "results/placebos-and-layers.svg",
+          "present": true
+        }
+      ],
+      "cells": [
+        {
+          "cell_position": 3,
+          "saved_count": 1,
+          "sequence_count": 1,
+          "exact_output_match": true,
+          "expected": [
+            [
+              "stream",
+              "stdout",
+              "第一月、末月、月数 1950-01 2011-12 744\n1991-06 AOD 0.0179 GISTEMP 0.53\n1992-02 AOD 0.1494 GISTEMP 0.4\n1992-09 AOD 0.1044 GISTEMP -0.01\n"
+            ]
+          ],
+          "actual": [
+            [
+              "stream",
+              "stdout",
+              "第一月、末月、月数 1950-01 2011-12 744\n1991-06 AOD 0.0179 GISTEMP 0.53\n1992-02 AOD 0.1494 GISTEMP 0.4\n1992-09 AOD 0.1044 GISTEMP -0.01\n"
+            ]
+          ]
+        },
+        {
+          "cell_position": 5,
+          "saved_count": 2,
+          "sequence_count": 2,
+          "exact_output_match": true,
+          "expected": [
+            [
+              "stream",
+              "stdout",
+              "基准期月数与平均温度距平 24 0.397\n响应期月数与平均温度距平 12 0.231\n原始温差 -0.166 °C\n"
+            ]
+          ],
+          "actual": [
+            [
+              "stream",
+              "stdout",
+              "基准期月数与平均温度距平 24 0.397\n响应期月数与平均温度距平 12 0.231\n原始温差 -0.166 °C\n"
+            ]
+          ]
+        },
+        {
+          "cell_position": 7,
+          "saved_count": 3,
+          "sequence_count": 3,
+          "exact_output_match": true,
+          "expected": [
+            [
+              "stream",
+              "stdout",
+              "安静背景月份 463\n观测 -0.166 = 背景 +0.125 + 残差变化 -0.291 °C\nENSO 的估计系数 0.084\n"
+            ]
+          ],
+          "actual": [
+            [
+              "stream",
+              "stdout",
+              "安静背景月份 463\n观测 -0.166 = 背景 +0.125 + 残差变化 -0.291 °C\nENSO 的估计系数 0.084\n"
+            ]
+          ]
+        },
+        {
+          "cell_position": 9,
+          "saved_count": 4,
+          "sequence_count": 4,
+          "exact_output_match": true,
+          "expected": [
+            [
+              "stream",
+              "stdout",
+              "窗口峰值 AOD 0.0028\n假事件残差温差 0.118 °C\n真实事件残差温差 -0.291 °C\n"
+            ]
+          ],
+          "actual": [
+            [
+              "stream",
+              "stdout",
+              "窗口峰值 AOD 0.0028\n假事件残差温差 0.118 °C\n真实事件残差温差 -0.291 °C\n"
+            ]
+          ]
+        },
+        {
+          "cell_position": 11,
+          "saved_count": 5,
+          "sequence_count": 5,
+          "exact_output_match": true,
+          "expected": [
+            [
+              "stream",
+              "stdout",
+              "TLT 热带原始温差 -0.03 °C\nTLS 热带原始温差 0.687 °C\n"
+            ]
+          ],
+          "actual": [
+            [
+              "stream",
+              "stdout",
+              "TLT 热带原始温差 -0.03 °C\nTLS 热带原始温差 0.687 °C\n"
+            ]
+          ]
+        },
+        {
+          "cell_position": 13,
+          "saved_count": 6,
+          "sequence_count": 6,
+          "exact_output_match": true,
+          "expected": [
+            [
+              "stream",
+              "stdout",
+              "AOD 峰值 1992-02 0.1494\n低谷所含的实际月份 ['1992-07', '1992-11']\n峰至谷中心月数 7\n"
+            ]
+          ],
+          "actual": [
+            [
+              "stream",
+              "stdout",
+              "AOD 峰值 1992-02 0.1494\n低谷所含的实际月份 ['1992-07', '1992-11']\n峰至谷中心月数 7\n"
+            ]
+          ]
+        }
+      ],
+      "notebook": "volcano/tutorial.ipynb",
+      "threads_and_seed": 2
+    },
+    {
+      "python": "3.14.6",
+      "numpy": "2.5.4",
+      "cold_start": true,
+      "local_imports": {
+        "parcel": "parcel.py"
+      },
+      "relative_references": [],
+      "cells": [
+        {
+          "cell_position": 3,
+          "saved_count": 1,
+          "sequence_count": 1,
+          "exact_output_match": true,
+          "expected": [
+            [
+              "stream",
+              "stdout",
+              "Pressure / height / temperature / dew point at surface\n998.0 hPa, 7.0 m, 32.4 °C, 25.4 °C\nT levels: 52   Td levels: 48\nPressure with missing Td (hPa): [150.0, 139.0, 104.0, 100.0]\n"
+            ]
+          ],
+          "actual": [
+            [
+              "stream",
+              "stdout",
+              "Pressure / height / temperature / dew point at surface\n998.0 hPa, 7.0 m, 32.4 °C, 25.4 °C\nT levels: 52   Td levels: 48\nPressure with missing Td (hPa): [150.0, 139.0, 104.0, 100.0]\n"
+            ]
+          ]
+        },
+        {
+          "cell_position": 5,
+          "saved_count": 2,
+          "sequence_count": 2,
+          "exact_output_match": true,
+          "expected": [
+            [
+              "stream",
+              "stdout",
+              "surface virtual=False  LCL= 902.1  LFC= 879.9  CAPE= 2690.2  CIN= -11.2\nsurface virtual=True   LCL= 902.1  LFC= 892.6  CAPE= 2992.8  CIN=  -3.6\nML50    virtual=False  LCL= 895.7  LFC= 872.9  CAPE= 2370.1  CIN= -10.1\nML50    virtual=True   LCL= 895.7  LFC= 885.0  CAPE= 2655.5  CIN=  -3.8\nML100   virtual=False  LCL= 886.9  LFC= 864.4  CAPE= 1993.5  CIN=  -8.9\nML100   virtual=True   LCL= 886.9  LFC= 875.6  CAPE= 2258.6  CIN=  -3.8\n"
+            ]
+          ],
+          "actual": [
+            [
+              "stream",
+              "stdout",
+              "surface virtual=False  LCL= 902.1  LFC= 879.9  CAPE= 2690.2  CIN= -11.2\nsurface virtual=True   LCL= 902.1  LFC= 892.6  CAPE= 2992.8  CIN=  -3.6\nML50    virtual=False  LCL= 895.7  LFC= 872.9  CAPE= 2370.1  CIN= -10.1\nML50    virtual=True   LCL= 895.7  LFC= 885.0  CAPE= 2655.5  CIN=  -3.8\nML100   virtual=False  LCL= 886.9  LFC= 864.4  CAPE= 1993.5  CIN=  -8.9\nML100   virtual=True   LCL= 886.9  LFC= 875.6  CAPE= 2258.6  CIN=  -3.8\n"
+            ]
+          ]
+        },
+        {
+          "cell_position": 7,
+          "saved_count": 3,
+          "sequence_count": 3,
+          "exact_output_match": true,
+          "expected": [
+            [
+              "stream",
+              "stdout",
+              "strict open_top top 163.0 hPa  EL None   CAPE 2741.27\ndry closed top 100.0 hPa  EL 118.74372713091942   CAPE 2992.81\nsaturated closed top 100.0 hPa  EL 118.76489051526812   CAPE 2992.42\n"
+            ]
+          ],
+          "actual": [
+            [
+              "stream",
+              "stdout",
+              "strict open_top top 163.0 hPa  EL None   CAPE 2741.27\ndry closed top 100.0 hPa  EL 118.74372713091942   CAPE 2992.81\nsaturated closed top 100.0 hPa  EL 118.76489051526812   CAPE 2992.42\n"
+            ]
+          ]
+        },
+        {
+          "cell_position": 9,
+          "saved_count": 4,
+          "sequence_count": 4,
+          "exact_output_match": true,
+          "expected": [
+            [
+              "stream",
+              "stdout",
+              "native 52 observed levels, CAPE = 2258.56 change when integration step halves = 0.0014 J/kg\nstride3 18 observed levels, CAPE = 2091.38 change when integration step halves = 0.0016 J/kg\nmandatory 11 observed levels, CAPE = 2233.67 change when integration step halves = 0.0016 J/kg\nSaturated lift 925 to 200 hPa, degrees C: [5.0, 0.997, -8.886, -28.381, -60.111, -83.336]\n"
+            ]
+          ],
+          "actual": [
+            [
+              "stream",
+              "stdout",
+              "native 52 observed levels, CAPE = 2258.56 change when integration step halves = 0.0014 J/kg\nstride3 18 observed levels, CAPE = 2091.38 change when integration step halves = 0.0016 J/kg\nmandatory 11 observed levels, CAPE = 2233.67 change when integration step halves = 0.0016 J/kg\nSaturated lift 925 to 200 hPa, degrees C: [5.0, 0.997, -8.886, -28.381, -60.111, -83.336]\n"
+            ]
+          ]
+        }
+      ],
+      "notebook": "sounding/nanjing_parcel.ipynb",
+      "threads_and_seed": 1
+    },
+    {
+      "python": "3.14.6",
+      "numpy": "2.5.4",
+      "cold_start": true,
+      "local_imports": {
+        "parcel": "parcel.py"
+      },
+      "relative_references": [],
+      "cells": [
+        {
+          "cell_position": 3,
+          "saved_count": 1,
+          "sequence_count": 1,
+          "exact_output_match": true,
+          "expected": [
+            [
+              "stream",
+              "stdout",
+              "Pressure / height / temperature / dew point at surface\n998.0 hPa, 7.0 m, 32.4 °C, 25.4 °C\nT levels: 52   Td levels: 48\nPressure with missing Td (hPa): [150.0, 139.0, 104.0, 100.0]\n"
+            ]
+          ],
+          "actual": [
+            [
+              "stream",
+              "stdout",
+              "Pressure / height / temperature / dew point at surface\n998.0 hPa, 7.0 m, 32.4 °C, 25.4 °C\nT levels: 52   Td levels: 48\nPressure with missing Td (hPa): [150.0, 139.0, 104.0, 100.0]\n"
+            ]
+          ]
+        },
+        {
+          "cell_position": 5,
+          "saved_count": 2,
+          "sequence_count": 2,
+          "exact_output_match": true,
+          "expected": [
+            [
+              "stream",
+              "stdout",
+              "surface virtual=False  LCL= 902.1  LFC= 879.9  CAPE= 2690.2  CIN= -11.2\nsurface virtual=True   LCL= 902.1  LFC= 892.6  CAPE= 2992.8  CIN=  -3.6\nML50    virtual=False  LCL= 895.7  LFC= 872.9  CAPE= 2370.1  CIN= -10.1\nML50    virtual=True   LCL= 895.7  LFC= 885.0  CAPE= 2655.5  CIN=  -3.8\nML100   virtual=False  LCL= 886.9  LFC= 864.4  CAPE= 1993.5  CIN=  -8.9\nML100   virtual=True   LCL= 886.9  LFC= 875.6  CAPE= 2258.6  CIN=  -3.8\n"
+            ]
+          ],
+          "actual": [
+            [
+              "stream",
+              "stdout",
+              "surface virtual=False  LCL= 902.1  LFC= 879.9  CAPE= 2690.2  CIN= -11.2\nsurface virtual=True   LCL= 902.1  LFC= 892.6  CAPE= 2992.8  CIN=  -3.6\nML50    virtual=False  LCL= 895.7  LFC= 872.9  CAPE= 2370.1  CIN= -10.1\nML50    virtual=True   LCL= 895.7  LFC= 885.0  CAPE= 2655.5  CIN=  -3.8\nML100   virtual=False  LCL= 886.9  LFC= 864.4  CAPE= 1993.5  CIN=  -8.9\nML100   virtual=True   LCL= 886.9  LFC= 875.6  CAPE= 2258.6  CIN=  -3.8\n"
+            ]
+          ]
+        },
+        {
+          "cell_position": 7,
+          "saved_count": 3,
+          "sequence_count": 3,
+          "exact_output_match": true,
+          "expected": [
+            [
+              "stream",
+              "stdout",
+              "strict open_top top 163.0 hPa  EL None   CAPE 2741.27\ndry closed top 100.0 hPa  EL 118.74372713091942   CAPE 2992.81\nsaturated closed top 100.0 hPa  EL 118.76489051526812   CAPE 2992.42\n"
+            ]
+          ],
+          "actual": [
+            [
+              "stream",
+              "stdout",
+              "strict open_top top 163.0 hPa  EL None   CAPE 2741.27\ndry closed top 100.0 hPa  EL 118.74372713091942   CAPE 2992.81\nsaturated closed top 100.0 hPa  EL 118.76489051526812   CAPE 2992.42\n"
+            ]
+          ]
+        },
+        {
+          "cell_position": 9,
+          "saved_count": 4,
+          "sequence_count": 4,
+          "exact_output_match": true,
+          "expected": [
+            [
+              "stream",
+              "stdout",
+              "native 52 observed levels, CAPE = 2258.56 change when integration step halves = 0.0014 J/kg\nstride3 18 observed levels, CAPE = 2091.38 change when integration step halves = 0.0016 J/kg\nmandatory 11 observed levels, CAPE = 2233.67 change when integration step halves = 0.0016 J/kg\nSaturated lift 925 to 200 hPa, degrees C: [5.0, 0.997, -8.886, -28.381, -60.111, -83.336]\n"
+            ]
+          ],
+          "actual": [
+            [
+              "stream",
+              "stdout",
+              "native 52 observed levels, CAPE = 2258.56 change when integration step halves = 0.0014 J/kg\nstride3 18 observed levels, CAPE = 2091.38 change when integration step halves = 0.0016 J/kg\nmandatory 11 observed levels, CAPE = 2233.67 change when integration step halves = 0.0016 J/kg\nSaturated lift 925 to 200 hPa, degrees C: [5.0, 0.997, -8.886, -28.381, -60.111, -83.336]\n"
+            ]
+          ]
+        }
+      ],
+      "notebook": "sounding/nanjing_parcel.ipynb",
+      "threads_and_seed": 2
+    },
+    {
+      "python": "3.14.6",
+      "numpy": "2.5.4",
+      "cold_start": true,
+      "local_imports": {
+        "cones": "cones.py"
+      },
+      "relative_references": [
+        {
+          "relative_reference": "results/calibration.svg",
+          "present": true
+        },
+        {
+          "relative_reference": "results/maysak-circles.svg",
+          "present": true
+        }
+      ],
+      "cells": [
+        {
+          "cell_position": 2,
+          "saved_count": 1,
+          "sequence_count": 1,
+          "exact_output_match": true,
+          "expected": [
+            [
+              "stream",
+              "stdout",
+              "输入的起报时效组合 35582\n可用时效 [12 24 48 72]\n"
+            ]
+          ],
+          "actual": [
+            [
+              "stream",
+              "stdout",
+              "输入的起报时效组合 35582\n可用时效 [12 24 48 72]\n"
+            ]
+          ]
+        },
+        {
+          "cell_position": 4,
+          "saved_count": 2,
+          "sequence_count": 2,
+          "exact_output_match": true,
+          "expected": [
+            [
+              "stream",
+              "stdout",
+              "可用生成季 [2015 2016 2017 2018 2019]\n历史样本与风暴数 2086 124\n最晚历史整场结束时刻 2019-12-29T00\n"
+            ]
+          ],
+          "actual": [
+            [
+              "stream",
+              "stdout",
+              "可用生成季 [2015 2016 2017 2018 2019]\n历史样本与风暴数 2086 124\n最晚历史整场结束时刻 2019-12-29T00\n"
+            ]
+          ]
+        },
+        {
+          "cell_position": 6,
+          "saved_count": 3,
+          "sequence_count": 3,
+          "exact_output_match": true,
+          "expected": [
+            [
+              "stream",
+              "stdout",
+              "排序位置 1391/2086，半径 457.2 km\n这一年的独立覆盖率 62.73%\n"
+            ]
+          ],
+          "actual": [
+            [
+              "stream",
+              "stdout",
+              "排序位置 1391/2086，半径 457.2 km\n这一年的独立覆盖率 62.73%\n"
+            ]
+          ]
+        },
+        {
+          "cell_position": 8,
+          "saved_count": 4,
+          "sequence_count": 4,
+          "exact_output_match": true,
+          "expected": [
+            [
+              "stream",
+              "stdout",
+              "slow_straight  n=2877 统一 72.5% 分组 66.1%\nslow_turning   n= 616 统一 66.9% 分组 65.4%\nfast_straight  n=2404 统一 58.7% 分组 66.4%\nfast_turning   n= 117 统一 36.8% 分组 36.8%\nunresolved     n=  20 统一 70.0% 分组 70.0%\n"
+            ]
+          ],
+          "actual": [
+            [
+              "stream",
+              "stdout",
+              "slow_straight  n=2877 统一 72.5% 分组 66.1%\nslow_turning   n= 616 统一 66.9% 分组 65.4%\nfast_straight  n=2404 统一 58.7% 分组 66.4%\nfast_turning   n= 117 统一 36.8% 分组 36.8%\nunresolved     n=  20 统一 70.0% 分组 70.0%\n"
+            ]
+          ]
+        },
+        {
+          "cell_position": 10,
+          "saved_count": 5,
+          "sequence_count": 5,
+          "exact_output_match": true,
+          "expected": [
+            [
+              "stream",
+              "stdout",
+              "主方案 平均半径 89.9 km，覆盖率 36.8%\n部分汇合 平均半径 116.9 km，覆盖率 52.1%\n"
+            ]
+          ],
+          "actual": [
+            [
+              "stream",
+              "stdout",
+              "主方案 平均半径 89.9 km，覆盖率 36.8%\n部分汇合 平均半径 116.9 km，覆盖率 52.1%\n"
+            ]
+          ]
+        },
+        {
+          "cell_position": 12,
+          "saved_count": 6,
+          "sequence_count": 6,
+          "exact_output_match": true,
+          "expected": [
+            [
+              "stream",
+              "stdout",
+              "12 h，半径 88.6 km，误差 166.1 km\n24 h，半径 195.4 km，误差 417.4 km\n48 h，半径 457.2 km，误差 685.7 km\n72 h，半径 727.4 km，误差 838.2 km\n"
+            ]
+          ],
+          "actual": [
+            [
+              "stream",
+              "stdout",
+              "12 h，半径 88.6 km，误差 166.1 km\n24 h，半径 195.4 km，误差 417.4 km\n48 h，半径 457.2 km，误差 685.7 km\n72 h，半径 727.4 km，误差 838.2 km\n"
+            ]
+          ]
+        }
+      ],
+      "notebook": "cones/tutorial.ipynb",
+      "threads_and_seed": 1
+    },
+    {
+      "python": "3.14.6",
+      "numpy": "2.5.4",
+      "cold_start": true,
+      "local_imports": {
+        "cones": "cones.py"
+      },
+      "relative_references": [
+        {
+          "relative_reference": "results/calibration.svg",
+          "present": true
+        },
+        {
+          "relative_reference": "results/maysak-circles.svg",
+          "present": true
+        }
+      ],
+      "cells": [
+        {
+          "cell_position": 2,
+          "saved_count": 1,
+          "sequence_count": 1,
+          "exact_output_match": true,
+          "expected": [
+            [
+              "stream",
+              "stdout",
+              "输入的起报时效组合 35582\n可用时效 [12 24 48 72]\n"
+            ]
+          ],
+          "actual": [
+            [
+              "stream",
+              "stdout",
+              "输入的起报时效组合 35582\n可用时效 [12 24 48 72]\n"
+            ]
+          ]
+        },
+        {
+          "cell_position": 4,
+          "saved_count": 2,
+          "sequence_count": 2,
+          "exact_output_match": true,
+          "expected": [
+            [
+              "stream",
+              "stdout",
+              "可用生成季 [2015 2016 2017 2018 2019]\n历史样本与风暴数 2086 124\n最晚历史整场结束时刻 2019-12-29T00\n"
+            ]
+          ],
+          "actual": [
+            [
+              "stream",
+              "stdout",
+              "可用生成季 [2015 2016 2017 2018 2019]\n历史样本与风暴数 2086 124\n最晚历史整场结束时刻 2019-12-29T00\n"
+            ]
+          ]
+        },
+        {
+          "cell_position": 6,
+          "saved_count": 3,
+          "sequence_count": 3,
+          "exact_output_match": true,
+          "expected": [
+            [
+              "stream",
+              "stdout",
+              "排序位置 1391/2086，半径 457.2 km\n这一年的独立覆盖率 62.73%\n"
+            ]
+          ],
+          "actual": [
+            [
+              "stream",
+              "stdout",
+              "排序位置 1391/2086，半径 457.2 km\n这一年的独立覆盖率 62.73%\n"
+            ]
+          ]
+        },
+        {
+          "cell_position": 8,
+          "saved_count": 4,
+          "sequence_count": 4,
+          "exact_output_match": true,
+          "expected": [
+            [
+              "stream",
+              "stdout",
+              "slow_straight  n=2877 统一 72.5% 分组 66.1%\nslow_turning   n= 616 统一 66.9% 分组 65.4%\nfast_straight  n=2404 统一 58.7% 分组 66.4%\nfast_turning   n= 117 统一 36.8% 分组 36.8%\nunresolved     n=  20 统一 70.0% 分组 70.0%\n"
+            ]
+          ],
+          "actual": [
+            [
+              "stream",
+              "stdout",
+              "slow_straight  n=2877 统一 72.5% 分组 66.1%\nslow_turning   n= 616 统一 66.9% 分组 65.4%\nfast_straight  n=2404 统一 58.7% 分组 66.4%\nfast_turning   n= 117 统一 36.8% 分组 36.8%\nunresolved     n=  20 统一 70.0% 分组 70.0%\n"
+            ]
+          ]
+        },
+        {
+          "cell_position": 10,
+          "saved_count": 5,
+          "sequence_count": 5,
+          "exact_output_match": true,
+          "expected": [
+            [
+              "stream",
+              "stdout",
+              "主方案 平均半径 89.9 km，覆盖率 36.8%\n部分汇合 平均半径 116.9 km，覆盖率 52.1%\n"
+            ]
+          ],
+          "actual": [
+            [
+              "stream",
+              "stdout",
+              "主方案 平均半径 89.9 km，覆盖率 36.8%\n部分汇合 平均半径 116.9 km，覆盖率 52.1%\n"
+            ]
+          ]
+        },
+        {
+          "cell_position": 12,
+          "saved_count": 6,
+          "sequence_count": 6,
+          "exact_output_match": true,
+          "expected": [
+            [
+              "stream",
+              "stdout",
+              "12 h，半径 88.6 km，误差 166.1 km\n24 h，半径 195.4 km，误差 417.4 km\n48 h，半径 457.2 km，误差 685.7 km\n72 h，半径 727.4 km，误差 838.2 km\n"
+            ]
+          ],
+          "actual": [
+            [
+              "stream",
+              "stdout",
+              "12 h，半径 88.6 km，误差 166.1 km\n24 h，半径 195.4 km，误差 417.4 km\n48 h，半径 457.2 km，误差 685.7 km\n72 h，半径 727.4 km，误差 838.2 km\n"
+            ]
+          ]
+        }
+      ],
+      "notebook": "cones/tutorial.ipynb",
+      "threads_and_seed": 2
+    }
+  ]
+}

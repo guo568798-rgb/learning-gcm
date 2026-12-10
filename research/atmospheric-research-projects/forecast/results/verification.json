@@ -1,0 +1,28 @@
+{
+  "number_of_paired_cases": 645,
+  "all_five_lead_common_origins": 34,
+  "bootstrap_unit": "entire cyclone, stratified by lead; ratio of resampled sums; percentile interval",
+  "bootstrap_repeats": 10000,
+  "bootstrap_seed_base": 20200901,
+  "max_abs_mean_discrepancy_km": 0.6666666666666714,
+  "max_abs_sd_discrepancy_km": 0.6234181389804903,
+  "maysak_independent_nonblank_cells_checked": 89,
+  "official_storm_lead_and_season_checks": 120,
+  "official_failures": 0,
+  "initial_grade_source_disagreements": [
+    {
+      "storm_id": "2018",
+      "issue_utc": "2020-10-28T12:00Z",
+      "lead_h": 0,
+      "appendix_best_grade": "TY",
+      "archive_best_grade": "TS"
+    }
+  ],
+  "all_key_dispositions": {
+    "initial_position_only": 421,
+    "initial_best_grade_outside_JMA_rule": 250,
+    "no_12h_column": 330,
+    "paired": 645,
+    "no_published_error_at_this_key": 216
+  }
+}
